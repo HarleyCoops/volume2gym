@@ -1,0 +1,10 @@
+# Prime Intellect Model Factory — 9B Shop-Bench Variant (H100_80GB overlay)
+# Usage:
+#   prime --plain train configs/prime_factory/ac-repair-1959-rl-qwen35-4b.toml \
+#     configs/prime_factory/ac-repair-1959-rl-qwen35-9b-h100.toml --yes --output json
+
+name = "ac-repair-1959-v011-qwen35-9b-grpo-h100"
+gpu_type = "H100_80GB"
+
+[model]
+name = "Qwen/Qwen3.5-9B"

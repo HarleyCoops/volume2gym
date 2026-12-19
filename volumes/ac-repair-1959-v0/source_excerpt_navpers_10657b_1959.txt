@@ -1,0 +1,8706 @@
+Original edition in 1951 
+Reprinted with minor changes 1954 
+Reprinted with major changes 1959 
+
+
+
+■ • 
+ll 
+
+
+
+PREFACE ijg-y 
+
+This training course has been prepared for the use 
+of men, both regular Navy and Naval Reserve, who are 
+studying for advancement to the rates of Utilities Man 
+First Class and Chief Utilities Man. 
+
+Recent changes in the rating concept have made fore- 
+manship responsibilities the most important factor in 
+these two rates. The text of this present edition of 
+Utilities Man 1 and C has been completely reorganized 
+and rewritten, to emphasize the distinction now made 
+between service ratings and general ratings. 
+
+Two new subject matter areas appear in the present 
+text: the installation and servicing of galley equipment, 
+in chapter 6; and the basic combat organization, and small 
+unit combat tactics, in chapter 11. A chapter on small 
+unit combat tactics will appear hereafter in all Navy 
+training manuals for Construction Battalion petty officers 
+first class or chief. The chapter on galley equipment, 
+however, really belongs in the training manual for utili- 
+ties Man 3 and 2, but this factor was added to the Quals 
+too late for coverage in NavPer6 10656-C. 
+
+As one of the Navy training courses, this book has 
+been prepared by the U. S. Navy Training Publications 
+Center, for the Bureau of Naval Personnel. Technical 
+assistance has been rendered by the Bureau of Yards 
+and Docks; by the Utilities Man School, NAVSCON, Con- 
+struction Battalion Center, Port Hueneme; and by various 
+other personnel of the Naval Establishment specially 
+cognizant of the equipments and operational procedures 
+at advanced bases. 
+
+
+
+iii 
+
+
+
+THE UNITED STATES NAVY 
+GUARDIAN OF OUR COUNTRY 
+
+The United States Navy is responsible for maintaining control of the sea 
+and is a ready force on watch at home ar.j overseas, capable of strong 
+action to preserve the peace or of instant offensive action to Win in war 
+
+It is upon the maintenance ol this control that our country s glorious 
+future depends the United Stjt»»s Na.y exists to make it so 
+
+WE SERVE WITH HONOR 
+
+Tradition, valor and v.-tory a'e the Navy's heritage from the past. To 
+these may be added dejitation discipline, and vigilance as the watchwords 
+of the present *nd r>* v,!jre 
+
+At home or on * s\-'<» s- itions we serve with pnde. confident in the respect 
+of our country ou- shipmates and our families. 
+
+Our -esoo'vt i.e. «.or>er us. our adversities strengthen us 
+
+Serv ce to God and Country is our special privilege We serve with honor 
+
+
+==== EXCERPT BOUNDARY ====
+
+vii 
+
+
+
+CONTENTS 
+
+Chapter Page 
+
+1. New Duties and Responsibilities 1 
+
+2. Boilers and Boiler Controls 14 
+
+3. Pumps 55 
+
+4. Refrigeration 97 
+
+5. Air Conditioning 158 
+
+6. Galley Equipment 193 
+
+7. Water Sources 217 
+
+8. Water Treatment 246 
+
+9. Sewage and Refuse Disposal and Pest Control 291 
+
+10. Foremanship Responsibilities 330 
+
+11. Small Unit Combat Tactics 354 
+
+Appendix 
+
+I. Answers to Quizzes 378 
+
+II. Qualifications for Advancement in Rating . . . 398 
+
+Index 407 
+
+
+
+
+==== EXCERPT BOUNDARY ====
+
+
+
+
+REFRIGERATION 
+
+Refrigeration is the process of removing heat from 
+matter by the use of a colder medium, the refrigerant. 
+Proper control of temperatures and pressures to which 
+a refrigerant is subjected makes it possible for the fluid 
+to take up heat from surrounding matter. This absorbed 
+heat is then released to water, to the atmosphere, or 
+(as in shipboard refrigerating systems) to the sea. 
+
+As a Chief Utilities Man, or a First Class, you must 
+have a clear understanding of the basic principles of 
+refrigerating plants. You must have a knowledge of the 
+kinds of heat, how it is measured, and the ways in which 
+it is transmitted. You must know how a refrigerant can 
+change from one form of matter to another (solid, liquid, 
+and vapor) in response to variations in temperature or 
+pressure. 
+
+A brief discussion of basic principles and theory is 
+given in Chapter 6, Basic Refrigeration, of Utilities Man 
+3 and 2,NavPers 10656-C. A much more detailed expla- 
+nation is necessary before you can understand refriger- 
+ation well enough to install, operate, and maintain a sys- 
+tem, and to instruct lower-rated men in its operation and 
+repair. 
+
+The opening pages of this chapter repeat some of the 
+subject matter that you learned as a striker or third 
+class. This repetition seems advisable, in order to unify 
+what you have already learned with what you are about 
+to study. It will also serve to bring what might otherwise 
+be isolated facts into proper relation with each other. 
+
+97 
+
+
+
+HEAT THEORY 
+
+Heat is a form of energy. It is invisible, but it is 
+known by the effects which it has on the surrounding air, 
+the human body, and on other matter. As energy, how- 
+ever, it can be considered in terms of input and output, 
+and devices are available for measuring its intensity and 
+quantity. 
+
+Kinds of Heat 
+
+When the application of heat to a body or substance 
+raises the temperature of that body, but does not bring 
+about a change of state (that is, a conversion from solid 
+to liquid form, or from liquid to vapor), the heat is known 
+as SENSIBLE HEAT. 
+
+When the application of heat brings about a change of 
+state in a body or substance, the heat is known as LATENT 
+HEAT. The use of the word latent means that the heat is 
+"hidden"; that is, it does not bring about an increase or 
+decrease in the temperature of the substance affected, 
+but shows its presence (or loss) by causing a change of 
+state. 
+
+This change of state may be the conversion of a solid 
+to a liquid, or of a liquid to a vapor. It may also be the 
+reverse process of condensing a vapor to a liquid, or a 
+liquid to a solid. The accomplishment of the first process 
+(fusion or vaporization) requires the application of latent 
+heat. The second process (condensation) releases latent 
+heat. 
+
+The amount of latent heat released when a given vol- 
+ume of liquid is changed to a solid, or when a given vol- 
+ume of gas (vapor) is changed to a liquid, is exactly equal 
+to the amount of latent heat that was required to bring 
+about the change of that same volume of the substance 
+from solid to liquid, or from liquid to vapor. 
+
+SUPERHEAT is the amount of heat present in a sub- 
+stance above the temperature required to raise that sub- 
+stance to its boiling point. In the preceding chapter, 
+Boilers and Boiler Controls, this need for maintaining 
+a temperature of more than 212 F was discussed. In re- 
+frigeration, superheating assures that all liquid refrig- 
+erant will be completely vaporized before it enters the 
+compressor. 
+
+
+
+no 
+
+
+
+SPECIFIC HEAT is the amount of heat required to 
+raise a unit weight— usually 1 lb— of a substance 1 F in 
+temperature. (Amount of heat is explained in the follow- 
+ing section, Units of Heat.) Specific heat differs for 
+various substances, and it is the custom to express spe- 
+cific heat in decimals, with the specific heat of water 
+set at unity. Thus, cast iron has a specific heat of 0.119; 
+ice, 0.504; and alcohol, 0.70. 
+
+TOTAL HEAT is a term that may have more than one 
+meaning, according to the context in which it is used. 
+When used in connection with refrigeration, total heat 
+refers to the sum total of sensible heat and latent heat. 
+
+Units of Heat 
+
+In measuring heat, there must be a distinction made 
+between intensity and quantity. The amount of heat in a 
+pail full of warm water, for example, may be greater 
+than the amount in a small quantity of boiling water; but 
+the intensity of heat in the boiling water will be much 
+greater than that in the warm water. 
+
+INTENSITY of heat is so high in some types of work 
+involving the use of furnaces that special temperature- 
+measuring devices are necessary. Such devices are 
+usually electric resistance thermometers, thermocouples 
+(where the temperature is measured in terms of the 
+production of a thermoelectric current), and optical 
+pyrometers (where temperature is measured in terms of 
+the intensity of heat or light radiated). 
+
+However, the usual method of measuring heat is by 
+the use of the common thermometer. Here the intensity 
+of heat is measured by a gradation based upon the dis- 
+tance between freezing point and boiling point, although 
+the scale actually extends below and above these respec- 
+tive points. 
+
+The thermometer with which we are all familiar is 
+the one using the Fahrenheit scale, which sets 32 degrees 
+as the point at which water solidifies, and 212 degrees 
+as theppint at which water at atmospheric pressure con- 
+verts to steam. Other thermometers, each with its own 
+scale, are used in various types of work or research. 
+The centigrade scale thermometer, which shows freez- 
+ing point at zero, and boiling point at 100, is employed 
+in practically all scientific work. 
+
+
+
+99 
+
+
+
+Both Fahrenheit and centigrade are usually mercury 
+thermometers. Since mercury freezes at minus 39 C, 
+and boils at 357 C,even the centigrade thermometer will 
+not prove universally adequate for laboratory work in 
+relation to various thermal phenomena. The Kelvin (or 
+absolute) scale thermometer must sometimes be em- 
+ployed; its freezing point is 273, and its boiling point is 
+373 degrees. 
+
+QUANTITY of heat possessed by any substance is 
+measured in terms of Btu's. This unit (British thermal 
+unit) is the quantity of heat that would be required to 
+raise 1 lb of pure water, at some temperature between 
+32 F and 212 F, one degree higher. 
+
+In the preceding section, it was mentioned that the 
+specific heats of various subjects are expressed as dec- 
+imals, with the specific heat of water as a standard. A 
+Btu is therefore defined in terms of heat required to 
+raise the temperature of 1 lb of water 1 F; but the num- 
+ber of Btu's needed to raise 1 lb of various substances 
+1 Fwill naturally differ. In place of "the amount of heat" 
+in the definition given earlier for specific heat you can 
+read "the number of Btu's." 
+
+Temperature -Pressure Relationships 
+
+The boiling point of a liquid is understood to mean 
+boiling point at atmospheric (sea level) pressure. Vari- 
+ations in altitude, with consequent lowering of barometric 
+pressure, result in some slight lowering of the boiling 
+point. For example, at 1,000 ft above sea level, water 
+will boil at 210 F. 
+
+This reference to the variation of pressure and tem- 
+perature at different altitudes is used only as an indica- 
+tion of the importance of pressure in changing a substance 
+from liquid to vapor, or from vapor to liquid. The real 
+importance of this phenomenon lies in the fact that pres- 
+sure adjustments obtained by mechanical means can be 
+utilized in place of temperature changes to vaporize a 
+fluid, or to liquefy it. The mechanical means employed 
+may be a device such as a piston operating in a closed 
+cylinder, or a valve. 
+
+The pressure-temperature relationship for change of 
+state varies, as does the freezing point and the boiling 
+
+
+
+100 
+
+
+
+point, for different substances, but it always follows an 
+exact law. Thus, if the volume of a gas is held constant, 
+but temperature is varied, there will be a corresponding 
+change in pressure. This physical law is an important 
+factor in refrigeration. 
+
+Figure 4-1 illustrates the pressure -temperature re- 
+lation of three commonly used refrigerants: Freon 12, 
+Freon 22, and methyl chloride. 
+
+
+
+Pressure-temperature relation 
+(Gage pressure in psi) 
+
+
+
+Temperature 
+
+
+Freon 
+
+
+Freon 
+
+
+Methyl 
+
+
+(degrees F) 
+
+
+12 
+
+
+ZZ 
+
+
+Chloride 
+
+
+-50 
+
+
+*1 5.4 
+
+
+*6.0 
+
+
+*19.4 
+
+
+A r~ 
+
+-45 
+
+
+*1 3.3 
+
+
+0.1 
+
+
+♦17.6 
+
+
+A s~\ 
+
+-40 
+
+
+*1 1.0 
+
+
+0.6 
+
+
+* 1 5.9 
+
+
+- 38 
+
+
+*9.9 
+
+
+1 .4 
+
+
+*15.1 
+
+
+- 36 
+
+
+*8.9 
+
+
+2.3 
+
+
+* 14. 3 
+
+
+- 34 
+
+
+*7.8 
+
+
+3. 1 
+
+
+* 1 3.4 
+
+
+- 32 
+
+
+*6.7 
+
+
+4.1 
+
+
+♦ 12.5 
+
+
+-30 
+
+
+*5.5 
+
+
+5.0 
+
+
+*1 1.5 
+
+
+-28 
+
+
+*4.2 
+
+
+6.0 
+
+
+♦ 10.5 
+
+
+-26 
+
+
+*2.9 
+
+
+7.0 
+
+
+*9.5 
+
+
+-24 
+
+
+♦ 1.6 
+
+
+8.1 
+
+
+♦ 8.4 
+
+
+-22 
+
+
+*0.2 
+
+
+9.2 
+
+
+♦7.3 
+
+
+-20 
+
+
+0.6 
+
+
+10.3 
+
+
+♦6.1 
+
+
+-18 
+
+
+1.3 
+
+
+11.5 
+
+
+*4.9 
+
+
+-16 
+
+
+2.1 
+
+
+12.7 
+
+
+♦ 3.6 
+
+
+-14 
+
+
+2.9 
+
+
+13.9 
+
+
+♦2.3 
+
+
+-12 
+
+
+3.7 
+
+
+15.2 
+
+
+♦0.9 
+
+
+-10 
+
+
+4.5 
+
+
+16.6 
+
+
+0.3 
+
+
+-8 
+
+
+5.4 
+
+
+18.0 
+
+
+1.0 
+
+
+-6 
+
+
+6.3 
+
+
+19.4 
+
+
+1.8 
+
+
+-4 
+
+
+7.2 
+
+
+20.9 
+
+
+2.6 
+
+
+-2 
+
+
+8.2 
+
+
+22.5 
+
+
+3.4 
+
+
+0 
+
+
+9.2 
+
+
+24.1 
+
+
+4.2 
+
+
+2 
+
+
+10.2 
+
+
+25.7 
+
+
+5.1 
+
+
+4 
+
+
+11.3 
+
+
+27.4 
+
+
+6.0 
+
+
+5 
+
+
+11.8 
+
+
+28.3 
+
+
+6.5 
+
+
+6 
+
+
+12.3 
+
+
+29.2 
+
+
+6.9 
+
+
+8 
+
+
+13.5 
+
+
+31.0 
+
+
+7.9 
+
+
+
+♦Indicates vacuum. 
+
+
+
+Figure 4-1.— Pressure-temperature relation of refrigerants. 
+
+101 
+
+
+
+Temperature 
+
+
+Freon 
+
+
+Freon 
+
+
+Methyl 
+
+
+(degrees F) 
+
+
+12 
+
+
+22 
+
+
+Chloride 
+
+
+10 
+
+
+14.6 
+
+
+32.9 
+
+
+8.9 
+
+
+12 
+
+
+15.9 
+
+
+34.9 
+
+
+9.9 
+
+
+14 
+
+
+17.1 
+
+
+36.9 
+
+
+11.0 
+
+
+16 
+
+
+18.4 
+
+
+39.0 
+
+
+12.1 
+
+
+18 
+
+
+19.7 
+
+
+41.1 
+
+
+1 1.3 
+
+
+20 
+
+
+21.1 
+
+
+43.3 
+
+
+14.5 
+
+
+22 
+
+
+22.4 
+
+
+45.5 
+
+
+15.7 
+
+
+24 
+
+
+23.9 
+
+
+47.8 
+
+
+16.9 
+
+
+26 
+
+
+25.4 
+
+
+50.2 
+
+
+18.2 
+
+
+28 
+
+
+26.9 
+
+
+52.7 
+
+
+19.6 
+
+
+30 
+
+
+28.5 
+
+
+55.2 
+
+
+21.0 
+
+
+32 
+
+
+30.1 
+
+
+57.8 
+
+
+22.4 
+
+
+34 
+
+
+31.7 
+
+
+60.5 
+
+
+23.9 
+
+
+36 
+
+
+33.4 
+
+
+63.3 
+
+
+25.4 
+
+
+38 
+
+
+35.2 
+
+
+66.1 
+
+
+26.9 
+
+
+40 
+
+
+37.0 
+
+
+69.0 
+
+
+28.6 
+
+
+42 
+
+
+38.8 
+
+
+72.0 
+
+
+30.2 
+
+
+44 
+
+
+40.7 
+
+
+75.0 
+
+
+31.9 
+
+
+46 
+
+
+42.6 
+
+
+78.2 
+
+
+33.7 
+
+
+48 
+
+
+44.6 
+
+
+81.4 
+
+
+35.4 
+
+
+50 
+
+
+46.7 
+
+
+84.7 
+
+
+37.3 
+
+
+52 
+
+
+48.8 
+
+
+88.1 
+
+
+39.2 
+
+
+54 
+
+
+50.9 
+
+
+91.5 
+
+
+41.1 
+
+
+56 
+
+
+53.1 
+
+
+95.1 
+
+
+43.1 
+
+
+58 
+
+
+55.4 
+
+
+98.8 
+
+
+45.2 
+
+
+60 
+
+
+57.7 
+
+
+102.5 
+
+
+47.3 
+
+
+62 
+
+
+60.1 
+
+
+106.3 
+
+
+49.5 
+
+
+64 
+
+
+62.5 
+
+
+110.2 
+
+
+51.7 
+
+
+66 
+
+
+65.0 
+
+
+114.2 
+
+
+54.0 
+
+
+68 
+
+
+67.5 
+
+
+118.3 
+
+
+56.3 
+
+
+70 
+
+
+70.1 
+
+
+122.5 
+
+
+58.7 
+
+
+72 
+
+
+72.8 
+
+
+126.8 
+
+
+61.2 
+
+
+74 
+
+
+75.5 
+
+
+131.2 
+
+
+63.7 
+
+
+76 
+
+
+78.3 
+
+
+135.7 
+
+
+66.2 
+
+
+78 
+
+
+81.2 
+
+
+140.3 
+
+
+68.9 
+
+
+80 
+
+
+84.1 
+
+
+145.0 
+
+
+71.6 
+
+
+82 
+
+
+87.0 
+
+
+149.8 
+
+
+74.3 
+
+
+84 
+
+
+90.1 
+
+
+154.7 
+
+
+77.1 
+
+
+86 
+
+
+93.2 
+
+
+159.8 
+
+
+80.0 
+
+
+88 
+
+
+96.4 
+
+
+164.9 
+
+
+82.9 
+
+
+90 
+
+
+99.6 
+
+
+170.1 
+
+
+85.9 
+
+
+92 
+
+
+103.0 
+
+
+175.4 
+
+
+89.0 
+
+
+94 
+
+
+106.3 
+
+
+180.9 
+
+
+92.2 
+
+
+
+Figure 4-1. -Pressure-temperature relation of refrigerants.-Continued. 
+
+
+
+Temperature 
+
+
+Freon 
+
+
+Freon 
+
+
+Methyl 
+
+
+(degrees F) 
+
+
+12 
+
+
+22 
+
+
+Chloride 
+
+
+96 
+
+
+109.8 
+
+
+186.5 
+
+
+95.4 
+
+
+98 
+
+
+113.3 
+
+
+192.1 
+
+
+98.6 
+
+
+100 
+
+
+116.9 
+
+
+197.4 
+
+
+102.0 
+
+
+102 
+
+
+120.6 
+
+
+203.8 
+
+
+105.4 
+
+
+104 
+
+
+124.3 
+
+
+209.9 
+
+
+108.9 
+
+
+106 
+
+
+128.1 
+
+
+216.0 
+
+
+1 12.5 
+
+
+108 
+
+
+132.1 
+
+
+222.3 
+
+
+1 16.1 
+
+
+110 
+
+
+136.0 
+
+
+228.7 
+
+
+119.8 
+
+
+1 12 
+
+
+140.1 
+
+
+239.2 
+
+
+123.6 
+
+
+1 14 
+
+
+144.2 
+
+
+241.9 
+
+
+127.5 
+
+
+116 
+
+
+148.4 
+
+
+248.7 
+
+
+131.4 
+
+
+118 
+
+
+152.7 
+
+
+255.6 
+
+
+135.4 
+
+
+120 
+
+
+157.1 
+
+
+262.6 
+
+
+139.5 
+
+
+122 
+
+
+161.5 
+
+
+269.7 
+
+
+143.7 
+
+
+124 
+
+
+166.1 
+
+
+276.9 
+
+
+147.9 
+
+
+126 
+
+
+170.7 
+
+
+284.1 
+
+
+152.3 
+
+
+128 
+
+
+175.4 
+
+
+291.4 
+
+
+156.7 
+
+
+130 
+
+
+180.2 
+
+
+298.8 
+
+
+161.1 
+
+
+132 
+
+
+185.1 
+
+
+306.3 
+
+
+165.7 
+
+
+134 
+
+
+190.1 
+
+
+314.0 
+
+
+170.4 
+
+
+136 
+
+
+195.2 
+
+
+321.9 
+
+
+175.1 
+
+
+138 
+
+
+200.3 
+
+
+329.9 
+
+
+180.0 
+
+
+140 
+
+
+205.5 
+
+
+338.0 
+
+
+184.9 
+
+
+142 
+
+
+210.2 
+
+
+346.3 
+
+
+194.1 
+
+
+144 
+
+
+216.0 
+
+
+355.0 
+
+
+198.4 
+
+
+146 
+
+
+221.2 
+
+
+364.3 
+
+
+202.7 
+
+
+I AO 
+
+148 
+
+
+
+
+1 "7 A 1 
+
+
+
+
+150 
+
+
+232.3 
+
+
+384.3 
+
+
+210.7 
+
+
+152 
+
+
+239.3 
+
+
+392.3 
+
+
+215.0 
+
+
+154 
+
+
+245.5 
+
+
+401.3 
+
+
+220.0 
+
+
+156 
+
+
+252.0 
+
+
+411.3 
+
+
+
+225.8 
+
+
+
+Figure 4-1. -Pressure-temperature relation of refrigerants.-Continued. 
+
+
+
+Heat Transfer 
+
+The general law of heat transfer is that heat flows 
+from a body at a higher temperature to a body with a 
+lower temperature. You can see that a difference of 
+temperature is essential to heat flow; the greater this 
+difference, the faster the rate of heat transfer. The 
+processes by which heat is transferred are radiation, 
+conduction, and convection. These processes may take 
+place singly or in combination. 
+
+
+
+RADIATION is the method by which heat energy is 
+transferred through space. Heat is radiated not only 
+from the sun, but to some extent it is radiated also from 
+stoves, electric appliances, machines, buildings, the 
+earth itself. 
+
+CONDUCTION is a form of heat transfer that takes 
+place only when the respective substances are in contact 
+with each other. Some substances conduct heat much 
+more readily than others; for example, copper has a 
+much higher degree of heat conductivity than iron. In 
+refrigeration, substances that have the characteristics 
+of low heat conductivity are of great practical value, 
+since they tend to reduce the flow of heat. 
+
+CONVECTION is the process of heat transfer that 
+takes place through the medium of air, water, steam, 
+gas, or some other fluid. The heat is transmitted by the 
+movement of heat -containing particles through this fluid 
+medium. 
+
+INSULATION 
+
+It is comparatively easy to heat or cool articles or 
+enclosed air spaces. However, because of the principle 
+of heat transfer, it is not so easy to maintain them at the 
+desired temperature. To prevent heat flow, or transfer, 
+from one body to another body with a lower temperature, 
+use can be made of those substances which have a low 
+heat conductivity. 
+
+In general, metals are good conductors, although the 
+degree of thermal conductivity will vary from metal to 
+metal. Natural liquids are poor conductors. Gases are 
+very poor conductors. 
+
+Nonmetallic solids that are poor conductors are 
+usually porous in nature, and it is the presence of these 
+air pores or cells, very small in size, that retards the 
+passage of heat. Air spaces of greater size, however, 
+would make the substance a better conductor, since they 
+would permit transfer of heat by radiation and by con- 
+vection. 
+
+The nonmetallic substances such as wood, cork, paper, 
+sawdust, glass, rubber, asbestos, plastics, water, and 
+dead air spaces are such poor conductors that they are 
+used as heat insulators. 
+
+
+
+104 
+
+
+
+Suggested materials to use for retarding or throttling 
+the flow of heat are: 
+
+
+
+
+
+Density 
+
+
+"K" Factor 
+
+
+Material 
+
+
+(lb/cu ft) 
+
+
+(conductivity)* 
+
+
+Cork, granulated, no binder 
+
+
+10.60 
+
+
+0.30 
+
+
+Balsa 
+
+
+7.05 
+
+
+0.32 
+
+
+Glass wool (curled pyrex) 
+
+
+4.00 
+
+
+0.29 
+
+
+Mineral wool, loose packed 
+
+
+
+
+
+
+(slag) 
+
+
+Id. 00 
+
+
+0.26 
+
+
+Rock wool (fibrous rock, 
+
+
+
+
+
+
+also felted) 
+
+
+6.00 
+
+
+0.26 
+
+
+Sawdust, pine 
+
+
+1.56 
+
+
+0.57 
+
+
+Straw fibres, pressed 
+
+
+8.67 
+
+
+0.32 
+
+
+Wood fibres (kingia australis) 
+
+
+8.40 
+
+
+0.33 
+
+
+Wool, pure 
+
+
+4.99 
+
+
+0.26 
+
+
+
+*"K" equals Btu per sq ft per hr per degree for 1 in. 
+of thickness. 
+
+
+
+While any of the materials listed here will serve as 
+insulation, the best choice is a material that is light- 
+weight, and has a low heat conductivity factor. For ex- 
+ample, sawdust is the lightest in weight of these materials 
+(density of only 1.56 lb per cubic foot), but it has a rela- 
+tively high conductivity factor. Mineral wool (slag) has 
+a low K factor, but its weight per cubic foot of material 
+is fairly high. 
+
+Insulation already in place may deteriorate if any 
+leakage of milk, juices, or other liquids seeps into it. 
+Seepage of this sort is most likely to occur at the bottom 
+of the small, reach-in units, or in freezer units. Occa- 
+sionally inspect the plastic or phenolic strips that are 
+applied around the door opening, to act as a thermal 
+barrier between the inner and the outer shell of the 
+unit. 
+
+If the screws in this strip are loose or missing, re- 
+move the strip and inspect the insulation for signs of 
+deterioration or of moisture penetration. If there is no 
+damage to the insulation, replace the breaker strips, and 
+tighten the screws. 
+
+Insulation that has become water- soaked or contami- 
+nated must be replaced. It will be necessary to remove 
+some girder ribs in order to accomplish this, but keep 
+
+
+
+105 
+
+
+
+the number of ribs to a minimum, and never cut or re- 
+move girder ribs adjacent to hinges or latches. When the 
+contaminated insulation has been removed, and new in- 
+sulation substituted, seal along the liner and the outer 
+casing with an odorless, nontoxic, mastic sealing com- 
+pound. Since a mastic sealing compound requires no 
+drying or setting time, you can immediately replace the 
+breaker strips. 
+
+MECHANICAL REFRIGERATION 
+
+Simple ice refrigeration depends upon natural or 
+forced circulation of air around ice stored in an enclosed 
+space. The air is cooled by losing heat to the ice; the ice 
+melts, and the water is drained away, carrying the heat 
+with it. If the water could be systematically refrozen to 
+replace the ice, the process could be made continuous. 
+To some extent, this continuous process has been accom- 
+plished in the steam jet vacuum plants used aboard some 
+ships, for air conditioning. 
+
+Most refrigeration systems, however, employ some 
+type of volatile liquid as a refrigerant, to simplify the 
+problem of continuous renewal. Freon 12 is customarily 
+used as a primary refrigerant, although you may be 
+called upon to operate systems that employ other fluids. 
+This matter of refrigerants is discussed at greater length 
+in a subsequent section of this chapter. 
+
+The term primary refrigerant is used to denote the 
+volatile fluids, because in some systems there will be a 
+secondary refrigerant, usually either water or brine. 
+The function of the secondary refrigerant is to carry heat 
+from the refrigerated areas and deliver it to the primary 
+refrigerant. 
+
+Figure 4-2 illustrates in a very simple form a circuit 
+for a refrigeration system. The compressor acts as a 
+pump, drawing the refrigerant from the suction line and 
+putting it under increased pressure in the compressor 
+itself , before releasing it to the condenser. An expansion 
+valve located in the line ahead of the cooling coils per- 
+mits only that amount of liquid required for operation to 
+pass into the coils. The effect of this valve is not only to 
+meter the required amount, but also to maintain pressure 
+
+
+
+106 
+
+
+
+
+Figure 4-2.-Mechanicol refrigeration cycle. 
+
+
+
+in the condensing chamber. The higher the pressure 
+exerted on the vapor, the higher the temperature at which 
+it will condense. 
+
+. 
+
+There are two types of refrigeration systems, the 
+absorption system and the mechanical system. Absorp- 
+tion systems employ heat energy to bring about the 
+changes that comprise the refrigeration cycle. Instead 
+of a compressor, a heater or generator is installed. The 
+compression (mechanical) system utilizes a closed circuit 
+through which the refrigerant passes, absorbing heat in 
+one part of the system and releasing it in another part. 
+
+REFRIGERATION CYCLE 
+
+In the vapor compression systems, the refrigeration 
+cycle comprises four processes: compression, conden- 
+sation (or cooling), expansion, and heat absorption (evap- 
+oration). The principle units of this circuit are the 
+compressor, the condenser, the receiver, the expansion 
+valve, and the evaporator. These compression systems 
+
+
+
+107 
+
+
+
+are sealed in airtight, leakproof mechanisms, and the 
+vaporizing and condensing processes are continuously 
+repeated. Figure 4-3 illustrates the circuit through which 
+the compression cycle moves, and shows the relative 
+location of the various units, including valves and 
+pressure- and temperature -measuring devices. 
+
+The cycle consists primarily of a high pressure side 
+and a low pressure side. The low pressure side is that 
+part of the system from the expansion valve forward to 
+the low pressure side of the compressor. The high 
+pressure side is that part of the system from the high 
+pressure side of the compressor forward to the expansion 
+valve. These two sides provide the temperature differ- 
+ence that is necessary for the transfer of heat. The 
+refrigerant, when subjected to the reduced pressure on 
+the low pressure side, is able to vaporize (or boil) at a 
+lower temperature. As it evaporates, it absorbs heat 
+from the product and space inside of the refrigerator. 
+
+In the compressor, the refrigerant vapor is subjected 
+to a building up of pressure, and it enters the condenser 
+as a high pressure-high temperature gas. The cooling 
+medium which surrounds the condenser coils absorbs 
+the sensible and latent heat, and consequently causes the 
+high pressure -high temperature vapor to condense, and 
+change to a high pressure -high temperature liquid. 
+
+On the low pressure side, therefore, the refrigerant 
+is made to evaporate by lowering the pressure; on the 
+high pressure (or discharge) side, the refrigerant is 
+made to condense by losing heat to the cooler surround- 
+ings. As the refrigerant flows from the condenser to the 
+receiver to the expansion valve, it is under the same 
+pressure as that at which it left the compressor. After 
+passing through the expansion valve, the refrigerant is 
+subjected to a lower pressure, and the cycle is re- 
+peated. 
+
+Pressure and temperature measurements are re- 
+corded on both the low pressure and high pressure sides 
+of the compressor. Temperature of the refrigerant is 
+recorded again as it leaves the receiver. The expansion 
+valve, by its operating principle, maintains the required 
+balance between temperature and pressure. This will 
+be more evident after you have studied the section on 
+Expansion Valves, later in this chapter. 
+
+
+
+108 
+
+
+
+
+109 
+
+
+
+Inasmuch as a vapor compression system permits the 
+continuous repetition of the four processes of the cycle, 
+we may start at any point in the system to describe the 
+units through which the refrigerant is conducted. Suppose 
+we start with the compressor unit, shown at the upper 
+center of figure 4-3. 
+
+Compressor 
+
+The COMPRESSOR is essentially a pump. It draws 
+the refrigerant from the suction line, or low pressure 
+side, and raises its pressure before releasing it to the 
+condenser. Pressure gages on both the low pressure and 
+the high pressure sides of this unit indicate the pressure 
+rise. In figure 4-2, you will see that the refrigerant is 
+drawn into the compressor at 21.5 psi, and leaves it at 
+125 psi. 
+
+TYPES of compressors in common use are recipro- 
+cating, rotary, and centrifugal. Rotary compressors, 
+however, are practically limited to small home refrig- 
+erators and freezers. Centrifugal compressors are used 
+chiefly on the large air-conditioning systems in which 
+large volumes of refrigerant must be handled; this type 
+is relatively inefficient, but does have the advantage of 
+being very easily maintained. The reciprocating type of 
+compressor, therefore, will be the one that a Utilities 
+Man is most likely to encounter. 
+
+The RECIPROCATING COMPRESSOR is composed of 
+a piston that moves up and down within a cylinder. As 
+the piston descends, it draws in refrigerant in vapor 
+form, from the evaporator via the suction line. By the 
+time that the piston has reached the bottom of its down- 
+stroke, the cylinder has a full load of the refrigerant gas. 
+Vapor is prevented from flowing back to the suction line 
+by a flapper valve which is located in the top of the cyl- 
+inder, and which acts as a check valve. 
+
+On the upstroke, the piston pushes the vapor ahead of 
+it, building up pressure. When enough pressure has been 
+built up, the check valve allows some of the vapor to 
+escape; this usually happens when the piston has com- 
+pleted three-quarters of the upstroke. At the end of the 
+upstroke, the piston reverses, drawing in additional vapor 
+as it makes the downstroke. 
+
+
+
+110 
+
+
+
+The simplest type of piston is a round, cast iron plug, 
+equipped with a number of compression rings and an oil 
+ring. The suction valves are below the valve plate, and 
+the discharge valves above the plate. 
+
+In some reciprocating compressors, however, the 
+suction valve is located on top of the piston. The vapor 
+enters the cylinder through a suction port located low on 
+the side of the cylinder. As the piston makes its down- 
+ward stroke, the increasing pressure forces open the 
+suction valve on top of the piston, and admits vapor to 
+the cylinder chamber above the piston. On the com- 
+pression (upward) stroke, the pressure causes the suction 
+valve to close, but opens the discharge valve when the 
+piston has traveled three-quarters of its upward stroke. 
+
+Both these types of piston action make the compres- 
+sion stroke only in the upward direction, and the com- 
+pressors are known as SINGLE-ACTING. The so-called 
+double-acting compressor, which produces a compres- 
+sion stroke when the piston moves in either direction, is 
+essentially a combination of two single-acting cylinders. 
+
+Where an unusually large pressure differential between 
+the low pressure side and the high pressure side is re- 
+quired, a series of cylinders are needed. The compressed 
+gas from the first cylinder in the series is exhausted into 
+a smaller cylinder, where it can be compressed to an 
+even greater degree. TTiis process can be repeated with 
+a third, or with several, successive cylinders. Each new 
+cylinder is called a stage. Cooling the vapor between 
+each stage increases the efficiency of this system. 
+
+The ROTARY COMPRESSORS used in domestic re- 
+frigerators and freezers have three moving parts: a 
+steel ring, a cam, and a sliding barrier. Hie ring and 
+cam are housed in a steel cylinder only slightly larger 
+in diameter than the ring. Since the ring is positioned 
+slightly off-center, there will always be a small, crescent- 
+shaped space at one point between the ring and the cyl- 
+inder wall. 
+
+The operation of the three moving parts provides the 
+necessary conditions for suction, compression, and dis- 
+charge. As the cam spins, it carries the ring with it; as 
+the ring moves, the crescent-shaped gap between ring 
+and cylinder wall uncovers an inlet port from the low 
+pressure side, and the refrigerant enters the gap. When 
+
+
+
+111 
+
+
+
+the ring has revolved a sufficient distance to again cover 
+the inlet port, the vapor which entered is trapped until the 
+gap has moved far enough to uncover the exit port leading 
+to the condenser. 
+
+At one point, both inlet port and exit port will be within 
+the limits of the crescent-shaped gap; that is, they will 
+both momentarily be uncovered. This is the point at 
+which the sliding barrier functions. Held firmly against 
+the ring by springs, it prevents any of the vapor from 
+passing backward to the inlet port, and ensures that it 
+will all pass onward to the condenser. As the ring rolls 
+around the cylinder, this process of vapor entry, com- 
+pression, and expulsion is rapidly repeated. 
+
+Rotary vane compressors operate on a similar prin- 
+ciple. A solid cylinder is set within a hollow cylinder 
+which is of slightly larger diameter, and which has an 
+inlet and an outlet port. The solid cylinder, like the ring 
+in the rotary compressor, is positioned a bit off-center, 
+so that there is always one point on its surface that is 
+almost in contact with the enclosing cylinder. As the 
+solid cylinder rotates, the vanes which are set in it make 
+contact with the inner wall of the hollow cylinder. The 
+vapor entrapped between the vanes is compressed by this 
+rotary motion until it is released through the discharge 
+port. 
+
+In large refrigeration plants, a relief valve may be 
+installed across the compressor. This valve functions 
+to protect the compressor from damage by relieving 
+high pressure gas into the low pressure side, in the 
+event of accidental closing of a discharge valve, or any 
+other type of stoppage in the discharge line. 
+
+Condenser 
+
+The condenser is usually a copper or steel coil, al- 
+though aluminum tubing is sometimes used. For small 
+units, the condenser is sometimes formed of two plates 
+with refrigerant passages stamped into them. The unit 
+is shrouded, and is cooled by the natural convection of 
+air passing over it. Older type condensers may be water 
+cooled, as indicated in figure 4-4. 
+
+Larger units require some type of forced convection— 
+for example, a fan and a fan motor, or finned tubing. The 
+
+
+
+112 
+
+
+
+DISCHARGE VALVE 
+
+
+
+WATER 
+INLET 
+
+
+
+WATER 
+OUTLET 
+
+
+
+
+LIQUID 
+VALVE 
+
+
+
+Figure 4-4.-Horizontal shell and coil, water-cooled condenser. 
+
+advantage of using fins is that they increase the surface 
+area of the tubing, and thus promote cooling. 
+
+As vapor enters the condenser, and comes into con- 
+tact with the relatively cool tubes, its temperature drops 
+accordingly. As the vapor gives up sensible and latent 
+heat, it converts to the liquid state, and then flows by 
+gravity into the receiver. 
+
+
+
+The purpose of the receiver is to serve as a storage 
+tank for the liquid refrigerant. These receivers are 
+part of all systems that use expansion valves (dry sys- 
+tem) or float controls (flooded system). TTiey are not 
+used, however, in capillary tube systems. 
+
+As the liquid flows from the receiver, it must be at 
+the proper temperature, as mentioned before; it should 
+also be free from excessive water vapor. Many systems 
+are equipped with a dehydrator, to which the refrigerant 
+can be directed if it contains moisture. Sight flow indi- 
+cators, or windows through which the operators may 
+observe the condition of the liquid refrigerant, are a part 
+of nearly all refrigeration systems. A solenoid valve 
+installed ahead of the sight flow indicator serves to shut 
+off refrigerant flow when the compressor shuts down 
+under its safety controls. 
+
+
+
+Receiver 
+
+
+
+113 
+
+
+
+Fine copper mesh screens at the outlets of receivers 
+prevent foreign matter from clogging the control valves. 
+A strainer in the liquid line just ahead of the expansion 
+valve removes any foreign matter that might block the 
+small orifice in the expansion valve. 
+
+Expansion Valve 
+
+The refrigerant enters the expansion valve at the same 
+pressure at which it left the discharge side of the com- 
+pressor. In the valve itself, the refrigerant undergoes a 
+throttling process; this has the effect of lowering pres- 
+sure to a point at which some of the refrigerant vaporizes. 
+A certain amount of heat must be removed from the re- 
+frigerant as it passes through the expansion valve, going 
+from the high pressure side of the system to the low 
+pressure side. This must be done in order to reduce its 
+temperature to the boiling point at the pressure in the 
+evaporator. As part of the refrigerant boils and vapor- 
+izes, due to the reduced pressure, the remaining refrig- 
+erant is cooled to its boiling point. The cool liquid can 
+absorb heat in the evaporator. 
+
+An electrically controlled solenoid valve, which con- 
+trols the flow of liquid refrigerant to separate evapora- 
+tors, is located between the strainer and expansion valve. 
+The control is an electrically actuated thermostat switch, 
+which indirectly maintains the desired refrigerator 
+temperature. 
+
+The expansion valve next in the line meters the amount 
+of refrigerant which enters the evaporator. The hand 
+expansion valve assembly provides a means of bypassing 
+the automatic controls in case of emergency, and also 
+when it is necessary to accomplish cleaning or repair. 
+
+Expansion valves may vary greatly in design and con- 
+struction, but the type of valve shown in figure 4-5 illus- 
+trates the basic principles common to all types. A 
+control bulb charged with refrigerant is clamped to the 
+suction line near the outlet to the evaporator. Temper- 
+ature changes in the suction line bring about corres- 
+ponding pressure changes wi thin the bulb. These changes 
+in pressure are transmitted through the control tubing 
+to the diaphragm of the valve, which in turn transmits 
+motion to the valve stem and needle. 
+
+114 
+
+
+
+
+Figure 4-5.-Cross section of bellows type thermostatic 
+expansion valve. 
+
+
+
+A description of the two most common types of expan- 
+sion valve should provide you with the necessary under- 
+standing of this particular unit in any system that you 
+may be required to operate. A further source of very 
+helpful information is BuShips Manual, Chapter 59: Re- 
+frigerating Plants. 
+
+An AUTOMATIC EXPANSION VALVE is one of the 
+division points between the low pressure and the high 
+pressure sides of a system, and controls the passage of 
+the refrigerant from the liquid line to the evaporator. 
+As pressure decreases on the low side, the valve opens 
+to allow more refrigerant to escape into the evaporating 
+coils. As the refrigerant evaporates on the low pressure 
+side, it absorbs the heat required to bring about this 
+change of state. The function of this type of valve is to 
+maintain a constant pressure in the cooling coil while the 
+unit is operating. 
+
+The THERMOSTATIC EXPANSION VALVE is an im- 
+proved type of expansion valve, having a sensitive bulb 
+at the outlet of the cooling unit. As the bulb warms, 
+some of the liquid refrigerant expands, and builds up 
+pressure in the diaphragm power element connected with 
+the bulb. The bellows then expands, forcing open the 
+expansion valve needle, and liquid refrigerant flows into 
+the cooling coil. 
+
+
+
+115 
+
+
+
+After the coil is cooled, the suction line begins to 
+cool. The bulb also cools, pressure within it decreases, 
+and the fluid within it contracts. This causes a contrac- 
+tion of the bellows or diaphragm; in turn, the diaphragm 
+closes the valve needle. 
+
+The parts of this type of expansion valve are (1) the 
+bulb; (2) the capillary tube, which transmits pressure 
+from the bulb to the diaphragm; (3) the diaphragm power 
+element; and (4) the expansion valve needle. This assem- 
+bly functions to keep the coil supplied with refrigerant; 
+not, as in the case of the automatic expansion valve, to 
+maintain a specified low pressure. In fact, it does not 
+enter at all into the regulation of pressure on the low 
+pressure side of the system— the compressor establishes 
+its own pressure upon the refrigerant. 
+
+This thermostatic element has to be charged with the 
+same refrigerant as that used throughout the system. 
+The manufacturers of these assemblies mark them with 
+an identifying code of colors, numbers, or letters. For 
+example, in a letter code, M indicates that the charge is 
+methyl chloride; S indicates sulfur dioxide; and F indi- 
+cates Freon 12. 
+
+Proper installation of the valve assembly is absolutely 
+necessary for satisfactory service. Once the valve has 
+been properly installed, operation is simple. 
+
+FLOAT CONTROL VALVES are used in the so-called 
+flooded systems, while the dry systems utilize the auto- 
+matic or the thermostatic expansion valves. 
+
+These float valves are installed on both the low pres- 
+sure and high pressure sides of the flooded systems. 
+The valve on the low pressure side allows the liquid 
+refrigerant from the high pressure side to enter as it is 
+required. Hie action of this valve is controlled by the 
+level of the liquid in the evaporator. The float valve on 
+the high pressure side is usually located in the receiver. 
+This valve operates to allow the accumulated liquid to 
+pass into the float low side until it reaches a predeter- 
+mined level in the float chamber. 
+
+Evaporator 
+
+The evaporator is the cooling unit to which the liquid 
+is led through the high -pressure line. The cooling coils 
+
+
+
+116 
+
+
+
+may be a bare pipe coil inside the refrigerator, or tubes 
+inside a water cooler. In some installations, it is an 
+air conditioning coil with a forced air blower. 
+
+Since the evaporator coil is on the low pressure side, 
+the refrigerant enters the coil, and is subjected to a re- 
+duction in pressure because of the suction exerted by the 
+compressor. Hiis pressure decrease reduces the boiling 
+point, and allows the refrigerant to boil and foam into 
+vapor at a reduced temperature. 
+
+The evaporated refrigerant then passes through the 
+suction line to the compressor inlet, where its pressure 
+and temperature are indicated as it enters. The pumping 
+action of the compressor raises the pressure before re- 
+leasing the vapor to the condenser unit, and thus the cycle 
+repeats itself. 
+
+Heat Exchangers 
+
+In your work with refrigeration systems, you may fre- 
+quently come across the term "heat exchanger." Any 
+equipment that serves to create, transfer, or utilize heat 
+energy is a heat exchanger. The term therefore, includes 
+boilers, radiators, condensers, oil coolers, and the con- 
+densers and evaporators of refrigeration systems. You 
+will find, however, that the use of the term in connection 
+with refrigeration is largely confined to the use of a 
+specific component part, which promotes a heat exchange 
+between the high pressure -high temperature liquid (be- 
+fore it reaches the expansion valve), and the low pressure - 
+low temperature vapors leaving the evaporator on their 
+way to the compressor. 
+
+REFRIGERANTS 
+
+Mechanical refrigeration systems use as the primary 
+refrigerant some liquid that has a boiling point lower 
+than water, but that, in changing from liquid to vapor at 
+low pressures and temperatures will absorb a lesser 
+quantity of heat. Most refrigerants commonly used in 
+refrigerators require close-to-atmospheric pressures 
+in the system, and thus leaking tendencies and overwork 
+of compressors are reduced to a minimum. 
+
+
+
+117 
+
+
+
+Freon 12 
+
+
+
+Dichlorodifluoromethane is known variously as Freon 
+12, Genetron 12, or Isotron 12. In some texts, you will 
+find it referred to as Refrigerant-12, or R-12. In Navy 
+training courses, it is generally called Freon-12. It has 
+a boiling point of minus 21.7 F, and would immediately 
+boil if exposed to ordinary room temperature and atmos- 
+pheric pressure. It must therefore be kept under pres- 
+sure, if it is to be maintained in a liquid state; and this 
+pressure will vary according to the ambient temperature. 
+Its freezing point (minus 247 F), is a temperature not 
+likely to be encountered in operating conditions. 
+
+Freon 12 has now replaced to a great extent such re- 
+frigerants as ammonia, sulfur dioxide, or methyl chloride, 
+which because of their toxic and explosive character have 
+caused many fatalities. 
+
+The chief advantages of this refrigerant are: 
+
+1. It is odorless and tasteless in concentrations of 
+less than 20 percent by volume, in air. 
+
+2. It is nontoxic; but by reducing the oxygen content 
+in a working space, it can cause suffocation. 
+
+3. It is nonexplosive and nonflammable; although it 
+decomposes in the presence of an open flame, forming 
+irritating and toxic gases, it will not ignite. 
+
+4. It is noncorrosive in contact with the metals that 
+are commonly employed in refrigeration units; it will, 
+however, corrode magnesium, and aluminum alloys that 
+contain magnesium. 
+
+5. It is chemically stable up to at least 1000 F; above 
+that temperature, it decomposes, forming corrosive and 
+poisonous products. 
+
+6. It acts as a solvent, loosening and removing par- 
+ticles of dirt, scale, or oil within the system. However, 
+it will eat away natural rubber gaskets, so neoprene or 
+some other synthetic rubber must be used. 
+
+7. It mixes readily with oil, and thus simplifies the 
+lubrication of the plant by acting as a carrier of oil to 
+moving parts, and as an aid in returning the oil from the 
+evaporator. This last characteristic is important, since 
+an excess of oil in the evaporator will form an insulating 
+film between the refrigerant and the inside surface of the 
+evaporator. 
+
+
+
+Although Freon 12 has decided advantages over other 
+volatile liquids that can be used as refrigerants, it is not 
+UNQUALIFIEDLY safe. At the end of this chapter, in 
+the section, Safety Precautions, you will find definite in- 
+structions for handling this gas so as to avoid danger to 
+personnel and to equipment. 
+
+The disadvantages of Freon 12, from an operating 
+standpoint, are as follows: 
+
+1. It has a low latent heat, and as a result, absorbs 
+only about 51 Btu for every pound of refrigerant that 
+boils off in the evaporator at 5 F, when condensing tem- 
+perature is 86 F. This low latent heat necessitates the 
+circulation of a large volume of refrigerant per ton of 
+refrigeration. 
+
+2. In concentrations of 20 percent or more, Freon 12 
+will produce a phosgene gas if exposed to an open flame. 
+
+3. In its liquid form, Freon 12 can cause severe 
+frostbite. Extra care must be taken to avoid this; since 
+the refrigerant has no noticeable odor, leaks may escape 
+notice. 
+
+The disadvantage of the low latent heat referred to in 
+item 1 is better understood when you realize that the RE- 
+FRIGERATION TON represents the latent heat required 
+to melt 1 ton of ice in 24 hours. Since the amount of heat, 
+expressed as Btu's, needed to melt a single lb of ice is 
+144, the melting of 2,000 lb would require 288,000 Btu's. 
+The ton of refrigeration, however, is conventionally 
+expressed as 12,000 Btu's per hour, or 200 Btu's per 
+minute. 
+
+Another point to remember is that, because of the 
+capacity of Freon 12 to absorb water, utmost caution is 
+necessary to prevent the entrance of water (or of water - 
+laden air) into the system. Any excessive moisture in 
+the system can cause freeze -ups at the expansion valve. 
+This characteristic is one that Freon 12 shares with all 
+refrigerants whose boiling point is below 32 F. 
+
+Ammonia 
+
+At a few of the advance bases, ice making and cold 
+storage plants use ammonia as the refrigerant. With a 
+boiling point of minus 28 F, and a freezing point of minus 
+108 F (at atmospheric pressure), it provides refrigeration 
+
+
+
+at temperatures below zero, without the necessity of re- 
+sorting to pressures below atmospheric, in the evap- 
+orator. 
+
+The heat absorbed in the evaporator is about 475Btu's 
+per lb, at 5 F, and 86 F condensing temperature; this 
+means that a correspondingly smaller amount of refrig- 
+erant, as compared with Freon 12, will be required. 
+
+However, the dangers to personnel are its chief dis - 
+advantage. Although not classed as poisonous, ammonia 
+has a violent effect upon the respiratory system, and the 
+strongest concentration that can safely be breathed for 
+any length of time is 0.35 volume of ammonia to 100 
+volumes of air. 
+
+In certain concentrations (1 part of ammonia to 2 
+parts of air), this refrigerant is flammable; when mixed 
+with air, in the proper proportions, it is also explosive. 
+
+Methyl Chloride 
+
+At atmospheric pressure, methyl chloride has a boil- 
+ing point of minus 10.6 F, and a freezing point of minus 
+144 F. At a temperature of 5 F in the evaporator and 86 
+F condenser temperature, it will be 180.7 Btu's per lb 
+of refrigerant. 
+
+Methyl chloride in contact with water has a corrosive 
+action. Although this refrigerant is considered non- 
+poisonous, the breathing of large quantities can paralyze 
+the respiratory functions. In concentrations of as little 
+as 8 percent by volume, it may be explosive. 
+
+Methyl chloride should NEVER be used in a refrig- 
+eration system containing aluminum or where gaskets 
+are made of lead, because it will cause an explosion. 
+
+SELF-CONTAINED REFRIGERATION UNITS 
+
+Small units, comparable with those produced for do- 
+mestic use, and the type of reach-in refrigerator (with 
+about 15 to 20 cu ft of storage space) that is commonly 
+used in civilian markets, are used for the storage of food 
+that will shortly be used in preparing meals; they may 
+also be used in hospital spaces for storage of serums 
+and biologicals. 
+
+
+
+120 
+
+
+
+These domestic -type units are usually self-contained; 
+that is, the cabinet houses both the insulated storage 
+compartment in which the evaporator is located, and the 
+uninsulated compartment containing the condensing unit. 
+The latter may be hermetically sealed, or it may be 
+semisealed, or "open type." In modern units, the con- 
+densing unit is sealed, and is located in the bottom por- 
+tion of the cabinet. 
+
+However, the condensing unit may in some cases be 
+mounted in a structure on the top of the food cabinet, with 
+the evaporator suspended from the insulated base of the 
+condenser housing, down into the cabinet. The structure 
+containing the condensing unit will be removable. 
+
+The evaporator maybe a double sheet with refrigerant 
+channels stamped into the metal. The refrigerant line 
+and the suction line between evaporator and condenser 
+ordinarily pass up through the rear of the cabinet. 
+
+Control of the condensing unit operation is usually 
+maintained by temperature rather than pressure controls. 
+A selector dial, for defrosting and for raising or lower- 
+ing the cabinet temperature, is connected with a tem- 
+perature control mounted close to the evaporator, and 
+with a thermal bulb in contact with the evaporator. 
+
+The small type refrigerators are completely assem- 
+bled and charged at the factory, and very little work is 
+required in installing them for use. However, they should 
+be placed in a location where there will be adequate 
+ventilation to carry away the heat from the condensing 
+unit, and where there will be adequate access to service 
+the motor, valves, and other parts, when maintenance or 
+repair is necessary. 
+
+It is advisable to have the cabinet elevated from the 
+floor. If the cabinet has legs, this feature is already 
+provided for; but if it rests on its base, there should be 
+a space of at least 3 or 4 inches, to allow for cleaning 
+beneath it. Tins space will also prevent the formation of 
+mold, and the rotting of wood or insulation. Bricks, 
+timber, or concrete blocks can be used to raise the cabi- 
+net, but it is very important that when the cabinet is set 
+on these blocks, it is level and secure. 
+
+Most of these refrigerators are charged at the fac- 
+tory, and then the refrigerant is all pumped into the re- 
+ceiver, to prevent any loss of the charge during shipment. 
+
+
+
+121 
+
+
+
+In this event, you will have to ready it for operation ac- 
+cording to the instructions given later in this chapter, in 
+the section, Operation and Maintenance. Units shipped 
+in a ready-to-use condition need only the removal of 
+compressor hold-down bolts, and a connection to an 
+electric outlet. First set the selector dial for the desired 
+temperature. 
+
+If it is necessary to add refrigerant, or to recharge 
+one of these units, make sure that you use only the re- 
+frigerant specified by the manufacturer. The proper 
+procedures to follow in charging a system are outlined 
+later in this chapter, in the section "Operation and 
+Maintenance." 
+
+WATER COOLERS 
+
+Cooling units that will supply personnel with drinking 
+water at temperatures under 50 F are a necessity in 
+almost all installations. These coolers may be self- 
+contained units, of the bubbler or drinking fountain type; 
+or they may be units in which the cooled water is piped 
+from a central supply to outlets on different floors or in 
+different buildings. 
+
+In the smaller type units, the water is cooled only 
+when the refrigeration unit of the water cooler operates, 
+as when water is withdrawn. In storage type units, a 
+reserve supply of cool water is maintained. Where the 
+storage type is installed, the required supply of cooled 
+water to meet peak demands will always be available, 
+whereas the capacity of an instantaneous type would be 
+insufficient for concentrated and heavy demands. 
+
+The self-contained bubbler cooler usually has a capac- 
+ity of about 3 gallons per hour, but if the unit is equipped 
+with a heat exchanger, the capacity will rise to 5 gph. A 
+heat exchanger makes it possible to use the water 
+"wasted" at the bubbler to precool the warmer water 
+entering the water cooler. Large self-contained units, 
+equipped with 2 or more bubblers, or with 2 or more 
+outlets at which glasses can be filled, may have a capacity 
+anywhere from 8 gph to 25 gph. 
+
+Instant-Type Cooler 
+
+The instantaneous type of cooler may have a double 
+coil evaporator (that is, one tube within another), or a 
+
+
+
+122 
+
+
+
+tank evaporator. In the double coil evaporator, the water 
+flows through the inner coil, and the refrigerant flows in 
+the space between inner and outer tubes. Hie refrigerant 
+flow is in the direction opposite to water flow. Hie auto- 
+matic expansion valve controlling refrigerant flow must 
+be set at a pressure that will ensure a temperature above 
+32 F; a suction pressure regulating valve in the suction 
+line helps to maintain this temperature (above 32 F) in 
+the evaporator. 
+
+When water is withdrawn from the cooler, a compen- 
+sating amount of warm water entering the water coil 
+raises the pressure of the refrigerant in the evaporator, 
+and the condensing unit starts tooperate. When the water 
+stops flowing, suction pressure drops to the cutout pres- 
+sure control setting, and stops the condensing unit. 
+
+Storage-Type Cooler 
+
+A storage-type unit with an instantaneous cooling 
+capacity of 3 gph, and a reserve capacity of 2 gallons, 
+can supply a peak demand of 5 gallons within 1 hour. 
+Some of these coolers may have reserve tanks with 
+capacity up to several hundred gallons. Temperature 
+controls are commonly used on these coolers— especially 
+those with large reserve tanks— because pressure con- 
+trols do not provide an accurate method of controlling 
+temperature where loads vary widely over a period of 
+time. 
+
+When cold water is withdrawn from a storage tank, 
+compensating amounts of warm water enter, as in the 
+small bubbler unit. Temperature of the tank water could 
+rise to an unpalatably high level, depending upon the 
+quantity of the stored water, and the quantity and tem- 
+perature of the incoming warm water. An ice bank, 
+therefore, is commonly used to cool the incoming water. 
+An illustration of such a type of water cooler is given in 
+figure 4-6. The ice formation around the coils gradually 
+gives up its latent heat, to cool the incoming water. 
+
+Although the space occupied by the ice is relatively 
+small, its cooling capacity is considerable. A single 
+pound of ice will serve to lower the temperature of about 
+10 lb of water from 60 to 45 F. 
+
+
+
+123 
+
+
+
+
+Figure 4-6. -Storage-type water cooler, with ice bank. 
+
+
+
+COLD STORAGE PLANTS 
+
+Specially constructed refrigerated spaces, or a series 
+of walk-in coolers, can be used as storage plants for 
+perishable supplies. Such facilities are particularly 
+necessary for large supplies of prefrozen products, as 
+well as for dairy products, and fresh fruits and vegetables. 
+
+No single space is likely to serve for all purposes, 
+because of the variations in temperature that are re- 
+quired for various types of foodstuffs. For example, 
+meat and meat products should be stored at about 32 F. 
+Dairy products, and fresh fruits and vegetables, require 
+a temperature about 3 to 5 degrees higher. Prefrozen 
+foods, delivered in a frozen state, must be stored at 
+temperatures from 15 F to 0 F, or lower. 
+
+Defrosting requirements also make it impossible to 
+use a single refrigerated space for all types of food. At 
+32 F, the temperature required for meats, it would be 
+extremely difficult to adjust controls for automatic de- 
+frosting, and the coolers for such spaces are fitted with 
+a water defrost system or hot gas defrosting. 
+
+
+
+124 
+
+
+
+The products stored at 35 to 38 F temperatures (nota- 
+bly fresh fruits and vegetables) may have a very high 
+water content, and thus require automatic defrosting. 
+Other vegetables, requiring storage temperatures of 
+about 40 F, may actually require a source of added heat, 
+when prevailing outside temperatures are radically 
+lower than freezing. 
+
+Space Requirements 
+
+Aside from the necessity of maintaining separate 
+spaces according to the types of foodstuffs, there is the 
+problem of how much space should be provided in order 
+to take care of expected shipments. The following space 
+requirements, in terms of personnel at the installation, 
+will prove a useful guide. Remember, however, that at 
+some bases it will not be necessary to provide for the 
+storage of prefrozen foods. 
+
+1. Installations having fewer than 3,000 men: 
+
+a. Cooler storage space (30 F or higher) should 
+be at the rate of 1.2 sq ft per man. 
+
+b. Frozen food storage space (10 F) should be 0.4 
+sq ft per man. 
+
+2. Installations having from 3,000 to 5,000 men: 
+
+a. Cooler storage space should be 1.0 sq ft per man. 
+
+b. Frozen food storage space should be 0.35 sq ft 
+per man. 
+
+3. Installations having over 5,000 men: 
+
+a. Cooler storage space should be 0.9 sq ft per man. 
+
+b. Frozen food storage space should be 0.3 sq ft 
+per man. 
+
+Units 
+
+Except in those cases where a series of small walk- 
+in refrigerators are utilized, the cold storage plants, 
+whether small or large, will have the following units: 
+compressors, evaporative condensers, ventilation and 
+heating units, and controls and instruments. 
+
+COMPRESSORS must be mounted on a firm foundation. 
+It may be necessary to provide a concrete base and 
+isolators, to prevent the transmission of vibrations to the 
+rest of the building. There must be sufficient space 
+
+
+
+125 
+
+
+
+around the compressor to allow for air circulation for 
+cooling, access for servicing, and enough overhead space 
+so that it will be possible to remove the compressor 
+head and discharge valve plates. Adequate lighting must 
+also be provided. 
+
+EVAPORATIVE CONDENSERS must be located adja- 
+cent to an outside wall, so that they can utilize outside 
+air as a cooling medium. If they are placed outside in- 
+stead of inside the building, they must be set on piers, 
+or on a solid level concrete foundation. If they are in- 
+stalled indoors, they must be level, and set on a floor or 
+foundation capable of supporting their weight. Enough 
+space must be left on all sides to permit proper air cir- 
+culation, and access for cleaning and servicing. 
+
+A short air -inlet duct leading to the inlet connection 
+of the condenser provides the necessary passage for the 
+outside air. The diameter of the duct must not be less 
+than that of the opening into the unit. The opening to the 
+outside air must be screened to prevent trash from 
+entering. 
+
+Discharge outlets must be positioned so as to direct 
+the air away from the inlet connection; otherwise, the 
+warm, moist air in the discharge outlet may be circuited 
+back to the inlet. Discharge ducts installed through the 
+roof of the storage space should terminate in a gooseneck, 
+to prevent rain from entering the duct. 
+
+Motors, drives, and electric switches that are exposed 
+to the weather must be protected by metal hoods or 
+guards. 
+
+VENTILATION must be provided for the machine 
+room, else the operation of motor and compressor will 
+soon cause a rise in the space temperature. Ventilation 
+is also necessary to remove refrigerant vapors in case 
+leaks develop. 
+
+HEATING is required in storage spaces, in cold cli- 
+mates, to prevent the freezing of products, and also to 
+prevent condensation of the refrigerant gas in any part 
+of the system except the condenser. Heating of the space 
+is needed where a pressurestat control is in use, because 
+if the space temperature drops below the evaporator 
+temperature, operating difficulties will develop. 
+
+CONTROLS, SWITCHES, GAGES, and other instru- 
+ments should be mounted on a panel. The identification 
+
+
+
+126 
+
+
+
+of these various control devices should be stencilled be- 
+neath them, or else indicated by a nameplate. It need 
+hardly be pointed out that the panel must be conveniently 
+located and well lighted. 
+
+Temperature Controls 
+
+The device most frequently used for space tempera- 
+ture control is a room thermostat electrically connected 
+to a solenoid valve in the liquid line. With this combina- 
+tion, a suction pressure control is used to start and stop 
+the compressor. Temperature recorders should be 
+placed on or near the control panel, with feeler or thermal 
+elements located in the different storage spaces. In a 
+multiple system with rooms at various temperatures, an 
+adjustable back-pressure regulating valve can be installed 
+in the suction line from the high temperature rooms. 
+
+The flow of refrigerant to individual unit coolers or 
+plate coils is controlled by thermostatic expansion valves. 
+
+Where a cold storage plant includes a room that must 
+be maintained at 10 F (for frozen products), a separate 
+compressor is usually needed. The compressor for this 
+10 F space is equipped with low and high pressurestats, 
+and is started and stopped by a room thermostat. No 
+other room control devices are necessary. 
+
+Operating and Maintenance Procedures 
+
+Operators at work in the machine room of a cold 
+storage plant must be constantly alert to unusual noises, 
+heavy vibration, hot motors, loose belts, and to slow 
+starting of the unit. 
+
+DEFROSTING of unit coolers is best done by water 
+defrosting. If faucet water is too cold to bring about a 
+rapid thaw, hot water must be used, but in no case should 
+the temperature of water sprayed over the coils be above 
+100 F. 
+
+In the 10 F room, defrost the plate coils by scraping 
+and brushing; it is best to use wooden paddles for this 
+operation, to avoid injuring the coils. Never let frost 
+accumulate to the point where air passages are blocked. 
+
+In all cold storage rooms, avoid unnecessary or pro- 
+longed opening of the doors. 
+
+
+
+127 
+
+
+
+Condenser spray nozzles and strainers should be 
+cleaned weekly. Scrub the condenser coils and collecting 
+pan monthly. If chemicals must be used in water treat- 
+ment, see that they are replenished daily. Where a plant 
+is equipped with receiver sight gages, check the liquid 
+refrigerant level at least once each shift, after the com- 
+pressor has been shut down. 
+
+If mold occurs, remove the stored products to another 
+storage space, turn off the refrigerant supply, and spray 
+walls and ceiling with a strong solution of trisodium 
+phosphate (1 lb to each gal of water). After the sprayed 
+surfaces have dried, rinse them with clean water, and 
+let them thoroughly dry again. Scrub the floor with old 
+brooms or brushes, then rinse with clear water. 
+
+Since mold growth is accelerated by pockets of dead 
+air, check the air circulation in the affected space. It may 
+be necessary to reposition air outlet louvers. Painting 
+the walls and ceilings with a standard refrigerator enamel 
+(but not with cold water paints or with paints containing 
+linseed oil) will help to prevent future growth of mold. 
+
+PREVENTIVE MAINTENANCE is better than waiting 
+for an adverse condition to develop, and then correcting 
+it. Make these maintenance checks periodically; schedule 
+them so that all items receive an inspection during some 
+specified period, either a month or a week. Necessary 
+repairs are more easily accomplished in this way than 
+if they were all made at one time. 
+
+If these inspections disclose evidence of rust, you 
+will have to rely upon constant cleaning, and the applica- 
+tion of paint or varnish to the rusting surfaces, as the 
+only practicable remedy. Most of the inhibitors commonly 
+used in brine sprays for rust control are harmful to food 
+products. It will only be safe to use a sodium chloride 
+brine solution in brine spray units serving storage rooms 
+for perishable food. Since a certain amount of brine mist 
+is carried over into food storage spaces with air from 
+the spray unit, inhibitors cannot be used. 
+
+OPERATING LOGS are a very important factor in 
+maintenance and repair. Conditions recorded in the log 
+provide guidance for the supervisor, and for succeeding 
+operators. 
+
+Items that should be recorded in the operating log 
+include the following: temperature recordings; receipt 
+
+
+
+128 
+
+
+
+of large shipments of foodstuffs; unusual conditions that 
+could affect plant operation; necessary repairs accom- 
+plished; items covered in preventive maintenance inspec- 
+tion. 
+
+REFRIGERATOR CONTROL SYSTEMS 
+
+The types of motors used to drive refrigerators may 
+be hermetic (sealed in), or open. Hermetic motors are 
+installed inside the compressor dome, and drive the com- 
+pressor directly. Open motors drive the compressor 
+either directly, or by means of a belt. 
+
+The electrical systems of late-model refrigerators 
+comprise motor, motor control, starting switch, and 
+cabinet light and switch. There may also be a condenser 
+motor fan and an ultraviolet-ray lamp. 
+
+Any recent book on refrigeration will show wiring 
+diagrams of the types of units in common use. If you 
+have studied the training course, Basic Electricity ,Nav- 
+Pers 10086, these diagrams should be understandable. 
+However, the electrical aspects of servicing a unit require 
+the aid of an electrician, except for such adjustments as 
+are specifically mentioned in this chapter. 
+
+REFRIGERANT CONTROLS 
+
+We have already seen how the automatic expansion 
+valve responds to pressure changes, and the thermostatic 
+expansion valve responds to a rise of temperature within 
+the thermal bulb. Hiese valves are equipped with ad- 
+justing screws that make it possible for the unit operator 
+to adjust pressure, or to raise or lower superheat. 
+
+You remember that as pressure decreases on the low 
+pressure side of an automatic expansion valve, the valve 
+opens to allow more refrigerant to enter the evaporator. 
+In other words, the tension of the adjusting spring, exerted 
+against the diaphragm, is greater than the pressure 
+within the diaphragm. As soon as the pressure within 
+the diaphragm becomes great enough to overcome spring 
+tension, the valve closes. 
+
+Adjustment can be made by turning the adjusting 
+screw counterclockwise to lower pressure, and clock- 
+wise to increase it. 
+
+
+
+129 
+
+
+
+In the thermostatic expansion valve, increase in tem- 
+perature causes the liquid in the bulb to expand. The 
+resulting increase in pressure, transmitted to the dia- 
+phragm, counteracts the spring tension, and causes the 
+needle valve to open after the compressor starts and 
+lowers the evaporator pressure. As temperature (and 
+pressure) in the bulb decreases, the spring tension be- 
+comes greater than the pressure of the fluid on the dia- 
+phragm, and the needle valve closes after the compressor 
+stops. 
+
+Adjustment can be made by turning the screw counter- 
+clockwise to lower the superheat, and clockwise to raise 
+it. Superheat should be set according to the manufac- 
+turer's instructions for the equipment; if no instructions 
+are available, Navy specifications require that the super- 
+heat be set somewhere between 4 and 12 F. Superheat 
+readings are derived by subtracting evaporation tem- 
+peratures from tail coil temperatures. Note: Never 
+attempt to adjust expansion valves except as a last re- 
+sort and after all other probable troubles have been 
+eliminated. 
+
+Motor Controls 
+
+Automatic refrigeration provides correct tempera- 
+tures with a minimum of attention from the operator of 
+the unit. One method of ensuring the proper temperature 
+is to stop the motor when the correct temperature is 
+reached. The second method is to stop the flow of re- 
+frigerant when the correct temperature is reached. This 
+latter method is the one generally used in multiple com- 
+mercial systems, but it is seldom used for single re- 
+frigerating units. 
+
+The temperature of the refrigeration unit must be 
+maintained within a certain predetermined range. If you 
+allow the temperature to fall below the low limit, the 
+stored food will spoil by slow freezing. Accordingly, 
+some type of motor control must always be provided to 
+cut out the unit when low temperature limit is reached, 
+and to cut it in when unit temperature again rises. 
+
+PRESSURE AND THERMOSTATIC CONTROLS may 
+be any device which will change position in response to 
+a temperature or pressure variation. The one most 
+
+
+
+commonly employed is the diaphragm device. "Die pres- 
+sure changes may come either from the confined liquid, 
+or from the low pressure side of the system. When the 
+system pressure is great enough to offset atmospheric 
+pressure plus any spring pressure present, the resulting 
+movement of the bellows closes a switch, and allows 
+current to flow to the motor. When temperatures and 
+pressures decrease, the diaphragm will collapse, and the 
+switch will open and cut off current flow. 
+
+TEMPERATURE CONTROL DIFFERENTIAL AND 
+RANGE ADJUSTMENT are also provided on modern 
+units, since it may sometimes be necessary to adjust the 
+temperature limits themselves, as well as to maintain 
+the predetermined limits. 
+
+The range adjustment involves raising or lowering 
+both limits by the same amount. To obtain a setting that 
+is either warmer or colder than the existing one, it is 
+only necessary to turn an indicated knob, or a calibrated 
+dial. The adjustable force may be weight, although more 
+usually it is a spiral spring. This force acts upon the 
+diaphragm whether the thermostatic switch that controls 
+current flow is in the cut-in or the cut-out position. 
+
+An adjustment that establishes a different range be- 
+tween cut-in and cut-out temperatures is a differential 
+adjustment. It involves a change in the number of de- 
+grees between the high and low points —a change that does 
+not take place in a simple range adjustment. However, 
+the differential adjustment cannot take place without a 
+range adjustment also being made, although a range ad- 
+justment can be made without a differential adjustment 
+being involved. 
+
+What the differential adjustment actually does is to 
+modify the cycling time. This is not an adjustment that 
+can safely be made by every unit operator. Never 
+attempt to change the cycling interval of a system unless 
+you thoroughly understand what you are doing. 
+
+Overload Protection 
+
+Essentially, the efficiency of a Refrigeration unit is 
+determined by the degree to which heat can be removed 
+from the food stored in the cabinets. This heat usage, 
+or service load, is affected not only by the produce to be 
+
+
+
+131 
+
+
+
+cooled, and the volume of this produce, but also by three 
+factors having to do with changes of air in the cabinet. 
+These factors are as follows: 
+
+1. Temperature difference between exterior and in- 
+terior of the cabinet. 
+
+2. Air changes in cabinet. 
+
+3. Lights and motors used in the unit. 
+Refrigerators must be protected against too much 
+
+current draw, and against overheating. It is also neces- 
+sary to guard against overloading the cabinet, since if 
+this occurs, little or no refrigeration will take place. 
+The doors to a unit must not be opened unnecessarily, 
+nor left open needlessly. 
+
+Defrosting 
+
+The need for periodic defrosting arises from the fact 
+that moisture from the air freezes on the surface of the 
+cooling coil. This layer of frost acts as an obstruction 
+to heat flow. The rate at which this frost layer builds up 
+is accelerated by such factors as frequent opening of the 
+cabinet door, humidity of the outside air, and the moisture 
+content of the product stored. 
+
+Many of the refrigerator models installed recently, 
+especially those containing frozen food units, have auto- 
+matic defrosting controls. Defrosting time is determined 
+by one of the following automatic devices: 
+
+1. An electric clock w4ach defrosts the unit at spec- 
+ified intervals of time. 
+
+2. A defrosting device which defrosts the unit on the 
+basis of number of times the refrigerator is opened. 
+
+3. A clock which runs only when the unit is on cur- 
+rent, and which defrosts after a specified running time. 
+
+In warehouses, and in other large refrigeration units, 
+the defrosting operation must be started manually. In 
+systems where a defrosting pump is used, put the selector 
+switch at OFF, stop the unit, and remove the condensate 
+drain cap. Place the lower pump hose in a bucket of 
+water having a temperature of from 100 to 120 F. When 
+the pump is operated, water from the headers will spray 
+on the evaporator. After about 10 minutes, and after 
+making sure that the unit is thoroughly drained, you can 
+
+
+
+132 
+
+
+
+replace the hose, recap the condensate drain, start the 
+unit, and turn the selector switch to AUTOMATIC. 
+
+If you are dealing with an old model refrigerator, you 
+will have to figure out the defrosting method, especially 
+if the manufacturer's instructions are no longer avail- 
+able. The older types, manufactured 25 years ago, are 
+equipped with manual defrosting switches. Others are 
+equipped with semiautomatic controls; the defrosting 
+period starts when the indicated button is pushed, but the 
+unit automatically returns to operation when the defrost- 
+ing is accomplished. 
+
+OPERATION AND 
+MAINTENANCE OF REFRIGERATORS 
+
+The first step to learn in the operation and care of re- 
+frigerating units is to keep the refrigerator, and the areas 
+surrounding it, scrupulously clean. Small refrigerators 
+must be cleaned every week, and always after defrosting. 
+Cold storage rooms should be thoroughly cleaned at least 
+once every 3 months. However, the units should never 
+be hosed down, since water may seep into the insulation 
+and cause it to deteriorate. Washice trays, food shelves, 
+and interior walls with soap and warm water, and rinse 
+off with a mild solution of baking soda and water (about 
+1 tablespoonful of soda to 4 quarts of water). Wipe the 
+door gaskets daily with a damp cloth, to remove grease 
+or oil. 
+
+When a small unit is received with the refrigerant 
+pumped down, it should be started by first installing 
+service gages, opening service valves on the condensing 
+unit, testing for refrigerant leaks, and then starting the 
+compressor. Tliese units will probably be accompanied 
+by the manufacturer's instruction book, and you should 
+follow the procedures outlined there. 
+
+To start the compressor, close the manual switch, set 
+the selector dial, and plug the cord into the power supply 
+outlet. Since the receiver stop valve is still closed, the 
+compound gage should drop rapidly, while the pressure 
+gage shows a slow increase in discharge pressure. 
+
+If the refrigerant is Freon 12, partly close the suction 
+service valve as soon as suction pressure drops to 35 
+percent, and open the receiver stop valve. Over an 
+
+
+
+133 
+
+
+
+hour's time, gradually open the suction service valve, 
+watching to see that suction pressure does not rise above 
+35 psi. 
+
+Check the refrigerant charge, to see if any refrigerant 
+should be added to the system. Start the unit and after it 
+has operated for a while, check the temperatures at the 
+following points: compressor, condenser, liquid line, 
+evaporator, and suction line. At the same time, listen to 
+the sound that the expansion valve is making. All of these 
+checks will help the operator to know whether there is 
+sufficient refrigerant to make the expansion valve operate 
+in accordance with the instruction provided. 
+
+You can then check the oil level of the compressor, 
+and check belt alignment and tension. 
+
+Before opening the electrical switch box to put the unit 
+into operation, wipe the unit to remove any oil or dust 
+that has collected. 
+
+To ensure the proper operation and maintenance of 
+any refrigeration unit, there should be a systematic 
+schedule of inspections, tests, and checks. The best con- 
+trol is to maintain a daily operating log, upon which 
+hourly recordings are made of machine room tempera- 
+ture; compressor speed (where variable speed com- 
+pressor operation is possible); gage and temperature 
+readings in the suction line and the discharge line of the 
+compressor; gage and temperature readings in the con- 
+denser; temperature of the liquid refrigerant; and the 
+temperatures of the various refrigerating spaces. A 
+form such as that illustrated in figure 4 -7 will be adequate. 
+
+Machine rcom temperature, water supply in the con- 
+denser, and compressor rpm represent conditions; the 
+remaining gage and temperature readings represent re- 
+sults. With this type of operating log as a guide, it is 
+often possible to determine what corrective measures 
+are required when the plant fails to operate properly. 
+
+The principal steps necessary to put a unit into oper- 
+ation are: testing for level; purging the system of air; 
+installing the service gages; testing for leaks; charging 
+with refrigerant; making an over-all check of the equip- 
+ment; checking the oil level; checking the control valves; 
+and checking the motor oil valves. 
+
+Besides the instruction books issued by the manufac- 
+turers of refrigeration equipment, it would be wise to 
+
+
+
+134 
+
+
+
+
+
+ae 
+t- 
+
+
+V* 
+
+M 
+
+5 
+< 
+x 
+
+■ 
+
+or 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+SPACE 
+
+
+•< 
+Of 
+Ml 
+
+a. 
+x 
+
+
+>- 
+
+a v 
+<l 
+
+a 
+
+
+•n 
+
+
+•n 
+
+
+
+
+
+
+
+
+
+
+• 
+
+
+
+
+o 
+
+LU 
+< 
+
+
+Ul 
+
+l- 
+Z 
+UJ 
+
+
+*x 
+
+
+
+
+
+
+
+
+i 
+
+
+
+
+
+
+
+
+
+
+OC 
+LU 
+
+o 
+or 
+
+IL 
+LU 
+
+en 
+
+
+X 
+1- 
+OC 
+
+< 
+
+O 
+
+u 
+
+
+h 
+
+
+> 
+
+
+Oo 
+
+
+•■v 
+>- 
+
+
+
+
+
+
+> 
+
+
+o 
+
+
+0- 
+
+
+X 
+
+
+
+
+
+
+0* 
+
+
+
+
+
+
+rrs 
+
+*v 
+t 
+
+
+00 
+
+
+^0 
+
+
+
+
+H 
+Ul 
+M 
+
+U 
+
+U 
+
+
+|L 
+0 
+
+
+
+
+
+
+
+
+o 
+
+
+
+
+
+
+o 
+
+■v. 
+
+
+
+
+WEATHER 
+
+
+si 
+
+
+lb 
+
+0 
+
+
+r*> 
+
+
+J5 
+
+
+
+
+<s 
+
+
+
+
+O 
+h- 
+
+
+v» 
+-V 
+
+
+
+
+H 
+
+
+u. 
+■ 
+
+
+00 
+
+
+r4 
+Oo 
+
+
+o 
+
+Oo 
+
+
+O 
+Oo 
+
+
+
+
+4" 
+0O 
+
+
+>~ 
+
+Oo 
+
+
+Oo 
+
+
+12 LIQUID 
+
+
+S- 
+
+E5g 
+
+
+o 
+
+
+/ 
+
+
+* 
+
+
+o 
+
+
+\ 
+
+
+o 
+
+
+o 
+
+
+0 
+
+
+i 
+
+Li- 
+
+
+
+
+u. 
+
+0 
+
+
+
+
+rV 
+OO 
+
+
+VJD 
+
+
+
+
+
+
+or 
+
+
+«" 
+
+
+IV 
+
+
+^SER 
+
+
+5 
+
+5 
+
+
+H, 
+e 
+
+
+o 
+
+09 
+
+
+w 
+oo 
+
+
+O 
+
+oo 
+
+
+s 
+
+
+
+
+
+
+o 
+or 
+
+
+SL 
+
+
+§L 
+
+
+LU 
+
+Q 
+
+
+**: 
+
+UJ -J 
+
+
+IL 
+0 
+
+
+O 
+-A 
+
+
+a 
+
+
+e? 
+
+
+
+
+o 
+
+
+
+
+00 
+
+
+00 
+
+U 
+
+
+*> 
+
+
+CON 
+
+
+HO- 
+
+i| 
+
+
+51 
+
+
+
+
+
+
+T 
+•V 
+
+
+
+
+7" 
+
+•V 
+
+
+
+
+-V 
+
+
+> 
+
+
+
+
+
+
+in 
+< 
+
+u 
+
+
+Ul 
+
+1 
+
+
+W 
+
+
+AT 
+O 
+
+
+XT 
+
+o 
+
+
+IT 
+
+
+XT 
+
+o 
+
+
+
+
+*r 
+
+r\ 
+
+
+V 
+
+O 
+
+
+o 
+
+
+
+
+z 
+< 
+
+ae 
+
+u 
+
+
+
+
+** 
+
+V 
+
+S 
+
+
+r 
+
+•r 
+T 
+
+
+*■ 
+
+%r 
+
+1 
+
+
+Q 
+
+•J 
+O 
+
+o 
+
+
+r 
+
+i 
+
+
+
+
+
+
+"s 
+
+J 
+
+
+
+
+OC 
+
+
+
+
+* _j 
+
+JUU 
+
+_J >- > 
+
+D uj UJ 
+
+a) _j 
+
+
+J. 
+
+o 
+
+
+O 
+
+
+J. 
+
+O 
+
+
+o 
+
+
+i 
+
+o 
+
+
+
+
+o 
+
+
+o 
+
+
+< 
+
+o 
+
+
+LU 
+
+QC 
+
+
+o 
+
+
+'4 
+
+
+rV 
+
+
+
+
+
+
+> 
+
+
+
+
+
+
+
+
+Of 
+
+
+
+
+COMP 
+
+
+w 
+
+o 
+a: 
+
+
+u. 
+a 
+
+
+rV 
+>0 
+
+
+«-* 
+
+
+> 
+
+
+> 
+
+
+
+
+
+
+•« 
+
+
+CO 
+
+
+
+
+a 
+
+
+-I s 
+
+
+
+
+s 
+
+
+0- 
+
+
+
+
+
+
+
+
+o 
+
+
+o 
+
+
+
+
+
+
+z 
+
+"O 
+
+
+u. 
+
+
+CD 
+
+
+> 
+
+
+N» 
+
+
+> 
+
+1 
+
+
+
+
+
+
+*■» 
+
+
+o 
+
+
+
+
+
+
+, t- 
+
+u. <-» 
+
+
+
+
+
+
+
+
+N 
+
+
+
+
+
+
+
+
+o 
+
+
+
+
+
+
+of O j 
+o. w * 
+
+s*« 
+
+
+
+
+u 
+
+
+o 
+
+
+
+
+O 
+
+
+
+
+*T> 
+
+
+o 
+>• 
+
+■ 
+
+
+o 
+> 
+
+1 
+
+
+o o a u. 
+<OUe 
+
+
+0o 
+
+
+c> 
+
+Cto 
+
+
+> 
+Oo 
+
+
+oc 
+
+
+
+
+tr\ 
+V 
+
+
+0* 
+
+
+O^ 
+
+
+UJ 
+X 
+
+
+o 
+o 
+
+o 
+
+
+o 
+R 
+
+o 
+
+
+o 
+o 
+
+r-i 
+o 
+
+
+! ( 
+
+
+
+
+o 
+
+
+o 
+o 
+
+
+
+
+
+: 
+
+
+
+provide yourself with a copy of Machinist's Mate 1 and C, 
+NavPers 10525. Chapter 11 of this training course con- 
+tains a great deal of helpful information, as well as a 
+trouble -diagnosis chart. Refrigeration, Air Conditioning, 
+Evaporative (Desert) Cooling and Ventilation, War De- 
+partment Technical Manual 5-670, is another excellent 
+guide to the proper operation and maintenance of refrig- 
+erating and air conditioning equipment. This text, also, 
+has a very practical and complete trouble -shooting chart. 
+
+Testing for Levelness 
+
+Before starting up any new refrigeration installations, 
+use a spirit level to test the levelness of cabinets, con- 
+densing units, and evaporative condensers. Where nec- 
+essary, use shims, washers, or anchor plates, to ensure 
+that the equipment is level. 
+
+Purging Air 
+
+As much vacuum as possible must be drawn on all 
+new or overhauled installations, in order to remove air 
+and moisture from the system. 
+
+A separate vacuum pump must be used. If none is 
+available, you can improvise one by using a spare 1/3 
+hp compressor connected to a 1/3 or 1/4 hp motor. 
+Connect the suction side of the vacuum pump to the suc- 
+tion service valve of the refrigerator compressor, and 
+turn the valve to the halfway position, so that vacuum is 
+drawn from compressor crankcase and suction line back 
+through the evaporator, expansion valve and liquid line, 
+to the receiver stop valve (king valve) if closed. If the 
+receiver stop valve, condenser stop valve, and discharge 
+service valve are open, there will be complete evacua- 
+tion; the vacuum pump will draw back through the receiver 
+and condenser to the compressor discharge valve plate 
+in the head of the compressor. 
+
+Connect a length of copper tubing to the discharge 
+outlet of the vacuum pump. Operate the pump until you 
+have a vacuum of at least 25 inches. Then submerge the 
+other end of the tubing in a bottle of clean compressor 
+oil; the end should be 2 or 3 inches below the surface of 
+the oil. Continue to operate the vacuum pump. When 
+
+
+
+136 
+
+
+
+bubbles cease to appear in the oil, you have obtained a 
+deep vacuum. Maintain this for 5 minutes, then stop the 
+pump. 
+
+If there are leaks in the system, air will enter under 
+the force of atmospheric pressure. Allow 15 minutes, 
+then start the vacuum pump again. If bubbles now appear 
+in the oil in which the tubing is submerged, examine and 
+tighten the joints in the line, including the line from the 
+suction service valve to the vacuum pump; then repeat 
+the test. When no bubbles appear the system is ready 
+for charging. If the bubbles persist, the system must be 
+tested, as described later in the section, Testing for 
+Leaks. 
+
+Purging the air from a system already in operation, 
+when an accumulation of moisture must be eliminated, 
+is done as follows: 
+
+1. Close down the system. 
+
+2. Drain off the refrigerant and air. 
+
+3. Circulate heated air (240 F) through the system 
+for several hours. 
+
+4. Evacuate the remaining moisture, by using a vac- 
+uum pump, with a vacuum indicator in the pump suction 
+line. 
+
+5. Connect the pump suction line to the refrigeration 
+system charging connection; close the refrigerant circuit 
+to atmosphere, and open the charging inlet. 
+
+6. When most of the moisture has been evacuated, 
+the indicator will show a drop in temperature. When the 
+temperature is 35 F, open the system at the point farthest 
+from the pump, and draw in air. 
+
+7. Close off this opening, and evacuate again until the 
+temperature drops to 35 F. 
+
+At this point, the evacuation is complete, and you can 
+close the charging valve, and stop the vacuum pump. 
+
+Installing Service Gages 
+
+Service gages come in the form of a gage manifold, 
+with the necessary valves and connections. Hie pressure 
+gage is on one side, and the compound gage on the other. 
+To install these gages, proceed as follows: 
+
+1. Remove the cap of the compressor suction service 
+valve, and turn the valve stem outward, as far as it will 
+
+
+
+137 
+
+
+
+go, to its back seat. This closes off the service gage 
+port from the compressor crankcase and suction line. 
+
+2. Remove the plug from the gage port, and replace 
+it with a flared tube connector fitting. 
+
+3. Connect the flared tube fitting with the flexible tube 
+on the 30-inch vacuum, 150-lb compound gage side of the 
+manifold. 
+
+4. Move the valve stem of the suction service valve 
+inward, off the back seat, about 1/2 turn, and tighten the 
+gland nut. 
+
+5. Crack the valve on the compound gage side of the 
+manifold, to allow air in the flexible line to escape through 
+the service drum connection. 
+
+6. Repeat the same procedures, to connect the pres- 
+sure gage side of the gage manifold to the service port 
+of the DISCHARGE service valve. 
+
+To open the condenser service valve (if installed), 
+remove the valve cap, and then turn the valve stem out- 
+ward 8 or 10 turns, or until it back seats. Tighten the 
+gland nut, and replace the valve cap, pulling it up until it 
+just compresses the gasket. Next, slightly open the com- 
+pressor discharge service valve. Never start a com- 
+pressor with the discharge service valve closed. 
+
+Open the receiver stop (or king) valve by removing 
+the cap and cracking the valve until the compound gage 
+reads 50 psi. Then close the valve, and tighten the gland 
+nut. 
+
+Testing for Leaks 
+
+Small leaks in a system cannot be located, regardless 
+of the method of detection, unless the pressure inside 
+the system is from 40 to 50 psi. There is always suffi- 
+cient pressure in the high pressure side of the system, 
+but on the low side, pressures are sometimes only slightly 
+above zero psig. To test for leaks, therefore, you must 
+increase pressure on the suction side by bypassing dis- 
+charge pressure from the condenser to the suction side, 
+through the service gage manifold, when the compressor 
+is shut down. 
+
+If you are going to test for leaks in a system using 
+methyl chloride as refrigerant, make sure that the work- 
+ing space is well ventilated, before you light off the torch. 
+Remember, this vapor is highly flammable. 
+
+
+
+138 
+
+
+
+The halide torch, illustrated in figure 4-8, is the best 
+device for testing for leaks in Freon 12 or methyl chloride 
+systems. Keep the flame of the torch as low as possible, 
+so that even a small refrigerant leak will cause the flame 
+to change color. Hie torch should show a blue flame when 
+lighted, and this will change to a greenish flame when it 
+
+
+
+
+1. CHIMNEY 
+
+2, FLAME RING SCREW AND HUT 
+X FLAME RING 
+
+4. CLAMP WASHER 
+
+5. CHROMEL SCREEN 
+
+6. MIXING VENTURI 
+
+7. FUEL JET 
+
+8. VALVE STEM AND WHEEL 
+ASSEMBLY, GENERATOR VALVE' 
+BODY ONLY. AHO BRASS 
+PRIMING CUP 
+
+9. FUEL TANK 
+
+
+
+■K>. BASE CAP 
+
+11. FINE WICK SCREEN 
+
+12. COARSE WICK SCREEN 
+1]. WICK ASSEMBL Y 
+
+I*. BRASS DISK 
+
+15. EXTRA FUEL JET 
+
+14. EXTRA BASE CAP WASHER 
+
+17. JET CLEANING WIRE 
+
+18. COMPOSITION CASE 
+
+19. CASE SETSCREW 
+
+20. METAL SAMPLING TUBE ONLY. 
+SAMPLING TUBE HUT, AH D 
+SAMP L IMG TUBE FERRULE 
+
+
+
+Figure 4-8.-Halide torch, alcohol type. 
+
+139 
+
+
+
+contacts a refrigerant leak. If it burns with a greenish 
+flame when lighted, there is refrigerant in the air. Go 
+over all joints, especially flared tube nuts, fittings, sweat 
+connections, and gasketed joints, 
+
+A sulfur candle is used to test for ammonia leaks. 
+When its flame comes in contact with ammonia fumes, a 
+small white cloud is formed. 
+
+A soap and water solution can be used to test any sys- 
+tem. It can be applied with a soft brush, but you must 
+wait until all bubbles have disappeared from the solution. 
+Then, if bubbles appear after it has been brushed on to 
+the joints or tubing where leakage is suspected, you know 
+that they are caused by the escaping refrigerant. 
+
+Charging With Refrigerant 
+
+If a reserve supply of refrigerant is maintained in the 
+receiver, small leaks will not cause a shortage. How- 
+ever, if the system does not have a full operating charge, 
+or if it is a new installation delivered with only a holding 
+charge (that is, enough refrigerant to maintain pressure, 
+but not enough to charge the system), refrigerant must 
+be added. 
+
+It is a simple matter to check on the liquid level on 
+systems where liquid level indicators are installed. On 
+systems not so equipped, you will find it advisable to in- 
+stall a bull's-eye fitting, or sight glass, in the liquid line, 
+preferably near the receiver. 
+
+To install a sight glass, close the receiver service 
+valve, and operate the condensing unit, with thermostat 
+or pressure control blocked out. When the suction gage 
+reads zero psi, stop the condensing unit. Disconnect the 
+liquid line from the receiver service valve, and connect 
+it to the sight glass. Then use a short tube and fitting to 
+connect the sight glass to the receiver service valve. If 
+there is not enough liquid refrigerant in the line, bubbles 
+will form, and can be seen as they pass through the sight 
+glass. 
+
+In adding refrigerant to the system, first make sure 
+that you have the right refrigerant cylinder. Freon con- 
+tainers are orange; methyl chloride containers are gray 
+with a red top; ammonia cylinders are black with a brown 
+top. Weigh the cylinder and record its weight. Keep it 
+
+
+
+140 
+
+
+
+upright while using it; if it tips, refrigerant may be fed 
+into the compressor, causing broken compressor valves 
+or other damage. 
+
+Connect the cylinder outlet and the bottom center con- 
+nection of the service gage manifold with a 3-ft length of 
+tubing; leave the manifold connection loose at first. Open 
+the cylinder valve, and when air is purged out of the 3-ft 
+tube, tighten the connection at the gage manifold. 
+
+While the refrigerant is being charged, both the com- 
+pound and the pressure gage sides of the manifold must 
+be connected, to indicate suction and discharge pressures. 
+
+As the refrigerant gas is discharged from the cylinder, 
+both the temperature and the pressure in the cylinder will 
+drop. Eventually the cylinder may frost, and delivery 
+pressure may drop so low that it takes an undue amount 
+of time to recharge the refrigeration system. The safe 
+way of maintaining the cylinder temperature and pres- 
+sure is to set it, still upright, in a pail of hot water (120 
+to 150 F). 
+
+During this recharging, you must watch the compound 
+gage, and if it rises above proper charging temperature, 
+or pull-down pressure, you must lift the gas cylinder out 
+of the hot water until pressure again drops too low. You 
+must also keep checking the system for liquid level; but 
+first turn off the gas cylinder outlet valve, and lift the 
+cylinder out of the hot water. When the refrigerant 
+charge reaches normal level, close the cylinder valve, 
+then close the valve on the gage manifold, and remove 
+the connecting tube. 
+
+Checking Equipment 
+
+When putting new equipment into operation, and even 
+when starting up a system that has been out of operation 
+for a few hours, you should give the entire system a 
+checkover. Use a straightedge to ensure that compressor 
+and motor PULLEYS ARE IN LINE. Check the belt ten- 
+sion. Remember that if there are 2 or more V-belts on 
+one drive, they must have identical tension; otherwise, 
+one will carry more than its share of the load, will over- 
+heat, and wear out. When one V-belt of a multiple set 
+must be replaced, change the whole set, in order to en- 
+sure uniformity of length and tension. 
+
+
+
+141 
+
+
+
+Before STARTING THE COMPRESSOR MOTOR, see 
+that the compressor discharge service valve is open, and 
+the gage manifold properly connected. Check the oil 
+wells of open motors. When you start up the system, you 
+may be starting with a warm evaporator in a warm re- 
+frigerator; this could result in overloading of the con- 
+densing unit motor. You might throttle your suction valve 
+for a few minutes, until evaporator temperature drops 
+to 35 F. 
+
+After starting the compressor, watch the GAGES on 
+the gage manifold. The pressure gage should rise slowly, 
+and the compound gage drop rapidly, since the receiver 
+service valve is still closed. When suction pressure 
+reads 35 psi for a Freon 12 system (25 psi for methyl 
+chloride), open the receiver service valve and close the 
+suction service valve enough to maintain the pressure at 
+this level. 
+
+OIL from the compressor crankcase mixes readily 
+with Freon 12, and is carried through the system. Hie 
+amount of oil in transit through the system depends upon 
+the amount of refrigerant, size and temperature of the 
+evaporator, and velocity of the refrigerant vapor through 
+the evaporator coil and the suction line. It does not de- 
+pend upon the amount of oil in the crankcase. Where the 
+crankcase is small, and the amount of oil in transit is 
+large, it is quite possible that the oil left in the crankcase 
+is inadequate to lubricate the compressor. 
+
+There is no accurate way of estimating how much oil 
+will travel with the refrigerant, so the feasible method 
+is to watch the crankcase oil level, and add as much as 
+is necessary. After the system reaches equilibrium, the 
+oil returns to the compressor on the suction side as fast 
+as it leaves on the discharge side. It is good procedure 
+to check the oil level 2 hours after the system is started, 
+and then check again on the following day. 
+
+The DEVICES CONTROLLING REFRIGERANT FLOW 
+must also be checked. TTiese controls are the expansion 
+valves, the float valves, and the capillary tubes. The 
+automatic expansion valve is a constant outlet pressure 
+valve, and the correct setting is that pressure which 
+corresponds to evaporator pressure when the refrigera- 
+tor is at desired temperature and the evaporator is fully 
+active. 
+
+
+
+142 
+
+
+
+This pressure, of course, depends upon the refriger- 
+ant used, and the size of the evaporator. In small, domes- 
+tic units, automatic expansion valves are set to hold 
+evaporator pressures at from 14 to 18 psi for Freon 12 
+systems, and from 8 to 11 psi for methyl chloride 
+systems. 
+
+The thermostatic expansion valve, on the other hand, 
+is a constant superheat valve. Do not set this valve until 
+the refrigerator has reached the normal operating tem- 
+perature range, and has gone several times through the 
+operating cycle. Then adjust the valve so as to keep the 
+evaporator fully active during the last three-quarters of 
+the condensing unit running cycle. 
+
+Float valves, both high and low side, are actually non- 
+adjustable. The high-side float, however, operates on a 
+balanced charge, and you know that it is correctly oper- 
+ating if, at the end of the running period, the evaporator 
+is fully frosted. As regards the low-side float, the 
+amount of charge is not critical, since the function of the 
+float is to maintain the level of the refrigerant in the 
+evaporator. 
+
+The capillary tube is similar to the high-side float 
+valve, except that it continues to pass refrigerant into 
+the evaporator even after the condensing unit stops. Hie 
+capillary tube is functioning properly if the evaporator 
+is completely frosted at the end of the running period. 
+
+LOW PRESSURE CONTROL is set to cut in at 28.5 
+psi, corresponding to a temperature of 30 F. The usual 
+temperature range for a Freon 12 system that will main- 
+tain an average evaporator temperature of 20 F is from 
+22 F to 18 F. The pressure corresponding to 22 F is 
+22.5 psi, but a margin of 6 psi has to be allowed because 
+the expansion valve requires a 6 psi drop in evaporator 
+pressure before it opens. 
+
+To operate a Freon 12 system on a defrosting cycle, 
+set the low pressure control to cut out the condensing 
+unit at 19.7 psi (corresponding to 18 F), and to cut it in 
+at 33.5 psi (36 F). A pressure of 33.5 psi assures de- 
+frosting of the corners and bottom of the evaporator 
+before it starts up. Once the condensing unit starts, 
+evaporator pressure will quickly drop to 22.5 psi, and 
+an average operating pressure of 21 psi (20 F) will be 
+maintained. 
+
+
+
+143 
+
+
+
+Radio Interference 
+
+
+
+Sometimes a slight amount of radio interference 
+occurs when a refrigerator stops. Hiis situation can 
+usually be remedied by grounding the motor frame, per- 
+haps to a water pipe. However, the occurrence of exces- 
+sive interference whenever the unit is started or stopped 
+indicates that there is a loose connection, or else some 
+defect in the starter mechanism of the motor. If the 
+latter is the case, it may be necessary to have an elec- 
+trician look over the motor, to determine the exact cause. 
+
+It is possible for static charges to be built up in belt- 
+driven compressors, and as the static electricity dis- 
+charges, to cause radio interference. To eliminate this 
+interference, the motor and compressor should be 
+grounded together. 
+
+
+
+TROUBLE SHOOTING 
+
+
+
+Faulty operation of any refrigeration or air condition- 
+ing system is indicated by very definite symptoms. 
+These symptoms may be caused by one or more incor- 
+rect conditions which must be eliminated in a step by 
+step process of corrective measures. The following 
+chart of symptoms, their causes and correctives, will 
+assist the Utilities Man in correcting faulty operation 
+quickly and efficiently. 
+
+
+
+TROUBLE DIAGNOSIS CHART 
+
+WATER COOLED CONDENSERS 
+
+
+
+Symptom or 
+difficulty- 
+
+
+
+Condition may be 
+due to 
+
+
+
+Correction 
+
+
+
+High head 
+pressure 
+
+
+
+Air or noncondensable 
+
+gas in system 
+Inlet water warm or 
+
+insufficient water 
+
+flowing through 
+
+condenser- 
+
+
+
+Purge air from con- 
+denser. 
+
+Check for obstruc- 
+tion in condenser 
+water supply 
+strainer or par- 
+tially closed 
+valve. 
+
+Check water regu- 
+lating valve. 
+
+
+
+144 
+
+
+
+WATER COOLED CONDENSERS—Continued 
+
+
+
+Sympton or 
+difficulty- 
+
+
+Condition may be 
+due to 
+
+
+Correction 
+
+
+
+
+Too much gas in con- 
+denser. 
+
+Condenser clogged or 
+limed. 
+
+Too much refrigerant 
+in system. (Conden- 
+ser tubes submerged 
+in liquid refrigerant.) 
+
+
+Clean condenser 
+water tubing. 
+
+Draw off refriger- 
+ant into service 
+drum. 
+
+Vent condenser 
+(water side). 
+
+
+Low head 
+pressure 
+
+
+Too much water flow- 
+ing thru condenser. 
+
+Water too cold. Hand 
+operated valve, un- 
+throttled. 
+
+Liquid refrigerant 
+flooding back from 
+evaporator. 
+
+Leaky suction or dis- 
+charge valves. 
+
+Shortage of refriger- 
+ant. 
+
+
+Regulate water inlet 
+
+valve. 
+Reduce quantity of 
+
+water as above. 
+
+Change expansion 
+valve adjustment, 
+examine fastening 
+ot thermal duid. 
+
+Test with gages. If 
+leaking, replace. 
+
+Add refrigerant. 
+
+
+High suction 
+pressure 
+
+
+Overfeeding of expan- 
+sion valve. 
+
+Leaky suction valve. 
+
+Discharge valves leak 
+slightly. 
+
+
+Regulate expansion, 
+check bulb attach- 
+ment. 
+
+Remove head, ex- 
+amine valve disks, 
+or rinps Renlacp 
+if worn. 
+
+Examine valves, 
+replace if neces- 
+sary. 
+
+
+Low suction 
+pressure . 
+
+
+Restricted liquid line 
+and expansion valve 
+or suction screens. 
+
+Insufficient gas in 
+system. 
+
+Too much oil circulat- 
+ing in system. 
+
+
+Pump down, re- 
+move, examine, 
+and clean screens. 
+
+Check for gas 
+shortage. 
+
+Check for too much 
+oil in circulation. 
+Remove oil. 
+
+
+
+145 
+
+
+
+WATER COOLED CONDENSERS-Continued 
+
+
+
+Sympton or 
+difficulty 
+
+
+Condition may be 
+due to 
+
+
+Correction 
+
+
+
+
+Improper adjustment 
+of expansion valves. 
+
+Stuck or frozen expan- 
+sion valve. 
+
+
+Adjust valve to give 
+more flow. 
+
+Tap or thaw expan- 
+sion valve as nec- 
+essary. 
+
+
+Compres- 
+sor short 
+cycles on 
+high pres- 
+sure out- 
+put 
+
+
+Insufficient water 
+flowing through con- 
+denser; clogged con- 
+denser. 
+
+High pressure cutout 
+incorrectly set. 
+
+System overcharged 
+with refrigerant. 
+
+(See High Head Pressu 
+
+
+Determine if water 
+has been turned 
+off. Adjust water 
+regulating valve. 
+Check for limed 
+condenser or ob- 
+struction in water 
+straine r. 
+
+Check setting of high 
+pressure cutout. 
+
+High pressure cut- 
+out may be trip- 
+ping due to insuf- 
+ficient condenser 
+capacity because 
+condenser tubes 
+are submerged. 
+Draw off refriger- 
+ant, 
+re.) 
+
+
+Compres- 
+sor short 
+cycles on 
+low pres- 
+sure cut- 
+out 
+
+
+Coils in refrigerators 
+clogged with frost. 
+
+Liquid suction or ex- 
+pansion valve 
+screens dirty. 
+
+Thermal bulb on ex- 
+pansion valve has 
+lost its charge. 
+
+(See low suction 
+pressure, above.) 
+
+
+Defrost coils. 
+
+Pump down and 
+clean screens. 
+
+Detach thermal 
+bulb, hold in the 
+palm of one hand, 
+gripping the suc- 
+tion line with the 
+other hand. If 
+
+f lnnn l n n tn rnn nn ic 
+
+1XUUU lllg L I 1 J U U f II 13 
+
+observed, the bulb 
+has not lost its 
+charge. If not 
+flooding through, 
+replace expansion 
+valve. 
+
+
+
+14fi 
+
+
+
+WATER COOLED CONDENSERS-Continued 
+
+
+
+Symptom or 
+difficulty- 
+
+
+Condition may be 
+due to 
+
+
+Correction 
+
+
+Compres- 
+sor runs 
+continu- 
+ously 
+
+
+Improper functioning 
+of the low pressure 
+control switch. 
+
+Overloaded compres- 
+sor. 
+
+Shortage of refrigerant 
+(with temperature 
+control). 
+
+auction or aiscnarge 
+valves leak badly 
+
+Head gasket blown be- 
+tween cylinders. 
+
+
+Adjust or replace 
+switch. 
+
+Start additional 
+compressor if 
+system is ar- 
+ranged for isolat- 
+ing loads carried 
+by more than one 
+unit in operation. 
+
+Test refrigerant, if 
+insufficient, add 
+proper amount 
+necessary. Test 
+for leaks. 
+
+lest valves , n l eas- 
+ing, remove head 
+of compressor and 
+repair or replace. 
+
+Replace gasket. 
+
+
+Compres- 
+sor noisy 
+
+
+Vibration because not 
+bolted to foundation 
+rigidly. 
+
+Too much oil in cir- 
+culation causing hy- 
+draulic knock. 
+
+Slugging due to flood- 
+ing back of refriger- 
+ant. 
+
+Wear of parts such as 
+piston pins, eccen- 
+trics, etc. 
+
+
+Bolt down rigidly. 
+Check oil level. 
+
+Expansion valve 
+open too wide; 
+close. Thermal 
+duid incorrectly 
+positioned. 
+
+Determine location 
+of cause. Repair 
+or replace com- 
+pressor. 
+
+
+Oil leaves 
+crankcase 
+
+
+Too much refrigerant 
+flooding back. 
+
+Leaking piston rings 
+or worn cylinder. 
+
+
+Readjust expansion 
+valves. Check 
+bulb attachment. 
+
+Replace rings or 
+compressor, or 
+rebore and refit. 
+
+
+
+147 
+
+
+
+WATER COOLED CONDENSERS- Continued 
+
+
+
+Symptom or 
+difficulty 
+
+
+Condition may be 
+due to 
+
+
+Correction 
+
+
+
+
+On starting, suction 
+pressure drop too 
+rapid. 
+
+
+Short cycle com- 
+pressor on start- 
+ing. 
+
+
+Oil does not 
+return to 
+crankcase 
+
+
+Expansion valve not 
+
+flooding coil. 
+Valve in oil return line 
+
+closed or stuck shut- 
+
+
+Adjust to flood coil. 
+Open. 
+
+
+Compres- 
+sor will 
+not start 
+
+
+Overload tripped; 
+fuses blown. 
+
+Switch out. 
+
+No charge of refriger- 
+ant in system oper- 
+ated by a low pres- 
+sure control switch. 
+
+Solenoid valve on liquid 
+line closed. 
+
+No voltage or low volt- 
+age. 
+
+
+Reset overload, re- 
+place fuses and 
+examine for cause 
+or condition. 
+
+Throw in switch. 
+
+Recharge. 
+
+Replace or repair. 
+Check for voltage. 
+
+
+Water valve 
+chatters 
+
+Cylinders 
+and crank- 
+case 
+sweating 
+
+
+Water pressure too 
+high. 
+
+Too much oil in cir- 
+culation. Liquid re- 
+frigerant in circula- 
+tion. 
+
+
+Reduce water pres- 
+sure. 
+
+Examine for condi- 
+tions of refriger- 
+ant and oil charge. 
+Correct the con- 
+dition. 
+
+
+Crankcase 
+frosting 
+
+
+Liquid refrigerant re- 
+turning to compres- 
+sor. 
+
+
+Adjust expansion 
+valve. 
+
+
+AIR COOLED CONDENSERS 
+
+
+High head 
+pressure 
+
+
+Air flow to condenser 
+restricted. 
+
+Air or noncondensable 
+gas in system. 
+
+
+Remove loose arti- 
+cles that would 
+tend to restrict 
+the flow of air. 
+
+Purge air from 
+system. 
+
+
+
+148 
+
+
+
+AIR COOLED CONDENSERS-Continued 
+
+
+
+Symptom or 
+difficulty 
+
+
+Condition may be 
+due to 
+
+
+Correction 
+
+
+
+
+Overcharge of refrig- 
+erant. 
+
+
+Draw off refriger- 
+ant into service 
+drum. 
+
+
+Low head 
+pressure 
+
+
+Liquid refrigerant 
+
+flooding back from 
+
+evaporator- 
+* 
+
+Leaky suction or dis- 
+charge valve. 
+
+Shortage of refriger- 
+ant. 
+
+
+Change expansion 
+valve adjustment, 
+examine fastening 
+of thermal bulb. 
+
+Test with gage, if 
+leaking, replace. 
+
+Add refrigerant. 
+
+
+Low suction 
+pressure 
+
+
+Restricted liquid line, 
+expansion valve 
+screen, or suction 
+screens. 
+
+Insufficient gas in sys- 
+tem. 
+
+Too much oil circu- 
+lating in system. 
+
+Improper adjustment 
+of expansion valves. 
+
+Stuck or frozen ex- 
+pansion valve. 
+
+
+Pump down, re- 
+move , examine 
+and clean screens. 
+
+Check for gas 
+shortage. 
+
+Check for too much 
+oil in circulation. 
+Remove oil. 
+
+Adjust valve to give 
+more flow. 
+
+Tap or thaw expan- 
+sion valve as nec- 
+essary. 
+
+
+High suction 
+pressure 
+
+
+Over feeding of ex- 
+pansion valve. 
+
+Leaky suction or dis- 
+charge valves. 
+
+
+Regulate expansion 
+valve, check ther- 
+mal bulb attach- 
+ment. 
+
+Test with gages; if 
+leaking, replace. 
+
+
+Compres- 
+sor short 
+cycles on 
+(high 
+pressure 
+cutout) 
+
+
+Insufficient air flowing 
+through condenser. 
+
+High pressure cutout 
+incorrectly set. 
+
+
+Remove any debris 
+that would block 
+the air flow. 
+
+Check setting of 
+high pressure cut- 
+out. 
+
+
+
+149 
+
+
+
+AIR COOLED CONDENSERS-Continued 
+
+
+
+Symptom or 
+difficulty 
+
+
+
+Condition may be 
+due to 
+
+
+
+Correction 
+
+
+
+System overcharged 
+with refrigerant. 
+High Pressure cutout 
+tripping due to insuf- 
+ficient condenser ca- 
+pacity. 
+
+Air or noncondensable 
+gases in system. 
+
+
+
+Draw off refriger- 
+ant into service 
+drum. 
+
+
+
+Purge air from con- 
+denser. 
+
+
+
+Compres- 
+sor short 
+cycles on 
+(low pres- 
+sure cut- 
+out) 
+
+
+
+Coils in refrigerators 
+clogged with frost. 
+Suction or expansion 
+valve screens 
+clogged. 
+
+Thermal bulb on ex- 
+pansion valve has lost 
+charge. 
+
+
+
+(See low suction pres- 
+sure above. ) 
+
+
+
+Pump down and 
+clean screens. 
+
+
+
+Detach thermal bulb 
+from suction line 
+and hold in palm of 
+hand, gripping the 
+suction line with 
+the other hand. 
+If flooding through 
+is observed, bulb 
+has not lost its 
+charge. If no 
+flooding through is 
+observed, replace 
+expansion valve. 
+
+(See low suction 
+pressure, above.) 
+
+
+
+Compres - 
+sor runs 
+continu- 
+ously 
+
+
+
+Shortage of refriger- 
+ant. 
+
+Suction or discharge 
+valves leak badly. 
+
+Head gasket blown be- 
+tween cylinders. 
+
+Liquid, suction or ex- 
+pansion valve screen 
+clogged. (With tem- 
+perature control.) 
+
+Improper control 
+
+settings, stuck elec- 
+trical contacts. 
+
+
+
+Test for leaks. Add 
+
+refrigerant. 
+Test valves . If nec - 
+
+essary, repair or 
+
+replace. 
+Replace gasket. 
+
+Pump down and 
+clean screens. 
+
+
+
+Readjust control 
+settings, clean and 
+adjust contacts. 
+
+
+
+1 CA 
+
+
+
+AIR COOLED CONDENSERS-Continued 
+
+
+
+Symptom or 
+difficulty 
+
+
+Condition may be 
+due to 
+
+
+Correction 
+
+
+Compres- 
+sor noisy 
+
+
+Vibration; not bolted 
+to foundation 
+rigidly. 
+
+Too much oil in cir- 
+culation causing 
+hydraulic knock. 
+
+Slugging due to flood- 
+ing back of refrig- 
+erant. 
+
+Wear of parts such as 
+piston pins, eccen- 
+trics, etc. 
+
+Excessive high head 
+pressure. 
+
+Lack of lubricating 
+oil. 
+
+
+Bolt down rigidly. 
+Check oil level. 
+
+Open expansion 
+valve wide; close. 
+Check to see if 
+thermal bulb is 
+incorrectly placed 
+or loose. 
+
+Determine location 
+of cause. Repair 
+or replace com- 
+
+L/I CSSUl * 
+
+Check high head 
+pressure cause 
+and correct. 
+
+Check oil level and 
+add as required. 
+
+
+Oil does not 
+return to 
+crankcase 
+
+
+Expansion valve not 
+
+flooding coil. 
+Valve in oil return 
+
+line closed or 
+
+stuck shut. 
+
+
+Adjust to flood coil. 
+Open. 
+
+
+Compres- 
+sor will 
+not start 
+
+
+Overload tripped, 
+fuses blown. 
+
+Switch out. 
+
+No charge of refrig- 
+erant in system 
+operated by a low 
+
+nrp s ^ut*p mnt rnl 
+
+^ l C J O Ul C L Uhw 1 UI 
+
+switch. 
+
+Solenoid valve on liq- 
+uid line closed. 
+
+No voltage or low 
+voltage. 
+
+
+Reset overload, re- 
+place fuses and 
+examine for 
+cause. 
+
+Throw in switch. 
+
+Recharge. 
+
+Replace or repair. 
+Check for voltage. 
+
+
+
+AIR COOLED CONDENSERS-Continued 
+
+
+
+Symptom or 
+difficulty- 
+
+
+Condition may be 
+due to 
+
+
+Correction 
+
+
+Oil leaves 
+crankcase 
+
+
+Too much refrigerant 
+flooding back. 
+
+Leaky piston rings or 
+worn cylinders. 
+
+On starting, suction 
+pressure drop too 
+rapid. 
+
+
+Readjust expansion 
+val v e s. Check 
+bulb attachment. 
+
+Replace rings or 
+compressor, o r 
+rebore and refit. 
+
+Short cycle com- 
+pressor on start- 
+ing. 
+*-* 
+
+
+Cylinders 
+and crank - 
+case 
+sweating 
+
+
+Too much oil in cir- 
+culation. Liquid re- 
+frigerant returning 
+to compressor. 
+
+
+Examine for condi- 
+tions of refriger- 
+ant and correct the 
+condition. 
+
+
+Crankcase 
+frosting 
+
+
+Liquid refrigerant re- 
+turning to compres- 
+sor. 
+
+
+Adjust expansion 
+valve. 
+
+
+Head 
+gasket 
+leaks 
+
+
+Head bolts stretched 
+or washers crushed. 
+
+
+Examine gasket, 
+replace if neces- 
+sary. Tighten 
+head bolts. Re- 
+place washers. 
+
+
+
+SAFETY PRECAUTIONS 
+
+
+
+The two chief sources of danger in a refrigeration 
+system are defective electrical connections, and care- 
+less handling of refrigerants. In chapters 2 and 3 of this 
+training course, you have been warned how necessary it 
+is to study anew the training course, Basic Electricity, 
+and have been advised never to attempt any electrical 
+repairs beyond your knowledge and skill , but to ask for 
+the services of an electrician. 
+
+In the matter of handling refrigerants, you will have 
+to depend upon your own knowledge for your safety, and 
+for the prevention of damage to equipment. 
+
+First, it is imperative that you know the markings of 
+the gas cylinders with which you must work. Handle 
+them carefully; keep them upright; never drop them nor 
+
+
+
+152 
+
+
+
+let them bump into obstructions; never store full cylin- 
+ders in the sun, nor in a damp place; store all empties 
+separately. 
+
+When refrigerant must be drawn out of a system into 
+a cylinder, remember that 8 5 percent full is the maximum 
+safe capacity of a gas cylinder. 
+
+In charging a system, keep a close watch upon gages, 
+to avoid overcharging. 
+
+Never open a refrigerant line until all liquid refrig- 
+erant has been removed; line pressure should be down 
+to from 1-1/2 to 5 lb. 
+
+Never allow any part of a refrigeration system to be- 
+come overheated. 
+
+Never use a torch around a system that operates with 
+an explosive refrigerant. 
+
+When you loosen a connection in which Freon 12 is 
+confined, wear goggles to protect your eyes. If Freon 12 
+does come in contact with your eyes, use sterile mineral 
+oil or olive oil as a soothing application. DO NOT RUB 
+YOUR EYES. If possible, report at once to the medical 
+officer. 
+
+If Freon 12 comes in contact with your skin, treat it 
+as you would a frostbite. 
+
+Any person who is overcome in a space that lacks the 
+necessary oxygen because of a high concentration of 
+Freon 12 must be moved to a fresh air space, and then 
+given artificial respiration. 
+
+SUPERVISORY RESPONSIBILITIES 
+
+At advanced bases, and on major movements, the Chief 
+Utilities Man, or even a Utilities Man First Class, will 
+have complete responsibility for operating, maintaining, 
+and repairing refrigeration equipment. It is extremely 
+important, therefore, that you master all the information 
+given in this chapter in regard to basic principles of a 
+refrigeration system, component parts of a refrigeration 
+unit, and the procedures to follow in servicing these 
+various parts. Until you thoroughly understand the oper- 
+ating principles and the service procedures involved, you 
+are in no position to instruct and supervise lower - 
+rated men. 
+
+
+
+153 
+
+
+
+If any portions of this chapter should be selected for 
+special emphasis, they would be the sections that deal, 
+respectively, with compressors, condensers, expansion 
+valves, motor controls, and trouble shooting. 
+
+
+
+QUIZ 
+
+1. When the application of heat brings about a change 
+of state in a body or substance, the heat is known as 
+
+(a) heat of condensation 
+
+(b) heat of fusion 
+
+(c) latent heat 
+
+(d) superheat 
+
+2. What is meant by sensible heat? 
+
+3. The British thermal unit (Btu) represents the quan- 
+tity of heat required to raise the temperature of 
+
+(a) an ordinary mercury thermometer 1 degree 
+
+(b) a cubic centimeter of alcohol 1 degree cen- 
+tigrade 
+
+(c) a cubic centimeter of water 1 degree centi- 
+grade 
+
+(d) a pound of water 1 degree Fahrenheit 
+
+4. What is the pressure temperature relationship which 
+forms the basis of mechanical refrigeration? 
+
+5. Name the 3 processes by which heat transfer takes 
+place from a body of higher temperature to one of 
+lower temperatures. 
+
+6. The type of mechanical refrigeration in which the 
+refrigerant passes through a closed circuit, absorb- 
+ing heat in one part of the system and releasing it in 
+another is known as 
+
+(a) an absorption system 
+
+(b) a compression system 
+
+(c) a primary system 
+
+(d) a secondary system 
+
+7. Which type of refrigeration system employs heat 
+energy to bring about the changes that produce a 
+refrigeration cycle? 
+
+8. Name the 4 processes that make up the refrigeration 
+cycle in a vapor compression system. 
+
+9. In a compression system, how is the condition of 
+temperature difference necessary for heat transfer 
+provided? 
+
+
+
+154 
+
+
+
+10. Upon which side of a compression system, high 
+pressure or low pressure, does the refrigerant 
+vaporize? 
+
+11. In a compression system, the unit which acts as a 
+pump on the suction line is the 
+
+(a) compressor 
+
+(b) evaporator 
+
+(c) refrigerant receiver 
+
+(d) pressure control valve 
+
+12. Of the 3 types of compressors in common use, the 
+one that is most likely to be used in large-scale 
+refrigeration units is the 
+
+(a) centrifugal 
+
+(b) reciprocating 
+
+(c) rotary 
+
+(d) vane 
+
+13. In large refrigeration plants, a relief valve is some- 
+times installed across the compressor (between 
+suction and discharge) to protect it from being dam- 
+aged under what conditions? 
+
+14. In late-model domestic-type refrigeration units, the 
+condenser is cooled in what manner? 
+
+15. Receivers to serve as storage tanks for refrigerant 
+are not used in 
+
+(a) dry systems 
+
+(b) flooded systems 
+
+(c) capillary tube systems 
+
+(d) float control systems 
+
+16. When the refrigerant enters the expansion valve of 
+a compression system, its pressure 
+
+(a) has undergone a throttling process 
+
+(b) immediately begins to expand 
+
+(c) is the same as that at which it enters the 
+evaporator 
+
+(d) is the same as that at which it left the com- 
+pressor 
+
+17. What is the function of an automatic expansion valve ? 
+Of a thermostatic expansion valve? 
+
+18. In which unit of a compression refrigeration system 
+does the liquid refrigerant form vapor? 
+
+19. What is the advantage of using a volatile liquid of 
+low boiling point as a primary refrigerant? 
+
+20. The boiling point of Freon 12' is 
+
+(a) -11.36 F 
+
+(b) -18 F 
+
+(c) -21.7 F 
+
+(d) -28 F 
+
+
+
+155 
+
+
+
+21. Why is ammonia, rather than Freon 1 2, used in large 
+refrigeration plants? 
+
+22. Is methyl chloride considered poisonous ? explosive ? 
+
+23. In small, self-contained refrigeration units, how is 
+the selector dial connected, in order to control cabi- 
+net temperature? 
+
+24. The optimum temperature for a storage space used 
+for dairy products is about 
+
+(a) 30 F 
+
+(b) 36 F 
+
+(c) 40 F 
+
+(d) 46 F 
+
+25. The frozen food space requirement suggested for 
+installations having fewer than 2,500 men is 
+
+(a) 100 sq ft 
+
+(b) 500 sq ft 
+
+(c) 0.3 sq ft per man 
+
+(d) 0.4 sq ft per man 
+
+26. Why are the evaporative condensers of cold storage 
+plants located adjacent to outside walls? 
+
+27. Why is heating of cold storage plants necessary in 
+cold climates ? 
+
+28. What is the chief purpose of maintaining an operating 
+log on refrigeration equipment maintenance and re- 
+pair? 
+
+29. What is meant by the term "hermetic motors" ? 
+
+30. What is the distinction between a temperature dif- 
+ferential and a range adjustment? 
+
+31. Name 3 factors pertaining to heat load in a refrig- 
+eration cabinet that enter into calculation of the 
+service load. 
+
+32. What is the effect of moisture freezing on the sur- 
+face of the cooling coil? 
+
+33. Why is a deep vacuum drawn on all new refrigerator 
+installations, before they are put into service? 
+
+34. Testing for small leaks in a system requires that 
+the pressure inside the system be 
+
+(a) completely eliminated 
+
+(b) no higher than 1.5 psi 
+
+(c) no higher than 22.5 psi 
+
+(d) at least 40 to 50 psi 
+
+35. What device is used in testing for leaks in a system 
+using ammonia as the refrigerant? 
+
+36. When a system must be charged with refrigerant, 
+or when some refrigerant must be added, what is 
+the first precaution you must take? 
+
+37. If multiple V-belts on one drive are not uniform in 
+length and tension, what will be the result? 
+
+
+
+156 
+
+
+
+38. The refrigerant flow controlling device that must 
+not be set until the refrigerator has gone several 
+times through its normal operating cycle is the 
+
+(a) thermostatic expansion valve 
+
+(b) high float valve 
+
+(c) low float valve 
+
+(d) capillary tube 
+
+39- What are the I chief sources of danger to personnel 
+
+operating a refrigeration system? 
+40. What is the maximum safe capacity of a gas cylinder ? 
+
+
+
+157 
+
+
+
+CHAPTER 
+
+
+
+AIR CONDITIONING 
+
+THEORY OF AIR CONDITIONING 
+
+Human comfort is influenced to a great extent by the 
+humidity, or amount of moisture present in the atmos- 
+phere. The common expression, "It isn't the heat; it's 
+the humidity," is an indication of the popular recognition 
+of the discomfort-producing effects of moisture-laden air 
+in hot weather. Extremely low moisture content also has 
+undesirable effects on the human body. The measurement 
+and control of the moisture content of the air is an im- 
+portant phase of air conditioning engineering. 
+
+Saturated Air 
+
+The air holds varying amounts of water vapor, and as 
+temperature rises, the amount of moisture that the air 
+can hold increases. But for every temperature that the 
+air is capable of holding, when air at a given temperature 
+attains the maximum amount of moisture that it can hold, 
+it is known as saturated air. 
+
+DEW POINT. -The saturation point is usually called 
+the dew point. If the temperature of saturated air falls 
+below its dew point, some of the water vapor in the air 
+must condense to water. The dew that appears on foliage 
+when temperature drops during the non-sunlight hours is 
+such a condensation. The "sweating" of cold water pipes, 
+which is the result of water from the air condensing on 
+the cold surface of the pipes, is another example. 
+
+
+
+158 
+
+
+
+Absolute and Specific Humidity 
+
+
+
+The amount of water vapor in the air is expressed in 
+terms of the weight of the moisture. This weight is us- 
+ually given in grains (7,000 grains equal 1 pound). Abso- 
+lute humidity is the weight of water vapor in grains per 
+cubic foot of air. Specific humidity is the weight of water 
+vapor in grains per pound of dry air. It should be under- 
+stood that these definitions refer only to moisture in the 
+vapor state, and not in any way to the moisture (such as 
+fog, rain, or dew) that may be present in the liquid state. 
+
+Relative Humidity 
+
+Relative humidity is the ratio of the weight of water 
+vapor in a sample of air to the weight of water vapor that 
+the same sample of air could contain if saturated. This 
+ratio is usually stated as a percentage. 
+
+For example, when air is fully saturated, its relative 
+humidity is 100 per cent. When air contains no moisture 
+at all, its relative humidity is zero per cent. If air is 
+half saturated, its relative humidity is 50 per cent. 
+
+As far as comfort or discomfort resulting from humid- 
+ity is concerned, it is the relative humidity and not the 
+absolute or specific humidity that is the important factor. 
+This can be easily appreciated from the discussion that 
+follows. 
+
+Moisture always travels from regions of greater wet- 
+ness to regions of lesser wetness, just as heat travels 
+from regions of higher temperature to regions of lower 
+temperature. If the air above a liquid is saturated, the 
+two are in equilibrium and no moisture can travel from 
+the liquid to the air; that is, the liquid CANNOT EVAPOR- 
+ATE. If the air is only partially saturated, some mois- 
+ture can travel to the air; that is, some evaporation can 
+take place. 
+
+Suppose the specific humidity of the air is 120 grains 
+per pound of dry air. This is the actual weight of the water 
+vapor in the air. If the temperature of the air is 76 F, 
+the relative humidity is then nearly 90 percent; that is, 
+the air is nearly saturated. Although the body may per- 
+spire freely, the perspiration does not evaporate rapidly— 
+because the air already contains nearly all the moisture 
+it can hold— and a general feeling of discomfort results. 
+
+
+
+159 
+
+
+
+However, if the temperature for the air were 86 F,the 
+relative humidity would then be only 64 per cent. That is, 
+although the absolute amount of moisture in the air is the 
+same, the relative amount is less, because at 86 F the air 
+is capable of holding more water vapor than it can hold 
+at 76 F. The body is now able to evaporate its excess 
+moisture, and the general feeling is much more agree- 
+able, even though the temperature of the air is 10 degrees 
+warmer. Control of relative humidity is of extreme im- 
+portance in air conditioning. 
+
+Heat of the Air 
+
+The heat of air is considered from three standpoints, 
+differentiated as sensible, latent, and total heat. 
+
+Sensible heat is that measured by the household, or 
+dry-bulb, thermometers. This is the temperature of the 
+air itself, without regard to any humidity it may contain. 
+It may be best to emphasize this by stating that sensible 
+heat is the heat of dry air. 
+
+Air nearly always contains more or less moisture. 
+Conditions of complete absence of moisture are rare,oc- 
+curing perhaps only in desert regions. Any water vapor 
+present, of course, contains the latent heat, which is gen- 
+erally referred to as the latent heat in the air. 
+
+Any mixture of dry air and water vapor— that is, air 
+as we usually find it -contains both sensible and latent 
+heat. The sum of the sensible heat and the latent heat in 
+a sample of air is called the total heat of the air. Zero 
+degrees is usually taken as a convenient starting point 
+from which to measure total heat. 
+
+Since air conditioning operations deal with the various 
+heats of the air and the condensation of moisture, THREE 
+DIFFERENT TEMPERATURES ARE INVOLVED: dry- 
+bulb, wet -bulb, and dew-point temperatures. 
+
+Dry -bulb temperature is the temperature of the sen- 
+sible heat of the air, as measured by an ordinary ther- 
+mometer. Such a thermometer in air conditioning 
+engineering is referred to as a dry-bulb thermometer 
+because its bulb is dry, in contrast with the wet-bulb 
+type next described. 
+
+Wet -bulb temperature is best explained by a descrip- 
+tion of the wet -bulb thermometer. This is an ordinary 
+
+
+
+160 
+
+
+
+thermometer, with a loosely woven cloth sleeve or wick 
+placed around its bulb, and then wet with water. The fab- 
+ric must be clean and free from oil, and it must be 
+thoroughly wet with clean fresh water. The water in the 
+sleeve or wick is caused to evaporate by a current of air 
+at high velocity. This evaporation withdraws heat from 
+the thermometer bulb, lowering the temperature a num- 
+ber of degrees. The difference between the dry-bulb and 
+wet-bulb temperature is called the wet-bulb depression. 
+The wet -bulb temperature is the same as the dry-bulb 
+when the air is saturated (that is, when evaporation can- 
+not take place). The condition of saturation, however, is 
+unusual, and a wet-bulb depression is normally expected. 
+
+In air conditioning work, the wet-bulb and dry-bulb 
+thermometer are usually mounted side by side on a frame 
+to which a handle or short chain is attached so that the 
+thermometers may be whirled in the air, thus providing 
+a high-velocity air current that promotes evaporation. 
+Such a device(fig. 5-l)is known as aslingpsychrometer. 
+The psychrometer must be whirled around rapidly, at 
+least four times per second. When the wet-bulb ther- 
+mometer is examined at intervals, its temperature read- 
+ing will be found to be dropping; the reading below which 
+no further drop is observed gives the correct wet -bulb 
+temperature. 
+
+The dew point depends upon the amount of water vapor 
+in the air. If air at a certain temperature is not satu- 
+rated, and the temperature is lowered, a point is finally 
+reached at which the air is saturated for lower tempera- 
+ture and condensation of the moisture then begins. This 
+point is the dew-point temperature of the air for the 
+quantity of water vapor present. 
+
+The definite RELATIONSHIPS BETWEEN THE THREE 
+TEMPERATURES should be clearly understood. These 
+relationships are: 
+
+1. When the air contains some moisture but is not sat- 
+urated, the dew-point temperature is lower than the dry- 
+bulb temperature, and the wet -bulb temperature lies be- 
+tween them. 
+
+2. As the amount of moisture in the air increases, 
+the differences between the temperatures become less. 
+
+3. When the air is saturated, all these temperatures 
+are the same. 
+
+
+
+161 
+
+
+
+Figure 5-1. -Sling psychrometer. 
+
+
+
+Psychrometric Chart 
+
+There is a definite relationship between dry-bulb tem- 
+perature, wet -bulb temperature, dew-point temperature, 
+specific humidity, and relative humidity. Given any two, 
+the others can be calculated. The relationship is illus- 
+trated on the psychrometric chart shown in figure 5-2. 
+In air conditioning it is customary to use this chart, 
+since reading measurements from the chart is far easier 
+than calculating these measurements from two given 
+factors. 
+
+Note that in this chart the wet-bulb and dew-point tem- 
+perature scales lie along the same line, which is the 100 
+percent relative humidity line. The dew-point temperature 
+lines, however, run horizontally, and the wet-bulb tem- 
+perature lines run obliquely, to the right. To use the chart, 
+take the point of intersection of the lines of the two known 
+factors, and from this point follow the lines of the unknown 
+factors to their numbered scales, and read the measure- 
+ment. 
+
+Suppose the dry -bulb temperature were 70 F and the 
+wet -bulb temperature 60 F, you would determine the dew- 
+point temperature and the relative humidity in the following 
+
+1A9 
+
+
+
+SMVWWV k*Q JO ONOOd 3NO Nl MOdVA ■ MiVM JO 1HSI3M 
+
+
+
+
+252Se8ooo S ooooogo g oooooooo 
+
+*■•« f* ™ — - — — * ^ — — — — — — 
+
+£ S 2 ? S S 2 8 
+
+o o eooood 
+
+
+
+Nl OS Mid 11 — HCMVA V31VM iO 3«n«3«d 
+
+
+
+163 
+
+
+
+manner. First, find the point of intersection between the 
+dry- and wet -bulb temperature lines. From this point, 
+follow along the dew-point line (horizontal) to the dew- 
+point scale. The dew-point line temperature is 53.6 F. 
+The relative humidity is 56 per cent (determined by in- 
+terpolating the reading at the intersection point between 
+curved relative humidity lines). 
+
+If the dew point were to remain at 53.6 F, and the air 
+were to be raised to the dry-bulb temperature of 80 F, 
+what would be the relative humidity? Follow the dew- 
+point line to the 80 F dry-bulb temperature line; by in- 
+terpolation, the relative humidity if 40.5 per cent. 
+
+If the dry-bulb temperature is 80 F,and the dew-point 
+temperature 70 F, what will be the relative humidity when 
+the dry-bulb temperature of the air is raised to 90 F? 
+Note the point of intersection of the horizontal line run- 
+ning from the 70 F line with the vertical 80 F line. 
+Follow this horizontal line to the 90 F dry-bulb line; at 
+that point, the relative humidity reads 53 percent. 
+
+The actual weight of any amount of water vapor in air 
+at any temperature can be read on the chart from the 
+scale at the right-hand edge. Note the 70 F dry-bulb 
+temperature line. From the intersection on the line of 
+the various relative humidity percentage lines, follow the 
+horizontal line to the right-hand scale, to read the num- 
+ber of grains of water vapor per pound of dry air. At the 
+bottom is zero moisture of completely dry air. At the 
+top is 100 percent saturation, such saturated air at 70 F 
+holding a maximum of 110 grains per pound. The weight 
+of water vapor that is contained in air at 70 F can be found, 
+for any percentage of saturation, by starting with the 
+given relative humidity point on the 70 F dry-bulb line, 
+and following the horizontal line to the right-hand scale. 
+
+Air Motion 
+
+It is a well-known fact that when the air in a room is 
+motionless, the room soon feels stuffy to its occupants, 
+even though the air may be quite fresh. On the other hand, 
+air that is somewhat stale does not feel stuffy if it is kept 
+stirred; although it may, perhaps, be too warm, it is 
+nevertheless bearable. Stirring of the air creates three 
+effects, all adding up to a feeling of greater comfort. The 
+
+
+
+164 
+
+
+
+effects which air motion has (as a sensory effect, as a 
+factor in humidity, and as a factor in temperature) are 
+closely interrelated, and depend upon the velocity of the 
+air. 
+
+The body is always evaporating moisture, even though 
+the evaporation may be at such a slow rate that it is not 
+perceptible as perspiration. If the air is still, this evap- 
+orated moisture stays close; it forms (with the heat also 
+given off) a hot, damp, blanket around the body. Within 
+such a blanket, air is less able to absorb the evaporation 
+from the body; hence a feeling of discomfort ensues. But 
+if the air is stirred, the convection currents thus formed 
+carry away the moisture as rapidly as it is given off, 
+and a normal rate of evaporation is maintained. 
+
+The human body is constantly giving off heat to the air 
+around it, by conduction. If the air is still, the air close 
+to the body gradually becomes heated, and this heat is 
+not carried away by convection currents. Thus, although 
+the average temperature of the air in a room may remain 
+nearly constant, the body itself is in air of higher tem- 
+perature. If the air is in motion, however, the heat coming 
+from the body is carried away by convection before it can 
+build up. 
+
+Body Heat Balance 
+
+Ordinarily the body remains at a fairly constant tem- 
+perature of 98.6 F. It is very important that this body 
+temperature be maintained; and since there is a contin- 
+uous heat gain from surroundings, and from interior 
+processes, there must also be a continuous outgo to 
+maintain a balance. This excess heat must be absorbed 
+by the surrounding air. The body adjusts to changes in 
+local temperature and humidity by automatically regu- 
+lating the amount of heat which it gives off. 
+
+However, this ability to adjust to varying environmen- 
+tal conditions is limited. Furthermore, although the body 
+may adjust to certain atmospheric conditions, it may still 
+experience a distinct feeling of discomfort. 
+
+BODY HEAT GAINS occur in several ways: (1) by radi- 
+ation, (2) by convection, (3) by conduction, and (4) as a 
+byproduct of physiological processes that take place within 
+the body. 
+
+
+
+1 
+
+
+
+The heat radiation gain comes from our surroundings, 
+but since heat always travels from regions of higher tem- 
+perature to regions of lower temperature, the body re- 
+ceives heat only from those surroundings that have a 
+temperature higher than 98.6 F. The greatest source of 
+heat radiation is the sun. Indoor heat radiation is gained 
+from heating devices, operating machinery, hot steam 
+piping, and so forth. 
+
+The heat convection gain comes from currents of heated 
+air only. Such currents of air may come from a galley 
+stove or engine. 
+
+The heat conduction gain comes from objects with 
+which the body, from time to time, is in contact. 
+
+Most of the body heat comes from within the body it- 
+self. Heat is being continuously produced inside the body 
+by the oxidation of foodstuffs and other chemical proc- 
+esses, by friction and tension within the muscle tissues, 
+and by other causes as yet not completely identified. 
+
+BODY HEAT LOSSES are of two types (1) loss of sen- 
+sible heat, and (2) loss of latent heat. Sensible heat is 
+given off by radiation, convection, or conduction. Latent 
+heat is given off by evaporation. 
+
+The body is usually at a higher temperature than that 
+of its surroundings, and therefore radiates heat to walls, 
+floors, ceilings, and other objects. This type of body 
+heat loss is called radiation loss. The temperature of 
+the air does not influence this radiation, except as it may 
+alter the temperature of such surroundings. 
+
+Body heat loss by convection occurs when the heat is 
+carried away from the body by convection currents (both 
+by the air coming out of the lungs and exterior air cur- 
+rents). Body heat loss by conduction is caused by bodily 
+contact with cooler objects or substances. 
+
+The heat loss by evaporation is the loss of heat due to 
+the cooling effect of vaporization of the body's moisture. 
+Under normal air conditions, the body gets rid of excess 
+heat by this method. The heat inside the body is sensible 
+heat; in the evaporation process, it becomes latent heat. 
+The rate of evaporation, and hence of heat loss, depends 
+upon temperature and relative humidity, and upon the 
+motion of the air. 
+
+When the temperature and the relative humidity are 
+not too high, and when the body is not too active, the body 
+
+
+
+166 
+
+
+
+gets rid of its excess heat by radiation, convection, and 
+conduction. When engaged in work or exercise, the body 
+develops increased internal heat, and perspiration begins. 
+Perspiration rapidly evaporates if the relative humidity 
+is low. If, however, the relative humidity of the air is 
+high, the moisture cannot evaporate, or does so only at 
+a slow rate. In such cases, the excess heat cannot be re- 
+moved by evaporation, and discomfort follows. 
+
+The amount of he at given off by the body varies accord- 
+ing to the body's activity. When seated at rest, the aver- 
+age adult male gives off about 380 Btu per hour. 
+
+Research has shown that the total amount of heat loss 
+for a person engaged in light work is divided as follows: 
+about 45 percent by radiation, 30 percent by convection 
+and conduction, and 25 percent by evaporation. For nor- 
+mal body comfort, it is important that heat loss be in 
+these proportions. 
+
+If a person loses the same total of heat in the pro- 
+portions of 40 percent by radiation, 50 percent by con- 
+vection and conduction, and 10 percent by evaporation, 
+he feels uncomfortable, damp, and chilly. This represents 
+a condition of high relative humidity and too much air 
+motion (a breeze from a fan or a direct draft). On the 
+other hand, if the total heat loss is the same, but divided 
+in the proportion of 30 percent by radiation, 25 percent 
+by convection and conduction, and 45 percent by evapora- 
+tion, a person will feel uncomfortable, hot, and parched. 
+This represents a condition of low relative humidity and 
+no air motion. 
+
+It is apparent that while the total heat loss may be a 
+desirable amount, it may be given off so as to produce 
+distinct discomfort. It is essential that the air condition- 
+ing be so controlled as to enable these heat losses to oc- 
+cur in the best proportions. 
+
+Sensation of Comfort 
+
+From the foregoing discussion it is evident that the 
+three factors— temperature, humidity, and air motion— are 
+closely interrelated in their effects upon comfort ana 
+health. In fact, a given combination of temperature, 
+humidity, and air motion will produce the same feeling of 
+warmth or coolness as a higher or lower temperature in 
+
+
+
+167 
+
+
+
+conjunction with a compensating humidity, and air motion. 
+It is the net effect of these factors, then, in which we are 
+interested. The name given to this net effect is EFFEC- 
+TIVE TEMPERATURE (E .T.). This temperature cannot be 
+measured by any instrument, but may be found on the 
+psychrometric chart when the dry -bulb and wet -bulb tem- 
+perature and air velocity are known. 
+
+Though all the combinations of temperature, relative 
+humidity, and air motion of a particular effective temper- 
+ature may produce the same feeling of warmth or cool- 
+ness, they are not all equally comfortable. It has been 
+found that a relative humidity below 45 percent produces 
+a parched condition of the mucous membrane of the 
+mouth, nose, and lungs, and increases susceptibility to 
+disease germs. A relative humidity above 70 percent 
+causes an accumulation of moisture in clothing. For best 
+health conditions, relative humidity of from 40 to 50 per- 
+cent for cold weather, and from 50 to 60 percent for 
+warm weather, is desirable. An overall range, from 30 
+to 70 percent is acceptable. 
+
+There is also an optimum range of air velocity. This 
+range varies from approximately 15 to 20 fpm to about 
+100 fpm. In general, if an air current is definitely per- 
+ceptible—that is, if it attracts attention— then it is too 
+much for comfort, and may be a hazard to health. 
+
+A comfort chart, constructed to indicate the ranges of 
+temperatures, relative humidities, and air velocities 
+which produce a normal feeling of comfort for most per- 
+sons, is shown in figure 5-3. This chart is for airveloc- 
+ities of from 15 to 25 fpm. You will note that the range 
+of acceptable conditions for winter is different from the 
+range for summer. 
+
+Heat Loads 
+
+The air in any space to be mechanically cooled bears 
+a heat load derived from several sources: personnel, 
+equipment, air replenishment, and heat transfer from 
+surrounding spaces. 
+
+The total heat load from personnel in the space remains 
+practically constant regardless of ambient temperature, 
+but the ratio of latent to sensible heat varies with tem- 
+perature changes. When temperature within the space is 
+
+
+
+168 
+
+
+
+
+65 
+
+20 30 40 50 60 70 80 
+
+RELATIVE HUMIDITY. PERCENT 
+
+
+
+Figure 5-3.-Corr.fort rone, applicable dry bulb temperature and relative 
+
+humidities. 
+
+very high, there will be a low addition of sensible heat 
+from personnel, and a high addition of latent heat. 
+
+Electrical equipment contributes sensible heat to the 
+heat load of the space. Within the operating range of 
+temperature, this additional load will remain constant 
+despite changes in space temperature. To keep this sen- 
+sible heat load to a minimum, the use of any unnecessary 
+electrical equipment, even light bulbs, should be avoided. 
+
+Replenishment air is necessary to some extent, even 
+in a system that operates on the principle of recirculation. 
+When this new air is admitted, it adds to the heat load. 
+
+The temperature of a cooled space is normally less 
+than that of surrounding areas, and there will be some 
+amount of heat transferred from these outside areas, to 
+add to the net heat load of the space being cooled. 
+
+BASIC AIR CONDITIONING CYCLE 
+
+A space gains heat from the personnel and the equip- 
+mentwithin the space, and from heat transmitted through 
+the floor, walls, and ceiling. Moisture is added by per- 
+sonnel; and any sources of water that may be present in 
+room or space will also give up moisture to the air. 
+
+Figure 5-4 illustrates the manner in which hot, moist 
+air is drawn from a space to be air conditioned, is mixed 
+with replenishment air, is cooled by being fan-driven 
+
+
+
+169 
+
+
+
+P - * * JHCTHOKl Alt I 1 I COM MT All 
+
+I ; - cmmibd »« I >art»HAt heat 
+
+♦ » 
+
+
+
+
+Figure 5-4. -Mechanical air cooling system. 
+
+across the refrigerant coils, and is returned again to the 
+space. 
+
+Starting from the space to be cooled, the air condition- 
+ing cycle is as follows: hot, moist air from the space is 
+drawn in from the outside. The fan blows the air over the 
+cooling coil, and the refrigerant inside the coil cools the 
+surface of the coils. These cold surfaces absorb the heat 
+from the air passing over them and condense the excess 
+moisture. The moisture drips off into a pan below the 
+coils and is carried away by piping. The cool, dry air 
+leaving the coil is blown into the compartment to be air 
+conditioned, where it absorbs the excess heat and moisture 
+in the space, and is then returned to the cooling coil. Air 
+is exhausted from the space in order to allow for fresh 
+air being drawn into the space. 
+
+Justasina refrigerating system, the refrigerant in the 
+evaporator coils absorbs heat from the air that is forced 
+over the coils, and vaporizes. The vapor is then drawn 
+into the compressor by suction, put under greater pres- 
+sure by the pumping action of the compressor, and then 
+delivered to the condenser. 
+
+Air from an outside source is drawn into the con- 
+denser, to pick up and discharge to the outside the heat 
+
+
+
+170 
+
+
+
+absorbed by the refrigerant in the evaporator coils. With 
+the heat removed, the gas condenses to a liquid state again, 
+and flows by gravity into the receiver. 
+
+The cycle is completed by the flow of the liquid re- 
+frigerant from the receiver to the evaporator. This flow 
+is controlled and regulated by the expansion valve in the 
+line ahead of the evaporator. 
+
+The evaporator, or cooling coils, may be located in or 
+close to the spaces that are to be cooled. In large units, 
+however, the refrigeration machinery may be at quite a 
+distance from the cooled spaces. 
+
+Note that provision is made for exhausting some of 
+the heated air. A compensating volume of air is then 
+drawn in through the fresh air intake. The purpose of 
+this replenishment is to prevent concentrations of C0 2 , 
+and to dissipate odors. Concentrations of CO (carbon 
+monoxide) are unlikely to occur in any of the spaces in 
+which the Utilities Man will operate. 
+
+In year-round air conditioning, some provision will be 
+needed for ADDING heat, as well as removing it. Steam 
+or hot water coils, incorporated into the cooling system, 
+make it possible to use the same air -handling equipment 
+in heating that is used in cooling. In determining heating 
+requirements, the factors of heat transfer from surround- 
+ing spaces, and of air replenishment, are considered, as 
+they are in computing cooling loads. However, the factors 
+of heat gain from personnel and equipment are usually 
+disregarded. 
+
+Heating units may be either coal or oil furnaces, gas 
+burners, or electric heaters. The equipment used for 
+heating usually is entirely automatic in its operation. 
+
+COAL FURNACE. The heat is formed by oxidation of 
+carbon and hydrogen. (Oxidation means the combining 
+with oxygen.) The coal furnace is the least efficient of 
+the heating units enumerated above. Hand-fired furnaces 
+are only 25 to 50 percent efficient; stoker -fired furnaces 
+are 50 to 80 percent efficient. 
+
+OIL FURNACE. Oil under pressure is forced through 
+the orifices, broken into fine particles (atomized), mixed 
+with the proper proportion of air, and forced (by blower) 
+into the combustion chamber. If a rotary burner is used, 
+the rotary disk throws the oil against redhot plates of 
+stainless steel. The oil, upon contact with these plates, 
+
+
+
+171 
+
+
+
+vaporizes completely. Combustion takes place atthe point 
+of vaporization. 
+
+GAS BURNER. Fuel is fed through the orifice, mixes 
+with a specified amount of air, and is then fed to the 
+burner orifice, where it mixes with secondary air. At 
+this point, combustion occurs. 
+
+ELECTRIC HEATERS. These heaters, of course, pro- 
+duce heat through the medium of electrical resistances. 
+In some systems, walls or glass panels, electrically 
+heated, radiate heat. Split systems may heat one half of 
+the air by radiant heat, and for the other half, employ 
+"conditioned" circulated air. 
+
+TYPES OF PLANTS 
+
+The greater relative safety of air conditioning equip- 
+ment that operates with hydrocarbon refrigerants is an 
+important consideration in the selection of units. You 
+will find that the refrigerant used in practically all air 
+cooling coils is Freon 12, although in a few cases you 
+may have to work with equipment which operates with 
+chilled water, or with lithium bromide, as a secondary 
+cooling medium. 
+
+The lithium bromide plant is one in which a cooled 
+mineral-salt solution is circulated through the coils, to 
+cool the circulated air. These plants are being less and 
+less used by the Navy, but you may sometime have to 
+operate one. 
+
+Chilled water circulating systems use water instead of 
+Freon as the refrigerant. This system is becoming more 
+common in use, since it provides for a relatively simple 
+and low-cost operation. All the refrigeration machinery 
+parts can be assembled in one space, and the refrigerant 
+can then be circulated to remote spaces. 
+
+The water is chilled to a temperature between 45 and 
+50 F, in a water chiller located in the refrigeration ma- 
+chinery. This chilled water is then circulated through the 
+coils in parallel, and back to the chiller for recooling. 
+The distribution of cooling coils, fans, and ducts is the 
+same as in other refrigerant-circulating systems. 
+
+
+
+172 
+
+
+
+SELF-CONTAINED AIR CONDITIONING UNITS 
+
+
+
+The small independent air conditioning units have far 
+less flexibility, to meet load requirements, than do the 
+large central systems. They are intended for use in 
+spaces where exact temperature and humidity control is 
+not critical. Compressor, condenser, evaporator, fan, 
+filters, and controls are compactly assembled in a single 
+installation. The smaller units are usually mounted in 
+windows; the larger ones are floor -mounted. 
+
+SILL- MOUNTED units are from 1/2 to 2 hp capacity, 
+and will effectively cool areas of from 150 to 400 sq ft 
+floor space, and of conventional height. Because of their 
+limited capacity, these units are not designed for auto- 
+matic operation. Adjustable dampers allow for bringing 
+fresh outside air into the conditioned space; on many 
+units, these dampers can also be used to exhaust stale 
+air. 
+
+Other window units, not sill-mounted, can be placed on 
+the floor in front of the window, and at a distance of from 
+1 to 2 inches. Where radiators are installed beneath a 
+window, it is oftentimes feasible to remove them to make 
+space for the air conditioning unit. When colder weather 
+comes, the radiators can be reinstalled. 
+
+An air conditioning unit mounted in front of a window 
+should have ducts connecting with the outside, so that 
+there will be the necessary provision for air intake and 
+air discharge. 
+
+FLOOR -MOUNTED UNITS are of larger capacity than 
+the window -mounted ones. Compressor, condenser, 
+evaporator, with blowers, filters, and controls, are all 
+housed within factory -assembled cabinets. Units of from 
+3 to 5 hp (see fig. 5-5) usually do not require air distri- 
+bution duct work. 
+
+Air conditioning units used in hospital spaces are us- 
+ually operated continuously throughout the year, without 
+regard to seasonal changes in temperature. In this way, 
+it is possible to maintain an even temperature, and the 
+desired humidity conditions. 
+
+A system installed in a surgical operating room must 
+supply 100 percent outside air to the space, to ensure that 
+the vapors from ether and so forth will be diluted to the 
+maximum extent. The exhausted air must be discharged 
+
+
+
+173 
+
+
+
+
+Figure 5-5. -Floor-mounted air conditioning unit. 
+
+to the outside, either directly, or through an adjacent 
+sterilizing space. 
+
+Air supplied to an operating room must not be directed 
+toward or over an operating table; it may cause a draft, 
+or may carry an airborne infection, both of which could be 
+harmful to a patient. The temperature should be adjusted 
+to about 72 to 82 F, and the relative humidity should be 
+
+
+
+174 
+
+
+
+about 50 percent. The units must be provided with modern 
+static grounding equipment, to eliminate as far as possible 
+the danger of electrostatic spark explosions. 
+
+Spaces used for X-ray, dental, ear, eye, nose, and 
+throat treatment, and spaces used as laboratories or 
+dark rooms, or for the storing of chemicals, will require 
+specific temperatures and humidities, depending upon the 
+activities performed in those spaces, A mixture of 25 
+percent outside air and 75 percent recirculated air is 
+satisfactory for most clinic spaces, and exhaust systems 
+are not necessary. Fans must be installed in chemical 
+storage rooms, dark rooms, and laboratories, however, 
+to exhaust the fumes. 
+
+Temperatures in recovery rooms should be main- 
+tained at levels of 80 F or even higher, because patients 
+are usually in a critical condition, and low temperatures 
+would be very detrimental. 
+
+For some of these spaces assigned to specialized uses, 
+requirements other than temperature and humidity may 
+have to be considered. For example, the systems may 
+have additional requirements, involving steam, hot water, 
+or electric heating coils, humidifying devices, and extra 
+filters. 
+
+Installation 
+
+In choosing the location for a unit, consider the follow- 
+ing factors: weight and size of unit; length of necessary 
+electrical connections; length of water and drainage con- 
+nections; ducts required. Long runs of ductwork, or of 
+utility connections, must be avoided when possible. Ad- 
+ditional air filters must be installed in units that will 
+serve hospital spaces. Exhaust fans must be provided 
+for operating rooms and other spaces from which hazard- 
+ous fumes must be withdrawn. 
+
+Set the unit on a firm foundation, to prevent excessive 
+vibration, with consequent sagging or settling. See that 
+water and drain lines have protection against freezing, 
+and fit them with valves or unions, for easy draining. 
+Ducts must be of fire-resistant material; if they are made 
+of metal, connections to the unit should be of asbestos 
+cloth, to prevent vibration. Where there are pronounced 
+turns in ducts, turning vanes will be necessary. Slip joints 
+must be in the direction of air flow. 
+
+
+
+175 
+
+
+
+Insulation 
+
+
+
+Supply air ducts that are carried through non con- 
+ditioned spaces must be insulated to prevent undue warm- 
+ing of the air. Mineral wool, fiber glass, or rock cork, 
+of about 1 in. thickness, can be used. A canvas or cement 
+covering should be applied over the insulating material. 
+For supply ducts in air-conditioned spaces, no insulation 
+is required. 
+
+Ceiling insulation from 3 to 4 inches in thickness should 
+be applied to air-conditioned rooms that are located just 
+beneath flat roofs, or attic spaces. Flexible bat or a 
+loose fill insulation may be used. 
+
+OPERATING CONTROLS. -A uniform distribution of 
+air is made possible by grilles or registers, fitted with 
+horizontal or vertical vanes. Adjustment of the vanes can 
+be made to direct the air as desired. Control of the vol- 
+ume of air (outside air and return) is made possible by 
+manual adjustment of dampers. Once proper adjustment 
+has been made, the dampers can be locked to prevent any 
+tampering with them. 
+
+Small units, either window- or floor -mounted, can be 
+used as ventilating systems by operating the blower only. 
+When this ventilating effect is not sufficient, the com- 
+pressor can be set at the ON position; outside air intake 
+dampers are set to allow minimum admission of outside 
+air compatible with satisfactory room cooling effect. 
+
+Starting and stopping the compressor must be done 
+manually on the window -mounted units, but in floor units, 
+the compressor (once put in the ON position) starts and 
+stops by action of a thermostat, according to variations 
+in space temperature. In both types of units, the blower 
+fan must be started and stopped manually. 
+
+Systems that are designed for summer-winter opera- 
+tion require additional equipment and controls. Such 
+systems are needed for hospital spaces, especially oper- 
+ating rooms, where 100 percent fresh air intake is nec- 
+essary, and where there should be a fairly constant tem- 
+perature maintained during winter weather. The steam 
+heating controls, temperature controls, and humidifying 
+sprays that are needed are illustrated in figure 5-6. 
+
+When the switch is at summer position, the power cir- 
+cuits to T l9 T 29 T 3 , v x 9 v 2 % v 3 t and v 4 are deenergized. 
+
+
+
+176 
+
+
+
+OUTSIDE AIR 
+INTAKE — 
+
+
+
+© 
+
+
+
+S-; 
+
+
+
+© 
+
+
+
+T 
+
+
+
+
+v 3 
+
+
+
+4~ 
+
+
+
+PREHEATERS 
+
+
+
+1 f 
+
+
+
+SUPPtY AIR DUCT 
+
+© 
+
+IN ROOM 
+REHEATER 
+
+
+
+HUMIDIFYING SPRAYS 
+— COOUNG COILS 
+
+
+
+NUMBERS SHOWN ARE FOR 
+MINNEAPOLIS HONEYWELL 
+INSTRUMENTS 
+
+
+
+T, 'T613A 0*70* 
+
+SET FOR 40* F 
+
+(OUTSIDE AIR 2-POSITION) 
+Tj = T915A 0*-70* 
+
+SET FOR 60* F 
+
+(DfWPOINT MODULATING) 
+T 3 -T915A 60M00*F 
+
+SET FOR »0*F 
+
+(DISCHARGE MODULATING) 
+H, *- PREHEATER 
+
+-10' TO 36* F 
+
+
+
+H2 O0*F TO 1?0*F 
+H 3 = 60*F TO 90*F 
+V, K-200B 
+
+(7-POSITION) 
+V 2 ANO Vj . K900B 
+
+(MODULATING) 
+T 4 -T613A 60*-100*F 
+
+(2-POSITION COOLING) 
+V 4 - WATER SOLENOID 
+S| = SUMMER-WINTER SWITCH 
+
+
+
+Figure 5-6. -Location of thermostats, heating units, and valves on a 
+year-round air conditioning system. 
+
+The power circuit to T 4 , in the room, is energized; this 
+thermostat starts and stops the compressor motor, ac- 
+cording to the prevailing temperature in the room. 
+
+Turning the summer-winter switch to winter position 
+deenergizes r 4 , and energizes T l9 r 2 ,and r 3 . The water 
+solenoid valve, v 4 , opens, and V 1% v 2 , and v 3 are also 
+energized. When outside air goes below a temperature 
+of 40 F, V l9 controlled by air thermostat T t 9 opens. 
+Thermostat r 3) in the supply air duct, controls valve ^ 3 , 
+to provide constant temperature in the air supply. 
+Thermostat T 2 controls valve V %% to ensure constant 
+
+
+
+177 
+
+
+
+temperature of the air leaving the humidifier spray 
+section. 
+
+When one unit serves two or more operating rooms, 
+each room has a temperature control thermostat, but 
+only one room temperature controls at anytime. A selec- 
+tor switch is used to place the selected room thermostat 
+in control; the choice of rooms is made on the basis of 
+importance of activities in the various rooms. Once the 
+selection is made, the selector switch should be wired 
+into position for as long as that particular thermostat is 
+to be left in control. 
+
+Air conditioning systems installed for maintaining con- 
+stant conditions of temperature and relative humidity 
+should be started in sufficient time to produce these con- 
+stant conditions before the room is put to use. Conversely, 
+they should be stopped when it is anticipated that the 
+room will not be in use for an extended period of time. 
+
+Central systems, as mentioned before, should be 
+operated in accordance with the instructions supplied by 
+the manufacturer. These instructions, or a carefully 
+prepared set of rules embodying these instructions, should 
+be mounted in a conspicuous place, close to the starting 
+switches. Observance of these rules will ensure that 
+motor starting and stopping, and adjustment of controls, 
+are performed in such away as to ensure proper function- 
+ing of the equipment. 
+
+In addition to temperature and humidity controls, an 
+installation may have furnace controls, if it is designed 
+to heat as well as cool the air. Then there are the refrig- 
+erant controls, similar to those used in a refrigeration 
+system. 
+
+Furnace controls may be magnetic starters, solenoid 
+valves, relays, or similar devices. Since the heating 
+equipment must be automatic in its operation, these con- 
+trols are all actuated by an electrical signal from a 
+thermostat. 
+
+The refrigerant controls are thermostatic expansion 
+valves, installed on the cooling coils. For maximum 
+efficiency, it is advisable to install several expansion 
+valves on one large coil. The self-contained units may 
+employ capillary tube refrigerant control. 
+
+Most air conditioning installations have low pressure 
+and high pressure controls, designed to lock the circulation 
+
+178 
+
+
+
+open if unusual pressure occurs. A circuit that has been 
+deenergized by the action of these automatic controls can- 
+not be c losed again except by the operator manually turning 
+on the unit. This necessity for manual cutting in ensures 
+that the unit will be checked for any fault. 
+
+REPAIR AND OVERHAUL 
+
+The major maintenance problems will arise in con- 
+nection with the self-contained units of 10 tons or less 
+refrigeration capacity. Fans, filters, motors, dampers, 
+and so forth are more vulnerable to dust and to foreign 
+bodies than are the component parts of the large central 
+systems. Faults arising in the control systems can also 
+cause considerable trouble. 
+
+In advanced base installations, you are likely to en- 
+counter not only the usual difficulties connected with the 
+air conditioning system as a piece of equipment, but also 
+the difficulties arising from inadequate water and elec- 
+trical services, and from lack of repair shop space. 
+
+The most important factors in maintenance of air con- 
+ditioning equipment are cleanliness and competent oper- 
+ation. These two factors may be classed as preventive 
+maintenance, and if sufficient attention is given to them, 
+actual repairs can be held to a minimum. 
+
+Dust accumulations on the tubing or fins of compres- 
+sors and condensers will prevent heat transfer; dirty air 
+filters will prevent the adequate flow of supply air. Use 
+brushes or vacuum cleaners to remove dirt. Clean or 
+renew filters periodically. Replace disposable filters 
+when a matting appears on their surfaces. 
+
+Before you change a filter, stop the blower. After 
+changing or cleaning a filter, operate the fan, to remove 
+any loose dust. 
+
+Refrigeration Systems 
+
+The refrigerating systems are maintained in the same 
+way as other refrigerating systems (for preserving and 
+freezing food products), but they operate at higher tem- 
+peratures and suction pressures. Each unit should be 
+cleaned at least once a year. Wire-brush all fan scrolls, 
+fan wheels, coil casings, and drain pans, and check fan 
+and motor bearings for any signs of excessive wear. 
+
+
+
+179 
+
+
+
+The refrigerants used in comfort air conditioning are 
+Freon 12, and Freon 22. For safety reasons, the use of 
+toxic or flammable refrigerant is not permitted. Ammonia 
+and methyl chloride, therefore, must not be used. 
+
+In general, the safety precautions to observe with re- 
+gard to the refrigerant in an air conditioning system are 
+as follows: 
+
+1. Never mix different refrigerants in the same sys- 
+tem. This rule applies to Freon 12 and Freon 22; a sys- 
+tem designed for Freon 12 requires redesigning if Freon 
+22, or any other Freon-type refrigerant, is to be substi- 
+tuted. 
+
+2. Never fill a refrigeration system until the piping 
+has been evacuated, cleaned, and dried free of moisture. 
+Watch your moisture -indicating devices to see if the re- 
+frigerant has become contaminated with moisture. 
+
+3. Never operate the air conditioning system when the 
+refrigerant supply in the system is very low. The first 
+resultwould be that a layer of insulating frost would cover 
+the evaporator, and no cooling would result. Then, be- 
+cause of nonstop operation of the unit, motor failure and 
+damage to the compressor could occur. 
+
+Trouble Chart 
+
+The chart in figure 5-7 provides a guide to determin- 
+ing the cause of trouble in a system, when the cooling 
+output is below unit capacity. Because most of your work 
+will be with small self-contained units, you will find fig- 
+ure 5-8 a serviceable guide for general maintenance and 
+overhaul. 
+
+Excessive Noise 
+
+Quiet operation of air conditioning units is a positive 
+requirement in hospital spaces, and a highly desirable 
+characteristic in living and working spaces. To test for 
+excessive noise, turn the unit to full load operation. Then 
+listen both outdoors and indoors for noisy operation of 
+the equipment. 
+
+Locate these noise sources in respect to parts of the 
+equipment, and try to analyze them. A frequent cause of 
+operating noise, for example, is an unbalanced fan. Too 
+
+
+
+180 
+
+
+
+\ \ \ 
+
+
+
+. CONDENSER AIR , 
+
+
+
+OUTSIDE 
+
+
+
+
+LETT: DIAGRAM OF AIR CIRCULATION 
+INSIDE AIR CONDITIONER. 
+
+
+
+OUTSIDE AIR 
+DAMPER 
+
+(OPEN position: 
+
+
+
+AIR CONDITIONED 
+SPACE 
+
+
+
+COOLING AIR 
+
+
+
+UNIT 
+UNOERSIZE 
+
+
+
+UNIT RUNS 
+INADEQUATE 
+COOLING 
+
+
+
+AIR 
+LEAKAGE 
+
+
+
+ROOM LOAD 
+TOO L ARC E 
+
+
+
+r»ULTY 
+FAN 
+
+
+
+UNIT PROPER 
+SIZE 
+
+
+
+MOTOR 
+NOT 
+OPFRATING 
+
+
+
+FAN 
+BLAOES 
+BENT 
+
+
+
+COOLING 
+AIR 
+RESTRICTED 
+
+
+
+FAN 
+OPERATIVE 
+
+
+
+OIRTV 
+FILTER 
+
+
+
+DIRTY 
+COOLING 
+COIL 
+
+
+
+CONDENSER 
+
+AIR 
+RESTRICTED 
+
+
+
+PROPER 
+
+COOLING AIR 
+CIRCULATION 
+
+
+
+OUTSIDE 
+AIR 
+RfSTR.CTEO 
+
+
+
+OIRTV 
+CONDENSER 
+COIL 
+
+
+
+INAOCOUATE 
+COOLING 
+
+
+
+PROPER 
+CONDENSER A fR 
+CIRCULATION 
+
+
+
+CHECK 
+REFRIGERANT 
+SYSTEM 
+
+
+
+DIRTY 
+CAPILLARY 
+OR 
+STRAINER 
+
+
+
+REP RIG . 
+
+
+
+
+OIL 
+
+
+LEAKS 
+
+
+
+
+CHARGE 
+
+
+
+CHARGE 
+
+
+
+INADEQUATE 
+COOLING 
+
+
+
+LO« 
+
+VOLTAGE 
+
+
+
+FAULTY 
+SELECTOR 
+SWITCH 
+
+
+
+FAULTY MOTOR 
+OVERLOAD 
+SWITCH 
+
+I~T~ 
+
+
+
+FAULTY 
+RELAY 
+
+
+
+FAULTY MOTOR 
+WINOINGS 
+
+
+
+BELOW: RECOMMENOED SEQUENCE 
+FOR FAULT LOCATION IN AIR CONDI- 
+TIONERS HAVING INADEQUATE COOL- 
+ING OUTPUT. 
+
+
+
+UNIT WILL 
+NOT RUN 
+
+
+
+POWER 
+
+ON 
+
+
+
+CORRECT 
+VOLTAGE 
+
+
+
+SERVICE 
+CORD 
+OPERATIVE 
+
+
+
+SELECTOR 
+
+SWITCH 
+OPERATIVE 
+
+
+
+TERMINALS 
+ARE TIGHT 
+
+
+
+MOTOR 
+OVERLOAD 
+OPERATIVE 
+
+
+
+CAPACITORS 
+OPERATIVE 
+
+
+
+RELAY 
+OPERATIVE 
+
+
+
+MOTOR 
+
+CONNECTIONS 
+CORPECT 
+
+
+
+F AULT Y 
+
+
+
+
+REPAIR OR 
+
+
+COHP. 
+
+
+
+
+REPLACE 
+
+
+
+
+
+
+COMPRFSSOR 
+
+
+
+
+
+POWER 
+FAILURE 
+
+
+
+SWITCH 
+OFF 
+
+
+
+defective! 
+
+WIRING 
+
+
+
+BLOWN 
+| FUSE 
+
+
+
+F AULT V 
+SERVIC E CORO 
+
+
+
+LOOSE 
+TERMINALS 
+
+
+
+FAULTY 
+COMPRFSSOR 
+
+
+
+FAULTY MOTOR 
+CONNECTIONS 
+
+
+
+SEIZED 
+COMPRESSOR 
+
+
+
+Figure 5-7. -Trouble-shooting chart for air conditioning systems. 
+
+
+
+101 
+
+
+
+
+Figure 5-3.-Critical maintenance points in a window-mounted air 
+
+conditioning unit. 
+
+high a velocity of the air stream is another cause. Loose 
+belts, faulty motor bearings, or misalignment of compo- 
+nents can result in noisy operation of the unit. These de- 
+fects, if neglected, may become a major repair problem. 
+
+In correcting defects, however, do not tamper with 
+such components as hermetically sealed refrigeration 
+equipment, or factory -calibrated automatic controls. In 
+general, any components or devices that are covered by 
+the manufacturer's guaranty should be replaced under the 
+terms of that guaranty. If the warranty period has ex- 
+pired, it is advisable to have repairs accomplished by the 
+manufacturer's service representative. 
+
+Repair Equipment 
+
+Small tools required for repair operations are ham- 
+mers, hacksaws, tube and wire cutters, piping tools, 
+wrenches, pliers, screw drivers, files, hand levels, and 
+folding rules. Youwill also need such devices as the one 
+
+
+
+illustrated in figure 5-9, for testing electric current and 
+voltage; a sling psychrometer; a halide torch; a gas torch 
+outfit; pressure gages; and a refrigerant charging as- 
+sembly. 
+
+
+
+n 
+
+
+
+FUSE FOR HERMETIC 
+TEST CORD 
+
+
+
+CURRENT 
+TESTER 
+
+
+
+SCREW BASE 
+OUTLET 
+
+r COMMON 
+SERIES TEST J 
+
+
+
+I : OS I 
+
+
+
+
+RUNNING 
+
+
+
+STARTING i 
+
+CAPACITORS 
+♦ 115V.(IN PARALLEL) - 622MFD 
+230V. (IN SERIES) - 156MFD 
+
+• FOR 115 V. SERVICE. WIRE CAPACITORS IN PARALLEL BY CONNECTING CAPACITOR LEADS 
+"M" TO "Q" AND "H" TO -P" WITH CONNECTORS FOR J10 V. SERVICE. WIRE 
+
+CAPACITORS IN SERIES BY CONNECTING CAPACITOR LEADS "N" TO "0" WITH A CONNECTOR 
+
+AND TAPE SEPARATELY f HOS OF LOOSE CAPACITOR LEADS "U" ANO "f. 
+
+Figure 5-9.-Electric current fester. 
+
+
+
+In using the ampere and voltage testing device, you 
+should wire your capacitors in parallel when testing on a 
+115 -voltage service. Do this by connecting capacitor 
+lead # to lead q, and lead n to lead P. For a 230 -volt 
+line, wire the capacitors in series; connect the capacitor 
+leads n and Q, and leave # and P loose, but tape their 
+ends. 
+
+Repair equipment should also include basic supplies 
+such as replaceable air filters, strainers, and tubing, 
+wiring, and fittings. There should also be a reserve sup- 
+ply of the proper refrigerant, and silica gel or similar 
+type of refrigerant moisture eliminator. 
+
+Repair spaces should be fitted with workbenches, 
+platform scales, and bins for storing supplies. Outdoor 
+racks in a shaded area will be required for storage of 
+refrigerant tanks. 
+
+
+
+DEHUMIDIF YING THE AIR 
+
+
+
+Dehumidificationis the process of reducing air humid- 
+ity, so as to achieve the atmosphere required for personal 
+comfort, or to retard the formation of mildew, mold, rust, 
+or corrosion. 
+
+In the spaces occupied by personnel, excessive water 
+vapor may come from a variety of sources: the breath- 
+ing and perspiring of the people themselves, air that in- 
+filtrates into the space, or air entering as ventilation. 
+These sources represent latent heat load, and the usual 
+method of dehumidifying is to cool the air below its dew- 
+point, so that the unwanted water vapor will condense. 
+
+Another process of dehumidification is to bring the 
+water vapor into contact with sorbent substances, which 
+can extract and hold it. There are two general classes 
+of sorbents; those which do not change physically or 
+chemically when they extract the water vapor are called 
+adsorbents, and those which undergo physical or chem- 
+ical change (or both) are called absorbents. Silica gel 
+is an adsorbent. Calcium chloride is a solid absorbent, 
+and solutions of calcium chloride, lithium chloride, or 
+lithium bromide are examples of liquid absorbents. 
+
+Control of humidity in storage spaces is very neces- 
+sary, to prevent deterioration of materials. Once mois- 
+ture has penetrated the structure and the supplies stored 
+therein, the process of dehumidification may require a 
+period of weeks or months. The proper procedure, there- 
+fore, is to prevent the relative humidity rising above a 
+safe level. Usually an average of 40 percent relative 
+humidity is considered satisfactory. 
+
+Roofs, sides, and floors of storage spaces should be 
+watertight, and doors, windows, vents, and cracks sealed. 
+The doors permitting access of personnel, and movement 
+of freight, should be gasketed. Silica gel or some other 
+type of adsorbent should be installed, to adsorb the mois- 
+ture that will accumulate from stores turnover, and from 
+air infiltration. 
+
+Sorbent dehumidifiers have definite limitations, and 
+for climates inwhich the entering air does not drop below 
+60 F a standard refrigeration-type dehumidifier should 
+be used. These units are available in fractional horse- 
+power sizes, and are especially desirable in storage and 
+
+
+
+184 
+
+
+
+equipment spaces in humid climates, and where the re- 
+moval of sensible heat by air conditioning is not a factor. 
+
+VENTILATION SYSTEMS 
+
+Natural ventilation takes place when the inside -outside 
+temperature differences, and the natural forces of wind 
+currents, induce air circulation and removal. The best 
+arrangements for natural circulation of air are usually 
+obtained when you have inlets at or near floor level, and 
+escape outlets high on the walls, or in the roof. 
+
+Inlet openings should be placed so as to face directly 
+into the prevailing wind; this provides for maximum air 
+supply, but also makes screening of the vent a necessity. 
+The air outlets should be placed at low pressure points, 
+to prevent the used air being forced back into the venti- 
+lated spaces. The leeward side of a structure is a nat- 
+ural choice for these outlets. 
+
+If a continuous supply of outside air is necessary for 
+comfort or for safe utilization of a space, some type of 
+mechanical ventilation must be used. It is obvious that 
+safe utilization of a space involves the exhausting of all 
+hazardous fumes and explosive dust. Personnel comfort 
+requires the exhausting of vitiated air, and the removal 
+of objectionable odors. 
+
+The simplest type of mechanical ventilation may con- 
+sist of ventilating fans only. However, a duct system 
+must be provided in all cases where makeup air is a re- 
+quirement— that is, wherever the amount of air exhausted 
+exceeds the amount of air that can enter by normal infil- 
+tration. 
+
+Installations 
+
+The installation of attic -type propeller fans provides 
+adequate ventilation for comfort in most cases. The 
+suction created by the fans draws outside air through 
+windows, doors, or other openings; the used air is dis- 
+charged to the outside atmosphere. 
+
+Where hazardous vapors are drawn from individual 
+spaces, it is necessary to install special sparkproof fans 
+and motors, and to locate the air outlets in such a way as 
+to prevent concentrations of the explosive or poisonous 
+mixtures. The use to which the ventilated space is put 
+
+
+
+185 
+
+
+
+will influence the type of installation. The following in- 
+formation concerning requirements of specified individ- 
+ual spaces should be helpful, 
+
+1. Laundries and other work spaces that customarily 
+have high temperatures should have vertical discharge 
+propeller supply fans installed. Air flow in this type of 
+installation is the opposite of air flow in the exhaust type 
+system. Incoming air reaches the fan through a duct, 
+and is then blown down and over the space at a velocity 
+higher than that of the air in the exhaust system. This 
+makes for greater comfort of the personnel working in 
+these spaces. The used air is vented to the outside 
+through windows and doors. 
+
+2. Kitchen ranges and deep-fat kettles are equipped 
+with exhaust hoods. Air inlets must extend completely 
+around the perimeter of the hood; exhaust air is discharged 
+usually through the center of the hood area. The exhaust 
+ducts, because of the high temperature of the outlet air, 
+must be of metal, of cement, or of asbestos board; they 
+must be at least 18 inches from any combustible material. 
+Where the ductwork is extensive, use a centrifugal fan, 
+of the overhung wheel type. Fan motors, bearings, and/or 
+belts are thus outside the airstream. Fans and ductwork 
+should be provided with a number of access openings, to 
+facilitate cleaning. 
+
+3. Dishwashing spaces have to be ventilated to remove 
+steam and vapors. Outside makeup air must be heated, 
+because cold air will cause fogging when it mixes with 
+the warm, vapor -laden air of the dishwashing space. 
+Propeller fans with automatic louvers can be installed in 
+the outside wall, adjacent to the dishwashing equipment. 
+Excess discharge air can be exhausted near the ceiling 
+of the space. 
+
+4. Bakeries require a filtered supply air; in an area 
+where there are heavy concentrations of smoke or dust, 
+makeup air should be supplied in excess of exhaust air, 
+in order to keep the building under a slight positive 
+pressure. 
+
+Spaces in which bread and other baked products are 
+cooled and stored should have an exhaust air quantity 
+that is slightly in excess of intake air quantity. Inlet air 
+may be drawn from the interior spaces of the bakery; if 
+an insufficient amount is available from such spaces, a 
+
+
+
+186 
+
+
+
+mechanical air supply system must be installed. All inlet 
+air, whether from the bakery spaces or from the mechan- 
+ical supply system, must be filtered. Cooling rooms 
+should have airtight windows, airtight exterior doors, and 
+reasonably airtight interior doors, to ensure that only 
+filtered inlet air will be admitted. 
+
+The exhaust fan should be mounted so that it can be 
+controlled from outside the cooling space, and it should be 
+equipped with an indicating pilot light. 
+
+5. Garages, basements, and other spaces which cannot 
+be ventilated by propeller type fan installations must have 
+a system of ducts for supplying filtered air, cooled in 
+summer and warmed in winter. 
+
+6. Paint shops that are used for year -round operations 
+must be provided with a system of mechanical ventilation. 
+All equipment must be explosionproof; and to prevent 
+putting the space under positive pressure, the exhaust 
+air quantity must be slightly in excess of the intake air 
+quantity. Where paint -spraying is done, the air velocity 
+over the work must be at least 125 fpm. 
+
+7. Toilets do not require mechanical ventilation if 
+they have either a roof with an operable skylight, or an 
+outside wall with one or more windows that can be opened 
+at need. If a mechanical system must be installed, take 
+care to prevent the discharge of air from the toilet into 
+other building spaces. 
+
+In general, one or two large capacity fans will be much 
+more effective than a number of small capacity fans dis- 
+tributed throughout the space to be ventilated. Where a 
+single fan of adequate capacity is to be used, install it 
+near the center of the space. Where it is necessary to de- 
+pend upon a number of fans, of different capacities, po- 
+sition them according to capacity, rather than at regular 
+intervals. 
+
+Safe installation demands that necessary strength be 
+provided where ceiling or roof fans are mounted. Never 
+cut through a structural member to install a fan. All 
+fans that are mounted within reaching distance of the 
+floor must be provided with guards. . 
+
+Operation 
+
+Manual switches for all fans are located so that per- 
+sonnel working or living in the ventilated spaces may 
+
+
+
+187 
+
+
+
+operate the fans in accordance with requirements. Using 
+personnel, however, should be instructed in the proper 
+use. 
+
+Ventilation systems for the removal of dangerous 
+fumes and vapors, for example, are not only operated 
+during the processes which cause the fumes, but also for 
+a sufficient period, after these work processes are fin- 
+ished, to rid the air completely of fumes. 
+
+Kitchen hood fans are operated while food is being 
+cooked in the appliance served by the fan, and after 
+cooking, also, if the food remains in the appliance. 
+
+Where fans are installed for personnel comfort, it is 
+customary to operate them in the early evening and at 
+night. In most cases, air in the building will be cooler 
+than outside air in the morning hours. With the fans in 
+operation, the windows in each room should be only par- 
+tially open; this ensures a more equal distribution of the 
+inlet air than would be obtained if all windows were opened 
+wide. Width of window opening can be limited by install- 
+ing stops in the window sashes. Large openings such as 
+double doors should also be closed. 
+
+Maintenance 
+
+The important factors in the maintenance of a me- 
+chanical ventilation system are the same three factors 
+that should be observed in the use of all mechanical 
+equipment: cleanliness, lubrication, and periodic in- 
+spection. 
+
+Cleaning is best done by use of a vacuum cleaner. If 
+cleaning has been neglected to a pointwhere dust accum- 
+ulations cannot be vacuumed away, it may be necessary 
+to use a cleaning solvent. Use of a solvent, however, in- 
+volves taking special precautions against vapor contam- 
+ination and fire. Accumulations on range hoods can be 
+broken up with a steam jet; have the flow downward, if 
+possible, and provide a container for drains. 
+
+Upkeep maintenance and overhaul on motors should be 
+done in accordance with the instructions contained in the 
+manufacturers' manuals. Maintenance of fans, fan wheels, 
+drive belts, and ductwork may be accomplished as de- 
+scribed in the following paragraphs. 
+
+
+
+188 
+
+
+
+FANS should be completely disassembled, and checked 
+for defects, at least once a year. The bearings of the 
+motor and of the fan shaft should be cleaned, or if neces- 
+sary replaced. Lubricate sleeve bearings with oil or 
+grease. Ball bearings can be repacked with a soda-soap 
+grease; high temperature ball bearings, however, should 
+be oiled. 
+
+Lubrication depends upon service conditions, so no 
+stated time periods can be specified. In lubricating, first 
+remove all traces of the old lubrication, flush the bearings 
+with kerosene, and then add the new lubrication. 
+
+FAN WHEELS (rotors) should be inspected periodically 
+for wear. If a scraping noise develops, check the clear- 
+ance between fan wheel and housing inlet. Handle fan 
+wheels very carefully, so as not to destroy their balance, 
+or otherwise damage them. Return wheels to the factory 
+for reblading or other necessary repairs. If a wheel is 
+allowed to wear out completely, it may collapse and dam- 
+age the housing, the shaft, the bearings, or even the motor. 
+
+Repainting the frame, fan wheel, scroll casings, and 
+ductwork will help to prevent corrosion, and will lengthen 
+the life of the fan. 
+
+BELTS must be at right angles to motor shafts. For 
+best results, the belts should be stretched slightly, but 
+excessive tension will cause undue bearing pressure. On 
+V-belts, it may be necessary from time to time to read- 
+just the tension as the belt stretches under use. In 
+changing belts, first slacken the tension; never prize or 
+force a new belt into position. 
+
+DUCTWORK must be periodically inspected for depos- 
+its of lint, dirt, or grease. These deposits will increase 
+air resistance, and thus cut down fan capacity; they are 
+also fire hazards. It will often be necessary to install 
+screens in the ducts for intake air, to keep out refuse and 
+foreign material, and these screens also must be kept 
+clean. 
+
+Exhaust ducts from kitchen ranges, or exhaust ducts 
+in any system where the discharge air is grease laden, 
+should be inspected once a month. In other duct systems 
+that are operating normally, and where filters are cleaned 
+or replaced regularly, a thorough inspection need not be 
+made oftener than once a year. 
+
+
+
+189 
+
+
+
+SUPERVISORY RESPONSIBILITIES 
+
+
+
+As a Utilities Man First Class, or a Chief Utilities 
+Man, it will be your responsibility to see that using per- 
+sonnel know how to get the best results from fans and 
+other mechanical ventilation equipment. They should 
+know when to use the system, how to adjust windows for 
+optimum air intake, and when to ensure that 100 percent 
+makeup air is available. 
+
+You will be expected to instruct them in the necessary 
+maintenance procedures, especially those of keeping fan 
+blades clean, and replacing or cleaning filters. Do not 
+allow them, however, to adjust the automatic controls for 
+heating and damper operation. 
+
+Because practically all ventilating and air conditioning 
+equipment that you operate will be supplied by commer- 
+cial companies, you should maintain a file of the material 
+issued by the companies for operating and maintaining 
+their equipment. 
+
+
+
+QUIZ 
+
+1. What is meant by the term "saturated air** ? 
+
+2. The weight of water vapor in grains per lb of dry air 
+is known as 
+
+(a) absolute humidity 
+
+(b) relative humidity 
+
+(c) equilibrium humidity 
+
+(d) specific humidity 
+
+3. Any mixture of dry air and water vapor contains 
+
+(a) both sensible and latent heat 
+
+(b) sensible heat only 
+
+(c) latent heat only 
+
+(d) both latent and specific heat 
+
+4. Under what condition is wet-bulb, dry-bulb, and dew- 
+point temperature identical for a parcel of air? 
+
+5. In what 4 ways do human body heat gains occur? 
+
+6. Latent heat of the human body is given off by 
+
+(a) conduction 
+
+(b) convection 
+
+(c) evaporation 
+
+(d) radiation 
+
+
+
+190 
+
+
+
+7. For best health conditions in cold weather, relative 
+humidity of the air should be within a range of 
+
+(a) 30 to 40 percent 
+
+(b) 40 to 50 percent 
+
+(c) 50 to 60 percent 
+
+(d) 60 to 70 percent 
+
+8. Where some provision must be made for adding heat, 
+in a year-round air conditioning system, what two 
+factors can usually be disregarded in computing heat 
+load? 
+
+9- When a chilled water circulating system is used for 
+air conditioning, the temperature of the water, when 
+first circulated, should be 
+
+(a) just above 32 F 
+
+(b) between 35 and 40 F 
+
+(c) between 40 and 45 F 
+
+(d) between 45 and 50 F 
+
+10. What amount of floor space (assuming conventional 
+height for the area) can a unit of 1/2 to 1 hp capac- 
+ity be expected to cool? 
+
+11. In hospital air conditioning, a supply of 100 percent 
+outside air must be provided for 
+
+(a) spaces used for X-ray treatment 
+
+(b) recovery rooms 
+
+(c) surgical operating rooms 
+
+(d) laboratory spaces 
+
+12. The horizontal or vertical vanes fitted to grilles 
+serve to 
+
+(a) control the volume of outside air and return air 
+
+(b) control the distribution of air 
+
+(c) prevent tampering with air volume controls 
+
+(d) prevent the admission of an amount of air in- 
+compatible with fan capacity 
+
+13. What are the 4 major types of controls on a system 
+designed to heat as well as cool the air? 
+
+14. Why is it particularly important to clean or renew 
+air filters weekly? 
+
+15. May Freon 22 be used in a system designed for the 
+use of Freon 12? 
+
+16. When you are testing a 115-voltage line with an am- 
+meter and voltmeter testing device, should you wire 
+the capacitors in series or in parallel? 
+
+17. To what use are sorbent substances put in air con- 
+ditioning? 
+
+
+
+191 
+
+
+
+18. To prevent deterioration of materials because of 
+humidity in storage spaces, it is usually satisfac- 
+tory to maintain an average relative humidity of 
+
+(a) 25 percent 
+
+(b) 35 percent 
+
+(c) 40 percent 
+
+(d) 50 percent 
+
+19. To obtain the best possible circulation of air with 
+natural ventilation, it is advisable that inlet openings 
+be placed 
+
+(a) facing directly into the prevailing wind 
+
+(b) at points of relatively low pressure 
+
+(c) high on the windward walls of the structure 
+
+(d) low on the leeward walls of the structure 
+
+20. What are two elementary precautions that must be 
+taken when fans are used to withdraw hazardous 
+fumes from individual spaces? 
+
+21. Why is intake air flow given a downward direction 
+and relatively high velocity, in laundries and other 
+work spaces that have high temperatures? 
+
+22. Why must exhaust ducts from kitchen-range hoods be 
+constructed of cement, asbestos or metal? 
+
+23. When a mechanical ventilation system is installed in 
+a paint shop, why is provision made to have exhaust 
+air quantity slightly in excess of intake air quantity? 
+
+(a) To facilitate the removal of objectionable 
+fumes 
+
+(b) Because an added supply of air will infiltrate 
+from surrounding spaces 
+
+(c) Because this arrangement prevents the build- 
+ing up of pressure in the space 
+
+(d) To increase the velocity of inlet air 
+
+24. Why are cleaning solvents not recommended for use 
+in the maintenance of a mechanical ventilation sys- 
+tem? 
+
+25. What is the purpose of painting not only the frame, 
+but the rotor, casings, and ductwork of a fan? 
+
+
+
+192 
+
+
+
+CHAPTER 
+
+
+
+GALLEY EQUIPMENT 
+
+==== EXCERPT BOUNDARY ====
+
+
+
+Chapter 4 
+REFRIGERATION 
+
+1. (c). 
+
+2. Sensible heat is the term applied to heat which raises 
+the temperature of a substance or body, but does not 
+bring about a change in state. 
+
+3. (d). 
+
+4. The pressure-temperature relationship whereby a 
+stated volume of gas subjected to varying tempera- 
+tures will show corresponding changes in pressure 
+is the basis of mechanical refrigeration. 
+
+5. The 3 processes by which heat transfer takes place 
+from a body of higher temperature to one of lower 
+temperature are: radiation, conduction, and convec- 
+tion. 
+
+6. (b). 
+
+7. Absorption systems employ heat energy to bring 
+about the changes thatproduce a refrigeration cycle. 
+
+8. The 4processes that make up the refrigeration cycle 
+in a vapor compression system are: compression, 
+condensation, expansion, and evaporation. 
+
+9. In a compression system, temperature difference 
+necessary for heat transfer is provided by having the 
+cycle consistof a high pressure side and alow pres- 
+sure side. 
+
+10. In a compression system, the refrigerant vaporizes 
+on the low pressure side of the system. 
+
+11. (a). 
+
+
+
+383 
+
+
+
+12. (b). 
+
+13. In large refrigeration plants, a relief valve may be 
+installed between suction and discharge of the com- 
+pressor to protect it from being damaged if any 
+stoppage in the discharge line causes excessively 
+high pressure to build up on the high pressure side. 
+
+14. In late-model domestic -type refrigeration units, the 
+condenser is usually cooled by the natural convec- 
+tion of air passing over it. 
+
+15. (c). 
+
+16. (d). 
+
+17. The function of an automatic expansion valve is to 
+maintain a constant pressure in the cooling coil, while 
+the system is in operation. The thermostatic expan- 
+sion valve operates to keep the evaporator coil filled 
+with refrigerant while the unit is in operation. 
+
+18. In a compression refrigeration system, the liquid 
+refrigerant changes into vapor in the evaporator, by 
+absorbing heat from the product, and thus causing 
+the liquid to boil. 
+
+19. The advantage of using a volatile liquid with low boil- 
+ing point as a primary refrigerant is that it will 
+greatly reduce leaking tendencies and overwork of 
+compressors. 
+
+20. (c). 
+
+21. Ammonia, rather than Freon 12, is used in large 
+refrigeration plants, because at 5 F and 86 F con- 
+densing temperature, its latent heat is 475 Btu's, as 
+compared to 51 Btu's for Freon 12; it therefore 
+requires a much smaller amount of ammonia than of 
+Freon 12, per ton of refrigeration. 
+
+22. Methyl chloride is classed as nonpoisonous. It may 
+be explosive in concentrations of as little as 8 per- 
+cent by volume. 
+
+23. The selector dial in small, self-contained refriger- 
+ation units is connected with a temperature control 
+close to the evaporator, and a thermal bulb in con- 
+tact with the evaporator. 
+
+24. (b). 
+
+25. (d). 
+
+26. Evaporative condensers of cold storage plants are 
+located adjacent to outside walls so that they can 
+utilize outside air as a cooling medium. 
+
+27. In cold climates, heating is necessary in cold stor- 
+age plants in order to prevent condensation of the 
+refrigerant in the low pressure side of the system, 
+and to prevent freezing of products in the storage 
+room. 
+
+
+
+384 
+
+
+
+28. An operating log of refrigeration equipment provides 
+a guide, to supervisor and to succeeding operators, 
+of what adverse conditions may occur, and how to 
+correct them. 
+
+29. Hermetic motors are those sealed integral with the 
+compressor body. 
+
+30. A differential adjustment is one that establishes a 
+different range between cut-in and cut-out tempera- 
+tures; a range adjustment establishes upper and lower 
+temperature limits, without changing the range 
+between these limits. 
+
+31. In the computing of service load on a refrigerator, 
+the 3 factors that must be considered are: temper- 
+ature difference between inside and outside of cabi- 
+net, air changes in cabinet, and lights and motors 
+used in the unit. 
+
+32. The effect of moisture freezing on the surface coil 
+is to prevent heat flow. 
+
+33. A low pressure (or deep vacuum) is drawn on all new 
+installations in order to purge them of air and 
+moisture before they are put into service. 
+
+34. (d). 
+
+35. In a system that uses ammonia as a refrigerant, 
+testing for leaks should be done with a sulfur candle. 
+
+36. When adding refrigerant to a system, first make 
+sure that you are using the correct refrigerant. 
+
+37. If multiple V-belts on one drive are not uniform in 
+length and tension, one belt will carry more than its 
+share of the load, causing it to overheat and wear out. 
+
+38. (a). 
+
+39. The 2 chief sources of danger to personnel operating 
+a refrigeration system are defective electrical con- 
+nections, and improper handling of refrigerants. 
+
+40. The maximum safe capacity of a gas cylinder is 85 
+percent. 
+
+
+
+Chapter 5 
+AIR CONDITIONING 
+
+1. When air at a given temperature holds the maximum 
+amount of moisture possible, it isknownas saturated 
+air. 
+
+2. (d). 
+
+3. (a). 
+
+
+
+385 
+
+
+
+4. Wet-bulb, dry-bulb, and dew-point temperatures of 
+an air parcel are identical when the air is saturated. 
+
+5. The 4 ways in which body heat gains occur are: (1) 
+by radiation, (2) by convection, (3) by conduction, 
+and (4) as a byproduct of the physiological processes 
+of the body. 
+
+6. (c). 
+
+7. (b). 
+
+8. Where heat must be added, in a year-round air con- 
+ditioning system, two factors that can usually be 
+omitted from the computation of heat load are heat 
+gain from personnel, and heat gain from equipment. 
+
+9. <d). 
+
+10. In an area of conventional height, a sill-mounted unit 
+of 1/2 to 1 hp capacity will cool from 150 to 400 sq 
+ft. 
+
+11. (c). 
+
+12. (b). 
+
+13. A system designed to heat as well as cool the air 
+will have temperature controls, humidity controls, 
+furnace controls, and refrigerant controls. 
+
+14. Air filters should be cleanedor renewed periodically, 
+because any accumulation of dirt cuts down the flow 
+of supply air. 
+
+15. Freon 22 should not be used in a system intended for 
+Freon 12 unless the system is redesigned. 
+
+16. When testing a 1 15-voltage line with an ammeter and 
+voltmeter testing device, you wire the capacitors in 
+parallel. 
+
+17. Sorbent substances are used in air conditioning to 
+extract and hold water vapor, when dehumidification 
+of the air is required. 
+
+18. (c). 
+
+19. (a). 
+
+20. When fans are used for withdrawing hazardous vapor s 
+from individual spaces, precautions must betaken to 
+install sparkproof fans and motors, and to prevent 
+concentrations of the exhausted air. 
+
+21. Intake air for laundries and other high-temperature 
+work spaces is given a downward direction and rela- 
+tively high velocity so that it will provide maximum 
+cooling effect for working personnel. 
+
+22. Exhaust ducts from kitchen-range hoods must be of 
+cement, asbestos, or metal because of the high tem- 
+peratures that usually prevail in the outlet air. 
+
+23. (c). 
+
+
+
+386 
+
+
+
+24. Cleaning solvents are not recommended for use in 
+the maintenance of a mechanical ventilation system 
+because they introduce the danger of vapor contami- 
+nation and fire. 
+
+25. Painting the frame, rotor, casings, and ductwork of 
+a fan -will help to prevent corrosion, and lengthen the 
+life of the fan. 
+
+
+
+Chapter 6 
+GALLEY EQUIPMENT 
+
+1. (d). 

@@ -1,0 +1,1611 @@
+[
+  {
+    "unit_id": "ac59-comp-01",
+    "kind": "concept",
+    "family": "compressors-and-relief",
+    "section": "Chapter 4 - Mechanical Refrigeration: Reciprocating Compressors",
+    "page": 110,
+    "locator": "Ch. 4, pp. 109-110",
+    "title": "Single-acting and multistage reciprocating compressor valve action",
+    "text": "In a single-acting reciprocating compressor, the descending piston draws refrigerant vapor from the evaporator through the suction line while a flapper check valve prevents backflow. On the upward compression stroke, the suction valve closes and the discharge valve opens after the piston completes about three-quarters of the upstroke. Where an unusually large pressure differential between low side and high side is required, successive smaller cylinders (stages) compress the gas further, with interstage vapor cooling to raise efficiency.",
+    "quote": "On the compression (upward) stroke, the pressure causes the suction valve to close, but opens the discharge valve when the piston has traveled three-quarters of its upward stroke.",
+    "anchors": [
+      "three quarters of its upward stroke",
+      "cooling the vapor between each"
+    ],
+    "conditions": [
+      "Servicing or diagnosing a single-acting or multistage reciprocating compressor."
+    ],
+    "required_actions": [
+      "Verify suction valves close on the upstroke and prevent vapor backflow.",
+      "Confirm discharge valves open near three-quarters of the upward compression stroke.",
+      "Cool compressed vapor between stages on multistage high-differential systems."
+    ],
+    "forbidden_actions": [
+      "Install suction valves above the discharge valve plate in reverse orientation.",
+      "Omit interstage vapor cooling on multistage high-differential compressors."
+    ],
+    "procedure_steps": [
+      "Inspect piston compression rings, oil ring, and valve plate orientation.",
+      "Verify suction port and flapper check valve seating during downstroke intake.",
+      "Confirm discharge valve release on the upper quarter of the compression stroke."
+    ],
+    "exceptions": [
+      "Some reciprocating pistons mount the suction valve on top of the piston crown with a low cylinder-wall suction port."
+    ],
+    "terms": [
+      "single-acting",
+      "flapper valve",
+      "valve plate",
+      "stage"
+    ]
+  },
+  {
+    "unit_id": "ac59-comp-02",
+    "kind": "concept",
+    "family": "compressors-and-relief",
+    "section": "Chapter 4 - Mechanical Refrigeration: Rotary Compressors",
+    "page": 111,
+    "locator": "Ch. 4, pp. 110-111",
+    "title": "Rotary ring-cam and rotary vane sliding-barrier sealing",
+    "text": "Domestic rotary compressors use three moving parts—a steel ring, an off-center cam, and a spring-loaded sliding barrier—inside a slightly larger steel cylinder. When both inlet and exit ports are momentarily uncovered within the crescent-shaped gap, the spring-held sliding barrier contacts the ring to prevent compressed vapor from passing backward into the low-pressure inlet port. Rotary vane compressors trap vapor between vanes set in an off-center solid rotor.",
+    "quote": "Held firmly against the ring by springs, it prevents any of the vapor from passing backward to the inlet port, and ensures that it will all pass onward to the condenser.",
+    "anchors": [
+      "crescent shaped",
+      "sliding barrier",
+      "passing backward to the inlet port"
+    ],
+    "conditions": [
+      "Diagnosing internal bypass or loss of compression in a domestic rotary compressor."
+    ],
+    "required_actions": [
+      "Maintain spring tension holding the sliding barrier firmly against the steel ring.",
+      "Verify rotor vanes maintain sealing contact against the enclosing cylinder wall."
+    ],
+    "forbidden_actions": [
+      "Operate a rotary ring compressor with weak or broken sliding-barrier springs.",
+      "Allow discharge vapor to bypass backward into the uncovered suction inlet port."
+    ],
+    "procedure_steps": [
+      "Inspect the steel cylinder, off-center cam, and steel ring clearance.",
+      "Check spring force on the sliding barrier across the port-overlap zone.",
+      "Verify discharge expulsion into the condenser line without suction blowback."
+    ],
+    "exceptions": [],
+    "terms": [
+      "rotary compressor",
+      "sliding barrier",
+      "crescent-shaped",
+      "rotary vane"
+    ]
+  },
+  {
+    "unit_id": "ac59-comp-03",
+    "kind": "rule",
+    "family": "compressors-and-relief",
+    "section": "Chapter 4 - Mechanical Refrigeration: Compressor Relief Protection",
+    "page": 111,
+    "locator": "Ch. 4, pp. 111, 137; App. I, p. 383",
+    "title": "High-to-low compressor relief valve and open discharge-valve rule",
+    "text": "Large refrigeration plants install a relief valve between the discharge and suction sides of the compressor to relieve excessive high-pressure gas into the low-pressure side if a discharge valve is accidentally closed or the discharge line is blocked. Technicians must never start any compressor with the compressor discharge service valve closed.",
+    "quote": "Never start a compressor with the discharge service valve closed.",
+    "anchors": [
+      "relieving high pressure gas into the low pressure side",
+      "never start a compressor with the discharge service valve closed"
+    ],
+    "conditions": [
+      "Starting a reciprocating condensing unit or inspecting plant overpressure protection."
+    ],
+    "required_actions": [
+      "Open the compressor discharge service valve before starting the compressor motor.",
+      "Maintain an operative relief valve across high-to-low sides on large plants."
+    ],
+    "forbidden_actions": [
+      "Start a compressor with the discharge service valve closed.",
+      "Plug or disable the cross-compressor high-to-low relief valve."
+    ],
+    "procedure_steps": [
+      "Inspect the condenser and compressor discharge service valve stems.",
+      "Open the compressor discharge service valve before energizing the motor.",
+      "Verify discharge pressure rises gradually on the manifold pressure gage."
+    ],
+    "exceptions": [],
+    "terms": [
+      "relief valve",
+      "discharge service valve",
+      "high pressure side"
+    ]
+  },
+  {
+    "unit_id": "ac59-comp-04",
+    "kind": "procedure",
+    "family": "compressors-and-relief",
+    "section": "Chapter 4 - Receiver, Sight Glass, Strainer, and Solenoid Lineup",
+    "page": 113,
+    "locator": "Ch. 4, pp. 112-113, 139-140",
+    "title": "Receiver, liquid-line strainer, solenoid, and bull's-eye sight glass",
+    "text": "Receivers store liquid refrigerant in dry expansion-valve and flooded float systems, but are omitted in capillary-tube systems. Fine copper mesh screens at receiver outlets and liquid-line strainers ahead of the expansion valve keep foreign matter from plugging the valve orifice, while a solenoid valve ahead of the sight glass shuts off liquid flow on safety shutdown. To install a sight glass near the receiver, close the receiver service valve, block out the control to pump down to zero psi on the suction gage, stop the unit, and fit the sight glass; passing bubbles indicate low liquid refrigerant.",
+    "quote": "To install a sight glass, close the receiver service valve, and operate the condensing unit, with thermostat or pressure control blocked out. When the suction gage reads zero psi, stop the condensing unit.",
+    "anchors": [
+      "not used however in capillary tube systems",
+      "when the suction gage reads zero psi stop the condensing unit"
+    ],
+    "conditions": [
+      "Installing a liquid-line sight glass or inspecting liquid-line accessories."
+    ],
+    "required_actions": [
+      "Close the receiver service valve and pump the low side down to zero psi first.",
+      "Keep a fine mesh strainer in the liquid line ahead of the expansion valve.",
+      "Interpret bubbles passing through the sight glass as insufficient liquid charge."
+    ],
+    "forbidden_actions": [
+      "Break open a pressurized liquid line without pumping down to zero psi.",
+      "Install a liquid receiver tank onto a capillary-tube metering circuit."
+    ],
+    "procedure_steps": [
+      "Close the receiver service valve.",
+      "Operate the condensing unit with control blocked out until suction reads zero psi.",
+      "Stop the condensing unit and disconnect the liquid line at the receiver valve.",
+      "Connect the bull's-eye sight glass between the receiver service valve and liquid line."
+    ],
+    "exceptions": [
+      "Capillary tube systems do not use a liquid receiver storage tank."
+    ],
+    "terms": [
+      "receiver",
+      "sight glass",
+      "strainer",
+      "solenoid valve"
+    ]
+  },
+  {
+    "unit_id": "ac59-refrig-01",
+    "kind": "rule",
+    "family": "refrigerant-chemistry-and-hazards",
+    "section": "Chapter 4 - Refrigerants: Freon-12 Properties and Material Compatibility",
+    "page": 117,
+    "locator": "Ch. 4, pp. 117-119",
+    "title": "Freon-12 boiling point, latent heat, neoprene gaskets, and oil return",
+    "text": "Freon-12 (dichlorodifluoromethane, R-12) boils at minus 21.7 F at atmospheric pressure and absorbs about 51 Btu per pound at 5 F evaporating and 86 F condensing temperatures, requiring large circulated volume per 12,000 Btu/hr ton of refrigeration. Because Freon-12 acts as a solvent that eats away natural rubber and corrodes magnesium, technicians must use neoprene or synthetic rubber gaskets and avoid magnesium alloys. Excess oil trapped in the evaporator forms an insulating film that blocks heat transfer, and any moisture causes freeze-ups at the expansion valve.",
+    "quote": "However, it will eat away natural rubber gaskets, so neoprene or some other synthetic rubber must be used.",
+    "anchors": [
+      "minus 21 7 f",
+      "eat away natural rubber gaskets",
+      "neoprene"
+    ],
+    "conditions": [
+      "Selecting gaskets, alloys, or dehydrators for a Freon-12 refrigeration system."
+    ],
+    "required_actions": [
+      "Use neoprene or synthetic rubber gaskets in all Freon-12 joints.",
+      "Keep moisture and water-laden air out of the Freon-12 circuit to prevent freeze-ups."
+    ],
+    "forbidden_actions": [
+      "Install natural rubber gaskets in a Freon-12 system.",
+      "Use magnesium or magnesium-bearing aluminum alloys in contact with Freon-12."
+    ],
+    "procedure_steps": [
+      "Verify replacement gaskets are neoprene or synthetic rubber rated for Freon-12.",
+      "Confirm piping and components exclude magnesium alloys.",
+      "Route refrigerant through a dehydrator whenever moisture contamination is suspected."
+    ],
+    "exceptions": [],
+    "terms": [
+      "Freon-12",
+      "dichlorodifluoromethane",
+      "neoprene",
+      "ton of refrigeration"
+    ]
+  },
+  {
+    "unit_id": "ac59-refrig-02",
+    "kind": "rule",
+    "family": "refrigerant-chemistry-and-hazards",
+    "section": "Chapter 4 - Safety Precautions: Freon-12 Phosgene and First Aid",
+    "page": 152,
+    "locator": "Ch. 4, pp. 118-119, 152",
+    "title": "Freon-12 phosgene flame hazard, eye protection, and asphyxiation rescue",
+    "text": "Although Freon-12 is nonflammable and nontoxic below 20 percent concentration, it displaces oxygen in confined spaces and decomposes above 1000 F or in an open flame at 20 percent or greater concentration to form poisonous phosgene gas. Wear goggles when loosening confined Freon-12 fittings. If liquid Freon-12 enters the eyes, apply sterile mineral oil or olive oil, never rub the eyes, and report for medical care; treat skin contact as frostbite and move overcome personnel to fresh air for artificial respiration.",
+    "quote": "If Freon 12 does come in contact with your eyes, use sterile mineral oil or olive oil as a soothing application. DO NOT RUB YOUR EYES.",
+    "anchors": [
+      "phosgene gas",
+      "sterile mineral oil or olive oil",
+      "do not rub your eyes"
+    ],
+    "conditions": [
+      "Opening fittings containing liquid Freon-12 or working in confined machinery spaces."
+    ],
+    "required_actions": [
+      "Wear protective goggles before loosening any connection confining Freon-12.",
+      "Apply sterile mineral oil or olive oil immediately if Freon-12 contacts the eyes.",
+      "Move anyone overcome by oxygen displacement to fresh air and apply artificial respiration."
+    ],
+    "forbidden_actions": [
+      "Rub eyes that have been splashed with liquid Freon-12.",
+      "Expose concentrated Freon-12 vapor (20 percent or higher) to an open flame."
+    ],
+    "procedure_steps": [
+      "Ventilate the workspace and put on protective goggles before cracking fittings.",
+      "Pump liquid out and lower line pressure to 1.5 to 5 psi before opening a line.",
+      "If eye contact occurs, apply sterile mineral or olive oil without rubbing and seek medical aid."
+    ],
+    "exceptions": [],
+    "terms": [
+      "phosgene gas",
+      "frostbite",
+      "sterile mineral oil",
+      "artificial respiration"
+    ]
+  },
+  {
+    "unit_id": "ac59-refrig-03",
+    "kind": "rule",
+    "family": "refrigerant-chemistry-and-hazards",
+    "section": "Chapter 4 - Refrigerants: Ammonia and Methyl Chloride Hazards",
+    "page": 119,
+    "locator": "Ch. 4, pp. 119-120, 152; App. I, p. 383",
+    "title": "Ammonia and methyl chloride explosivity and aluminum/lead explosion ban",
+    "text": "Ammonia (boiling point minus 28 F, latent heat 475 Btu/lb at 5 F and 86 F) cannot be breathed safely above 0.35 percent in air and is flammable/explosive around 1 part ammonia to 2 parts air. Methyl chloride (boiling point minus 10.6 F) can paralyze respiration and is explosive in concentrations as low as 8 percent by volume. Methyl chloride must never be used in a system containing aluminum or lead gaskets because it causes an explosion, and an open torch must never be used around an explosive refrigerant.",
+    "quote": "Methyl chloride should NEVER be used in a refrigeration system containing aluminum or where gaskets are made of lead, because it will cause an explosion.",
+    "anchors": [
+      "8 percent by volume",
+      "containing aluminum or where gaskets are made of lead",
+      "never use a torch around a system that operates with an explosive refrigerant"
+    ],
+    "conditions": [
+      "Maintaining legacy cold-storage or vintage plants charged with ammonia or methyl chloride."
+    ],
+    "required_actions": [
+      "Verify complete absence of aluminum components and lead gaskets on methyl chloride units.",
+      "Limit prolonged human exposure to ammonia below 0.35 volume per 100 volumes of air."
+    ],
+    "forbidden_actions": [
+      "Charge methyl chloride into a system containing aluminum or lead gaskets.",
+      "Use an open torch around a leaking explosive refrigerant mixture."
+    ],
+    "procedure_steps": [
+      "Identify cylinder markings before service (gray/red top methyl chloride; black/brown top ammonia).",
+      "Ventilate the machinery space to prevent 8 percent methyl chloride accumulation.",
+      "Use a sulfur candle or soap solution rather than an unventilated open flame on ammonia leaks."
+    ],
+    "exceptions": [],
+    "terms": [
+      "methyl chloride",
+      "ammonia",
+      "lead gaskets",
+      "latent heat"
+    ]
+  },
+  {
+    "unit_id": "ac59-refrig-04",
+    "kind": "rule",
+    "family": "refrigerant-chemistry-and-hazards",
+    "section": "Chapter 5 - Air Conditioning Repair: Comfort Refrigerant Rules",
+    "page": 179,
+    "locator": "Ch. 5, p. 179; App. I, p. 385",
+    "title": "Comfort air conditioning Freon-12 vs. Freon-22 non-mixing and redesign rule",
+    "text": "Comfort air conditioning permits only nonflammable, nontoxic refrigerants such as Freon-12 and Freon-22; ammonia and methyl chloride are prohibited in comfort cooling coils. Technicians must never mix different refrigerants in the same system, and Freon-22 must never be substituted into a system intended for Freon-12 unless the system is engineered and redesigned for the higher pressure refrigerant.",
+    "quote": "Never mix different refrigerants in the same system. This rule applies to Freon 12 and Freon 22; a system designed for Freon 12 requires redesigning if Freon 22, or any other Freon-type refrigerant, is to be substituted.",
+    "anchors": [
+      "never mix different refrigerants in the same system",
+      "system designed for freon 12 requires redesigning if freon 22"
+    ],
+    "conditions": [
+      "Charging, retrofitting, or topping off a comfort air conditioning system."
+    ],
+    "required_actions": [
+      "Confirm nameplate refrigerant identity before connecting a charging cylinder.",
+      "Redesign the system before converting a Freon-12 plant to Freon-22."
+    ],
+    "forbidden_actions": [
+      "Mix Freon-12 and Freon-22 in the same air conditioning system.",
+      "Drop Freon-22 directly into an unmodified Freon-12 system.",
+      "Use ammonia or methyl chloride in comfort air conditioning coils."
+    ],
+    "procedure_steps": [
+      "Inspect equipment nameplate and expansion-valve charge code.",
+      "Verify matching pure refrigerant cylinder color and label.",
+      "Evacuate, clean, and dry piping free of moisture before charging."
+    ],
+    "exceptions": [],
+    "terms": [
+      "Freon 12",
+      "Freon 22",
+      "comfort air conditioning"
+    ]
+  },
+  {
+    "unit_id": "ac59-meter-01",
+    "kind": "procedure",
+    "family": "expansion-and-metering-controls",
+    "section": "Chapter 4 - Refrigerant Controls: Automatic Expansion Valves",
+    "page": 128,
+    "locator": "Ch. 4, pp. 114, 128-129, 141-142",
+    "title": "Automatic expansion valve constant-pressure setting and screw direction",
+    "text": "An automatic expansion valve (AEV) maintains a constant evaporator pressure while the unit is running by balancing adjusting-spring tension against low-side diaphragm pressure. Turn the adjusting screw counterclockwise to lower evaporator pressure and clockwise to raise it. On small domestic units, AEVs are set to hold 14 to 18 psi for Freon-12 systems and 8 to 11 psi for methyl chloride systems.",
+    "quote": "Adjustment can be made by turning the adjusting screw counterclockwise to lower pressure, and clockwise to increase it.",
+    "anchors": [
+      "turning the adjusting screw counterclockwise to lower pressure",
+      "14 to 18 psi for freon 12"
+    ],
+    "conditions": [
+      "Calibrating evaporator pressure on a dry system equipped with an automatic expansion valve."
+    ],
+    "required_actions": [
+      "Eliminate all other probable refrigeration faults before adjusting the expansion valve.",
+      "Turn the AEV screw clockwise to raise evaporator pressure or counterclockwise to lower it.",
+      "Target 14 to 18 psi on small Freon-12 units (8 to 11 psi on methyl chloride)."
+    ],
+    "forbidden_actions": [
+      "Turn the AEV screw clockwise when attempting to lower evaporator pressure.",
+      "Adjust an expansion valve before checking charge, screens, and airflow."
+    ],
+    "procedure_steps": [
+      "Bring the refrigerator to normal operating temperature with gauges connected.",
+      "Read steady running suction pressure on the compound gage.",
+      "Turn the AEV screw clockwise to increase pressure or counterclockwise to lower pressure into target band."
+    ],
+    "exceptions": [],
+    "terms": [
+      "automatic expansion valve",
+      "constant pressure",
+      "diaphragm"
+    ]
+  },
+  {
+    "unit_id": "ac59-meter-02",
+    "kind": "procedure",
+    "family": "expansion-and-metering-controls",
+    "section": "Chapter 4 - Refrigerant Controls: Thermostatic Expansion Valves",
+    "page": 129,
+    "locator": "Ch. 4, pp. 114-115, 129, 142",
+    "title": "TXV 4-to-12 F superheat calibration, charge codes, and stabilization wait",
+    "text": "A thermostatic expansion valve (TXV) is a constant-superheat valve whose suction-line thermal bulb must carry the same refrigerant as the system (letter codes: F for Freon-12, M for methyl chloride, S for sulfur dioxide). Superheat equals tail-coil temperature minus evaporation temperature; Navy specifications require 4 to 12 F when manufacturer instructions are absent. Turn the screw counterclockwise to lower superheat and clockwise to raise it, only as a last resort after the unit has cycled several times in normal range so the coil stays active through the last three-quarters of the running cycle.",
+    "quote": "Superheat should be set according to the manufacturer's instructions for the equipment; if no instructions are available, Navy specifications require that the superheat be set somewhere between 4 and 12 F.",
+    "anchors": [
+      "between 4 and 12 f",
+      "subtracting evaporation temperatures from tail coil temperatures",
+      "never attempt to adjust expansion valves except as a last resort"
+    ],
+    "conditions": [
+      "Replacing or tuning a thermostatic expansion valve on an evaporator coil."
+    ],
+    "required_actions": [
+      "Match the TXV power-element letter code (F, M, or S) to the system refrigerant.",
+      "Wait until the system reaches normal operating range and completes several cycles before tuning.",
+      "Set superheat between 4 and 12 F (tail-coil minus evaporating temperature) if OEM specs are unavailable."
+    ],
+    "forbidden_actions": [
+      "Adjust TXV superheat on a warm cabinet before normal cycling stabilizes.",
+      "Install a mismatched refrigerant bulb charge code on a Freon-12 system."
+    ],
+    "procedure_steps": [
+      "Verify TXV charge code matches system refrigerant and clamp thermal bulb firmly near evaporator outlet.",
+      "Allow the unit to reach operating temperature and cycle several times.",
+      "Measure tail-coil temperature and subtract saturation evaporating temperature.",
+      "As a last resort, turn adjusting screw clockwise to raise superheat or counterclockwise to lower it into 4-12 F."
+    ],
+    "exceptions": [
+      "Follow manufacturer superheat specifications whenever available instead of the 4-12 F default."
+    ],
+    "terms": [
+      "thermostatic expansion valve",
+      "superheat",
+      "tail coil",
+      "diaphragm power element"
+    ]
+  },
+  {
+    "unit_id": "ac59-meter-03",
+    "kind": "procedure",
+    "family": "expansion-and-metering-controls",
+    "section": "Chapter 4 - Trouble Diagnosis Chart: TXV Lost Bulb Charge Test",
+    "page": 146,
+    "locator": "Ch. 4, pp. 146, 149",
+    "title": "Palm-warmth field test for lost TXV thermal-bulb charge",
+    "text": "When a compressor short-cycles on the low-pressure cutout and a discharged thermostatic expansion valve thermal bulb is suspected, detach the thermal bulb from the suction line, hold the bulb in the palm of one hand to warm it, and grip the suction line with the other hand. If liquid flooding through the coil is felt, the bulb has not lost its charge; if no flooding through is observed, the power element has lost its charge and the expansion valve must be replaced.",
+    "quote": "Detach thermal bulb from suction line and hold in palm of hand, gripping the suction line with the other hand. If flooding through is observed, bulb has not lost its charge. If no flooding through is observed, replace expansion valve.",
+    "anchors": [
+      "hold in palm of hand",
+      "gripping the suction line with the other hand",
+      "replace expansion valve"
+    ],
+    "conditions": [
+      "Compressor short-cycles on low-pressure cutout after frost and screen clogs are ruled out."
+    ],
+    "required_actions": [
+      "Detach the TXV thermal bulb from the suction line and warm it in one palm.",
+      "Grip the suction line with the other hand to detect refrigerant flooding through.",
+      "Replace the expansion valve if no flooding through occurs."
+    ],
+    "forbidden_actions": [
+      "Heat the TXV thermal bulb with an open torch flame.",
+      "Force the TXV adjusting screw open to compensate for a dead thermal bulb."
+    ],
+    "procedure_steps": [
+      "Confirm evaporator coils are defrosted and liquid/suction screens are clean.",
+      "Unclamp the TXV thermal bulb from the suction line.",
+      "Hold the thermal bulb in one palm while gripping the suction line with the other hand.",
+      "Replace the TXV assembly if no flooding-through temperature drop is felt on the suction line."
+    ],
+    "exceptions": [],
+    "terms": [
+      "thermal bulb",
+      "low pressure cutout",
+      "flooding through"
+    ]
+  },
+  {
+    "unit_id": "ac59-meter-04",
+    "kind": "rule",
+    "family": "expansion-and-metering-controls",
+    "section": "Chapter 4 - Checking Equipment: Float Valves and Capillary Tubes",
+    "page": 142,
+    "locator": "Ch. 4, pp. 115, 142",
+    "title": "Non-adjustable high/low float valves and capillary tube full-frost check",
+    "text": "High-side and low-side float valves in flooded systems and capillary tubes in self-contained units are non-adjustable. A high-side float and a capillary tube both require a critical balanced refrigerant charge and are verified as operating properly when the evaporator is completely frosted at the end of the running period; unlike a high-side float, a capillary tube continues passing refrigerant after compressor shutdown to equalize pressures. Low-side float charge is not critical because the float directly holds evaporator liquid level.",
+    "quote": "Float valves, both high and low side, are actually non-adjustable. The high-side float, however, operates on a balanced charge, and you know that it is correctly operating if, at the end of the running period, the evaporator is fully frosted.",
+    "anchors": [
+      "both high and low side are actually nonadjustable",
+      "operates on a balanced charge",
+      "continues to pass refrigerant into the evaporator even after"
+    ],
+    "conditions": [
+      "Evaluating refrigerant metering on a high-side float, low-side float, or capillary-tube unit."
+    ],
+    "required_actions": [
+      "Maintain an exact balanced refrigerant charge on high-side float and capillary-tube systems.",
+      "Verify full evaporator frosting at the end of the running cycle."
+    ],
+    "forbidden_actions": [
+      "Attempt field mechanical adjustment on non-adjustable float valves or capillary tubes.",
+      "Overcharge a high-side float or capillary-tube system beyond its balanced charge."
+    ],
+    "procedure_steps": [
+      "Identify whether metering is low-side float, high-side float, or capillary tube.",
+      "Operate the unit to the end of its normal running cycle.",
+      "Inspect evaporator frost coverage from inlet to outlet to confirm balanced charge."
+    ],
+    "exceptions": [
+      "Low-side float systems do not require a critical charge weight because the float chamber meters liquid level."
+    ],
+    "terms": [
+      "high-side float",
+      "low-side float",
+      "capillary tube",
+      "balanced charge"
+    ]
+  },
+  {
+    "unit_id": "ac59-ctrl-01",
+    "kind": "rule",
+    "family": "pressure-switches-and-defrost",
+    "section": "Chapter 4 - Motor Controls: Range vs. Differential Adjustment",
+    "page": 130,
+    "locator": "Ch. 4, p. 130; App. I, p. 384",
+    "title": "Thermostat range vs. differential cycling-interval adjustment",
+    "text": "A range adjustment raises or lowers both cut-in and cut-out temperature limits by the same amount without changing the degree spread between them. A differential adjustment changes the number of degrees between cut-in and cut-out, thereby modifying compressor cycling time; a differential adjustment cannot occur without also shifting range. Operators must never alter the cycling interval unless thoroughly qualified on the control mechanism.",
+    "quote": "Never attempt to change the cycling interval of a system unless you thoroughly understand what you are doing.",
+    "anchors": [
+      "raising or lowering both limits by the same amount",
+      "modify the cycling time",
+      "never attempt to change the cycling interval"
+    ],
+    "conditions": [
+      "Adjusting cabinet temperature limits or compressor cycling frequency on pressure/thermostatic switches."
+    ],
+    "required_actions": [
+      "Use range adjustment when shifting both upper and lower limits warmer or colder equally.",
+      "Re-verify range limits whenever a differential adjustment is made."
+    ],
+    "forbidden_actions": [
+      "Alter differential cycling-interval screws casually when only a warmer or colder setpoint is needed.",
+      "Assume differential can be changed independently without shifting range."
+    ],
+    "procedure_steps": [
+      "Determine whether the complaint is cabinet temperature offset (range) or short/long run cycles (differential).",
+      "Adjust the calibrated range knob or spiral spring for equal cut-in/cut-out shifts.",
+      "Log cut-in and cut-out temperatures across at least two full cycles after any adjustment."
+    ],
+    "exceptions": [],
+    "terms": [
+      "range adjustment",
+      "differential adjustment",
+      "cut-in",
+      "cut-out"
+    ]
+  },
+  {
+    "unit_id": "ac59-ctrl-02",
+    "kind": "procedure",
+    "family": "pressure-switches-and-defrost",
+    "section": "Chapter 4 - Checking Equipment: Low-Pressure Control Calibration",
+    "page": 142,
+    "locator": "Ch. 4, pp. 142-143",
+    "title": "Freon-12 low-pressure control 6-psi margin and defrost-cycle settings",
+    "text": "For a Freon-12 evaporator maintaining a 20 F average (22 F to 18 F range, 22.5 psi at 22 F), set low-pressure cut-in at 28.5 psi (30 F) to provide the 6 psi pressure-drop margin required for the expansion valve to open. For an off-cycle defrosting schedule on Freon-12, set cut-out at 19.7 psi (18 F) and cut-in at 33.5 psi (36 F) so frost melts completely from evaporator corners and bottom before restart.",
+    "quote": "To operate a Freon 12 system on a defrosting cycle, set the low pressure control to cut out the condensing unit at 19.7 psi (corresponding to 18 F), and to cut it in at 33.5 psi (36 F).",
+    "anchors": [
+      "cut in at 28 5 psi",
+      "margin of 6 psi",
+      "19 7 psi",
+      "33 5 psi"
+    ],
+    "conditions": [
+      "Setting low-pressure motor control switches on a Freon-12 refrigerating unit."
+    ],
+    "required_actions": [
+      "Allow a 6 psi cut-in margin (28.5 psi cut-in for 22.5 psi / 22 F operation) on non-defrost cycles.",
+      "Set defrost-cycle Freon-12 controls to 19.7 psi cut-out (18 F) and 33.5 psi cut-in (36 F)."
+    ],
+    "forbidden_actions": [
+      "Set defrost-cycle cut-in below 32 F saturation (33.5 psi on Freon-12), leaving ice on coil corners."
+    ],
+    "procedure_steps": [
+      "Connect a calibrated compound gage to the compressor suction service valve.",
+      "Set low-pressure cut-out to 19.7 psi (18 F) and cut-in to 33.5 psi (36 F) for defrosting operation.",
+      "Verify evaporator corners and bottom clear of frost before the switch cuts back in."
+    ],
+    "exceptions": [],
+    "terms": [
+      "low pressure control",
+      "19.7 psi",
+      "33.5 psi",
+      "defrosting cycle"
+    ]
+  },
+  {
+    "unit_id": "ac59-ctrl-03",
+    "kind": "procedure",
+    "family": "pressure-switches-and-defrost",
+    "section": "Chapter 4 - Defrosting and Cleaning Refrigerators",
+    "page": 131,
+    "locator": "Ch. 4, pp. 131-132",
+    "title": "Warm-water pump defrost sequence and no-hosing insulation protection",
+    "text": "Frost on evaporator coils obstructs heat flow. On large warehouse systems using a defrosting pump, turn the selector switch to OFF, stop the unit, remove the condensate drain cap, place the lower pump hose in a bucket of 100 to 120 F water, spray the evaporator headers for about 10 minutes, drain thoroughly, recap the drain, restart, and set selector to AUTOMATIC. Never hose down refrigerators or cold-storage rooms because water seeps into insulation and ruins it; wash with warm soapy water and rinse with 1 tbsp baking soda per 4 quarts water.",
+    "quote": "However, the units should never be hosed down, since water may seep into the insulation and cause it to deteriorate.",
+    "anchors": [
+      "100 to 120 f",
+      "never be hosed down",
+      "baking soda"
+    ],
+    "conditions": [
+      "Manually defrosting warehouse evaporators or cleaning refrigerator interiors."
+    ],
+    "required_actions": [
+      "Turn selector switch to OFF, stop the unit, and uncap the condensate drain before pump defrosting.",
+      "Use 100 to 120 F water for header spray defrosting and confirm complete drainage before restart.",
+      "Wash interiors with soap and warm water followed by a baking-soda rinse (1 tbsp per 4 quarts)."
+    ],
+    "forbidden_actions": [
+      "Hose down refrigerator cabinets or cold-storage rooms with pressurized water.",
+      "Restart refrigeration before draining defrost water and recapping the condensate drain."
+    ],
+    "procedure_steps": [
+      "Put selector switch at OFF, stop the unit, and remove the condensate drain cap.",
+      "Place lower defrost pump hose in 100 to 120 F water and spray evaporator headers for 10 minutes.",
+      "Verify complete drainage, replace hose, recap condensate drain, start unit, and switch to AUTOMATIC."
+    ],
+    "exceptions": [],
+    "terms": [
+      "condensate drain",
+      "defrosting pump",
+      "baking soda",
+      "insulation"
+    ]
+  },
+  {
+    "unit_id": "ac59-ctrl-04",
+    "kind": "rule",
+    "family": "pressure-switches-and-defrost",
+    "section": "Chapter 5 - Air Conditioning Controls: Lock-Open Pressure Cutouts",
+    "page": 178,
+    "locator": "Ch. 5, pp. 177-178",
+    "title": "Lock-open high/low pressure cutouts requiring manual operator reset",
+    "text": "Air conditioning installations use high-pressure and low-pressure safety controls designed to lock the electrical circuit open whenever abnormal pressure occurs. Once deenergized by a lock-open pressure control, the circuit cannot reclose automatically; the operator must inspect the plant for the underlying fault before manually resetting and turning the unit back on.",
+    "quote": "A circuit that has been deenergized by the action of these automatic controls cannot be closed again except by the operator manually turning on the unit. This necessity for manual cutting in ensures that the unit will be checked for any fault.",
+    "anchors": [
+      "lock the circulation open",
+      "operator manually turning on the unit",
+      "checked for any fault"
+    ],
+    "conditions": [
+      "Responding to an air conditioning condensing unit tripped off on its pressure cutout."
+    ],
+    "required_actions": [
+      "Inspect condenser airflow/water flow, refrigerant charge, and valves for the root fault first.",
+      "Manually reset and restart the unit only after clearing the abnormal pressure cause."
+    ],
+    "forbidden_actions": [
+      "Bypass or jumper a lock-open high/low pressure safety control.",
+      "Manually reset and walk away without diagnosing why abnormal pressure occurred."
+    ],
+    "procedure_steps": [
+      "Confirm the unit tripped on the lock-open high-pressure or low-pressure control.",
+      "Attach manifold gages and diagnose the cause of abnormal head or suction pressure.",
+      "Correct the fault, then manually reset the cutout and observe operating pressures."
+    ],
+    "exceptions": [],
+    "terms": [
+      "high pressure control",
+      "low pressure control",
+      "manual cutting in"
+    ]
+  },
+  {
+    "unit_id": "ac59-serv-01",
+    "kind": "procedure",
+    "family": "evacuation-gauges-and-charging",
+    "section": "Chapter 4 - Purging Air: Deep Vacuum and Oil-Bottle Bubble Test",
+    "page": 135,
+    "locator": "Ch. 4, pp. 135-136",
+    "title": "Mid-seated suction valve deep vacuum and submerged oil-bottle leak test",
+    "text": "Draw maximum vacuum on every new or overhauled system using a dedicated vacuum pump (never the system compressor itself) connected to the compressor suction service valve turned to its halfway (mid-seated) position, with receiver, condenser, and discharge valves open for complete evacuation. Pull at least 25 inches of vacuum, submerge the pump's copper discharge tube 2 to 3 inches into clean compressor oil until bubbles cease, hold 5 minutes, stop the pump for 15 minutes, and restart: reappearing bubbles prove an atmospheric air leak.",
+    "quote": "Operate the pump until you have a vacuum of at least 25 inches. Then submerge the other end of the tubing in a bottle of clean compressor oil; the end should be 2 or 3 inches below the surface of the oil.",
+    "anchors": [
+      "halfway position",
+      "vacuum of at least 25 inches",
+      "2 or 3 inches below the surface of the oil",
+      "allow 15 minutes"
+    ],
+    "conditions": [
+      "Evacuating air and moisture from a newly installed or overhauled refrigeration system."
+    ],
+    "required_actions": [
+      "Use a separate vacuum pump connected to the halfway-positioned suction service valve.",
+      "Draw at least 25 inches of vacuum and submerge discharge tubing 2-3 inches in clean compressor oil.",
+      "Wait 15 minutes with pump stopped and retest for bubbles to verify vacuum tightness before charging."
+    ],
+    "forbidden_actions": [
+      "Charge refrigerant when bubbles reappear in the oil bottle after the 15-minute standing test.",
+      "Leave receiver or condenser stop valves closed when complete system evacuation is required."
+    ],
+    "procedure_steps": [
+      "Connect separate vacuum pump suction to the compressor suction service valve set to halfway position.",
+      "Open receiver, condenser, and discharge service valves and pull at least 25 inches of vacuum.",
+      "Submerge pump discharge copper tube 2 to 3 inches in clean compressor oil until bubbles stop, plus 5 minutes.",
+      "Stop pump for 15 minutes, restart pump, and confirm zero bubbles appear in the oil before charging."
+    ],
+    "exceptions": [
+      "If no factory vacuum pump is on hand, a spare 1/3 hp compressor driven by a 1/3 or 1/4 hp motor may be improvised."
+    ],
+    "terms": [
+      "vacuum pump",
+      "25 inches",
+      "halfway position",
+      "deep vacuum"
+    ]
+  },
+  {
+    "unit_id": "ac59-serv-02",
+    "kind": "procedure",
+    "family": "evacuation-gauges-and-charging",
+    "section": "Chapter 4 - Purging Air: Eliminating Moisture Accumulation",
+    "page": 136,
+    "locator": "Ch. 4, p. 136",
+    "title": "240 F heated-air flush and double 35 F vacuum indicator dehydration",
+    "text": "To eliminate accumulated moisture from a system that has been in operation: shut down the system, drain refrigerant and air, circulate 240 F heated air through the piping for several hours, and evacuate with a vacuum pump equipped with a vacuum/temperature indicator in its suction line. When evaporation of moisture drops the indicator temperature to 35 F, open the system at the point farthest from the pump to draw in sweep air, close that opening, and evacuate a second time until temperature drops to 35 F before closing the charging valve.",
+    "quote": "Circulate heated air (240 F) through the system for several hours. Evacuate the remaining moisture, by using a vacuum pump, with a vacuum indicator in the pump suction line.",
+    "anchors": [
+      "heated air 240 f",
+      "when the temperature is 35 f open the system at the point farthest"
+    ],
+    "conditions": [
+      "Dehydrating an operating refrigeration plant contaminated with accumulated internal moisture."
+    ],
+    "required_actions": [
+      "Shut down, drain refrigerant, and circulate 240 F heated air for several hours.",
+      "Perform two vacuum pump pull-downs to 35 F indicator reading with a far-end air sweep between them."
+    ],
+    "forbidden_actions": [
+      "Add methyl alcohol or liquid antifreeze into the refrigerant to mask moisture freeze-ups.",
+      "Stop dehydration before completing the second pull-down to 35 F."
+    ],
+    "procedure_steps": [
+      "Shut down the plant and drain refrigerant and air.",
+      "Circulate 240 F heated air through the system for several hours.",
+      "Connect vacuum pump with indicator to charging inlet and evacuate until indicator drops to 35 F.",
+      "Open farthest point briefly to draw in air, close opening, re-evacuate to 35 F, close charging valve, and stop pump."
+    ],
+    "exceptions": [],
+    "terms": [
+      "240 F",
+      "vacuum indicator",
+      "35 F",
+      "charging inlet"
+    ]
+  },
+  {
+    "unit_id": "ac59-serv-03",
+    "kind": "procedure",
+    "family": "evacuation-gauges-and-charging",
+    "section": "Chapter 4 - Installing Service Gages",
+    "page": 136,
+    "locator": "Ch. 4, pp. 136-137",
+    "title": "Back-seating compressor service valves before gage manifold attachment",
+    "text": "Before removing a gage port plug on a compressor suction or discharge service valve, turn the valve stem outward as far as it will go to its back seat, closing off the gage port from system pressure. Fit the flared connector and connect the 30-inch vacuum / 150-lb compound gage hose to suction (and pressure gage hose to discharge), turn the service valve stem inward off its back seat about 1/2 turn, tighten the gland nut, and crack the manifold valve to purge hose air out the center service-drum port.",
+    "quote": "Remove the cap of the compressor suction service valve, and turn the valve stem outward, as far as it will go, to its back seat. This closes off the service gage port from the compressor crankcase and suction line.",
+    "anchors": [
+      "outward as far as it will go to its back seat",
+      "30 inch vacuum 150 lb compound gage",
+      "off the back seat about 1 2 turn"
+    ],
+    "conditions": [
+      "Attaching a compound and high-pressure service gage manifold to a compressor."
+    ],
+    "required_actions": [
+      "Back-seat the service valve stem completely outward before removing the gage port plug.",
+      "Connect the compound gage to suction and high-pressure gage to discharge.",
+      "Turn stem inward 1/2 turn off back seat, tighten gland nut, and purge hose air at the manifold."
+    ],
+    "forbidden_actions": [
+      "Remove a service-valve gage port plug before confirming the stem is fully back-seated.",
+      "Connect the low-range compound gage directly to the high-pressure discharge port."
+    ],
+    "procedure_steps": [
+      "Remove service valve cap and turn stem fully outward to its back seat.",
+      "Remove gage port plug and attach flared connector and manifold hose (compound to suction, pressure to discharge).",
+      "Turn service valve stem inward 1/2 turn off back seat and tighten packing gland nut.",
+      "Crack manifold valve to purge air from the flexible hose through the center drum connection."
+    ],
+    "exceptions": [],
+    "terms": [
+      "back seat",
+      "gage manifold",
+      "compound gage",
+      "gland nut"
+    ]
+  },
+  {
+    "unit_id": "ac59-serv-04",
+    "kind": "procedure",
+    "family": "evacuation-gauges-and-charging",
+    "section": "Chapter 4 - Charging With Refrigerant and Cylinder Safety",
+    "page": 140,
+    "locator": "Ch. 4, pp. 139-140, 151-152; App. I, p. 384",
+    "title": "Upright vapor charging, 120-150 F water bath, and 85% cylinder fill cap",
+    "text": "Before charging, verify cylinder color markings (orange for Freon, gray with red top for methyl chloride, black with brown top for ammonia), weigh the cylinder, and keep it strictly upright so liquid cannot enter the suction manifold and break compressor valves. Purge the 3-ft center charging line before tightening at the manifold. If vaporization frosts the cylinder, set it upright in 120 to 150 F hot water (lifting it out if suction pressure rises too high or before checking liquid level). Never fill a recovery/service cylinder past 85 percent maximum safe capacity.",
+    "quote": "Keep it upright while using it; if it tips, refrigerant may be fed into the compressor, causing broken compressor valves or other damage.",
+    "anchors": [
+      "freon containers are orange",
+      "broken compressor valves",
+      "120 to 150 f",
+      "85 percent"
+    ],
+    "conditions": [
+      "Charging vapor refrigerant through a gage manifold or drawing refrigerant into a service drum."
+    ],
+    "required_actions": [
+      "Verify cylinder color/label, record weight, and keep cylinder upright throughout vapor charging.",
+      "Purge air from the 3-ft charging hose before tightening the manifold flare nut.",
+      "Use only a 120 to 150 F warm-water bath to maintain cylinder pressure and cap drum fills at 85 percent."
+    ],
+    "forbidden_actions": [
+      "Tip or invert a refrigerant cylinder while charging into the compressor suction side.",
+      "Heat a refrigerant cylinder directly with a blowtorch or fill any cylinder past 85 percent capacity."
+    ],
+    "procedure_steps": [
+      "Confirm cylinder marking and weight, keep cylinder upright, and purge air from the 3-ft manifold hose.",
+      "Charge vapor while monitoring both compound and discharge pressure gages.",
+      "Place upright cylinder in 120-150 F water bath only when cylinder frosting drops delivery pressure.",
+      "Shut cylinder valve and lift from warm water to check sight-glass level; close cylinder and manifold valves when full."
+    ],
+    "exceptions": [],
+    "terms": [
+      "holding charge",
+      "upright",
+      "120 to 150 F",
+      "85 percent"
+    ]
+  },
+  {
+    "unit_id": "ac59-start-01",
+    "kind": "procedure",
+    "family": "leak-detection-and-startup",
+    "section": "Chapter 4 - Testing for Leaks: Manifold Equalization and Halide Torch",
+    "page": 137,
+    "locator": "Ch. 4, pp. 137-139; App. I, p. 384",
+    "title": "40-50 psi off-cycle manifold pressure equalization and halide/sulfur leak tests",
+    "text": "Small leaks cannot be detected unless internal pressure is at least 40 to 50 psi; raise low-side pressure by bypassing condenser discharge pressure to the suction side through the service gage manifold while the compressor is shut down. Adjust an alcohol halide torch to its lowest blue flame: Freon-12 or methyl chloride leaks turn the flame greenish over the chromel screen (ventilate thoroughly first if testing flammable methyl chloride). Test ammonia leaks with a sulfur candle (white cloud) and let soap solution settle bubble-free before brushing onto joints.",
+    "quote": "Small leaks in a system cannot be located, regardless of the method of detection, unless the pressure inside the system is from 40 to 50 psi.",
+    "anchors": [
+      "40 to 50 psi",
+      "bypassing discharge pressure from the condenser to the suction side",
+      "greenish flame",
+      "sulfur candle"
+    ],
+    "conditions": [
+      "Locating small refrigerant leaks across low-pressure and high-pressure joints."
+    ],
+    "required_actions": [
+      "Shut down the compressor and equalize suction side to 40-50 psi via the gage manifold before leak testing.",
+      "Keep the halide torch flame low and blue, watching for a greenish flame shift at flared, sweat, and gasket joints.",
+      "Use a sulfur candle on ammonia plants and bubble-free soap solution for pinpoint confirmation."
+    ],
+    "forbidden_actions": [
+      "Bypass high-side pressure into the suction manifold while the compressor is running.",
+      "Light a halide torch in an unventilated space containing methyl chloride or ammonia."
+    ],
+    "procedure_steps": [
+      "Stop the compressor and crack manifold valves to bring low-side pressure up to 40-50 psi.",
+      "Ventilate the workspace, light halide torch to a low blue flame, and verify ambient air does not turn it green.",
+      "Pass sampling tube slowly under all flare nuts, sweat joints, and gaskets, or brush settled soap solution."
+    ],
+    "exceptions": [
+      "Ammonia systems must be tested with a sulfur candle or soap solution, never a halide torch."
+    ],
+    "terms": [
+      "halide torch",
+      "chromel screen",
+      "sulfur candle",
+      "40 to 50 psi"
+    ]
+  },
+  {
+    "unit_id": "ac59-start-02",
+    "kind": "procedure",
+    "family": "leak-detection-and-startup",
+    "section": "Chapter 4 - Starting Pumped-Down and Warm Evaporator Units",
+    "page": 133,
+    "locator": "Ch. 4, pp. 132-133, 141",
+    "title": "Warm pull-down 35 psi suction-valve throttling to prevent motor overload",
+    "text": "When starting a pumped-down unit or pulling down a warm evaporator in a warm cabinet, high suction vapor density can overload the condensing unit motor. Confirm the discharge service valve is open, start the compressor with the receiver stop valve closed so suction drops rapidly, then open the receiver stop valve and throttle (partially close) the suction service valve to hold suction pressure at or below 35 psi on Freon-12 (25 psi on methyl chloride), gradually opening the suction valve over an hour as evaporator temperature drops to 35 F.",
+    "quote": "Over an hour's time, gradually open the suction service valve, watching to see that suction pressure does not rise above 35 psi.",
+    "anchors": [
+      "does not rise above 35 psi",
+      "25 psi for methyl chloride",
+      "overloading of the condensing unit motor"
+    ],
+    "conditions": [
+      "Starting up a pumped-down condensing unit or a warm refrigerator cabinet."
+    ],
+    "required_actions": [
+      "Verify discharge service valve is open and wipe oil/dust from switch box before energizing.",
+      "Throttle the suction service valve during warm pull-down so Freon-12 suction stays at or below 35 psi (25 psi methyl chloride).",
+      "Open the suction service valve gradually as cabinet and evaporator cool down to 35 F."
+    ],
+    "forbidden_actions": [
+      "Throw the suction service valve wide open on a hot evaporator when suction exceeds 35 psi on Freon-12.",
+      "Start the compressor before opening the discharge service valve."
+    ],
+    "procedure_steps": [
+      "Install service gages, confirm discharge valve open, test for leaks, and start compressor.",
+      "When compound gage drops to 35 psi (Freon-12), open receiver stop valve and throttle suction service valve.",
+      "Gradually open suction service valve over one hour while keeping suction pressure at or below 35 psi."
+    ],
+    "exceptions": [],
+    "terms": [
+      "pumped down",
+      "receiver stop valve",
+      "35 psi",
+      "pull-down"
+    ]
+  },
+  {
+    "unit_id": "ac59-start-03",
+    "kind": "rule",
+    "family": "leak-detection-and-startup",
+    "section": "Chapter 4 - Checking Equipment: Belt Alignment and Static Grounding",
+    "page": 140,
+    "locator": "Ch. 4, pp. 140-141, 143; App. I, p. 384",
+    "title": "Straightedge pulley alignment, full multi-V-belt set replacement, and bonding",
+    "text": "Before starting belt-driven compressors, check motor and compressor pulley alignment with a straightedge and verify uniform V-belt tension. On multiple V-belt drives, unequal length or tension forces one belt to carry excess load, overheat, and fail; whenever one belt of a multiple set wears out, replace the entire matched set. Bond and ground the compressor and motor frames together (and to a water pipe) to stop static-discharge radio interference.",
+    "quote": "When one V-belt of a multiple set must be replaced, change the whole set, in order to ensure uniformity of length and tension.",
+    "anchors": [
+      "straightedge to ensure that compressor and motor pulleys are in line",
+      "change the whole set",
+      "motor and compressor should be grounded together"
+    ],
+    "conditions": [
+      "Replacing a worn belt, aligning pulleys, or curing radio static on an open belt-driven compressor."
+    ],
+    "required_actions": [
+      "Align motor and compressor pulleys with a straightedge.",
+      "Replace the entire matched set of V-belts whenever one belt in a multi-belt drive fails.",
+      "Ground motor and compressor frames together to eliminate belt static interference."
+    ],
+    "forbidden_actions": [
+      "Replace only a single V-belt on a multi-belt compressor drive.",
+      "Operate misaligned pulleys or unmatched belt tensions."
+    ],
+    "procedure_steps": [
+      "Deenergize the drive motor and remove all belts from a failed multi-belt sheave.",
+      "Install a complete matched V-belt set, align sheaves with a straightedge, and tension uniformly.",
+      "Verify electrical bonding strap grounds compressor frame, motor frame, and earth ground."
+    ],
+    "exceptions": [
+      "Persistent heavy radio interference strictly at motor start/stop indicates loose starter wiring requiring an electrician."
+    ],
+    "terms": [
+      "straightedge",
+      "multiple V-belts",
+      "static electricity",
+      "grounded together"
+    ]
+  },
+  {
+    "unit_id": "ac59-start-04",
+    "kind": "procedure",
+    "family": "leak-detection-and-startup",
+    "section": "Chapter 4 - Crankcase Oil in Transit and Operating Logs",
+    "page": 141,
+    "locator": "Ch. 4, pp. 133-134, 141; App. I, p. 384",
+    "title": "Crankcase oil-in-transit monitoring at 2 hours and 24 hours plus hourly logs",
+    "text": "Freon-12 mixes readily with crankcase oil and carries oil through the system in proportion to refrigerant charge, evaporator size/temperature, and suction vapor velocity—not crankcase size. Small crankcases can starve before return equilibrium is reached, so check crankcase oil level 2 hours after startup, add oil if low, and recheck the following day. Maintain a daily operating log recording hourly room temperature, rpm, condenser water, and suction/discharge/condenser/liquid temperatures and pressures.",
+    "quote": "It is good procedure to check the oil level 2 hours after the system is started, and then check again on the following day.",
+    "anchors": [
+      "velocity of the refrigerant vapor",
+      "check the oil level 2 hours after the system is started",
+      "daily operating log"
+    ],
+    "conditions": [
+      "Commissioning or restarting a Freon-12 compressor and establishing preventive logs."
+    ],
+    "required_actions": [
+      "Check compressor crankcase oil level 2 hours after startup and again the next day.",
+      "Replenish crankcase oil as needed while oil-in-transit reaches suction-return equilibrium.",
+      "Record hourly ambient, water, rpm, pressure, and temperature readings in a daily operating log."
+    ],
+    "forbidden_actions": [
+      "Assume initial pre-start crankcase oil level guarantees lubrication after oil enters circulation."
+    ],
+    "procedure_steps": [
+      "Verify baseline crankcase oil level and open-motor oil wells prior to startup.",
+      "Inspect crankcase sight glass 2 hours after startup and add approved compressor oil if depleted.",
+      "Recheck crankcase level at 24 hours once suction return matches discharge oil carryover, and maintain hourly logs."
+    ],
+    "exceptions": [],
+    "terms": [
+      "oil in transit",
+      "equilibrium",
+      "crankcase",
+      "daily operating log"
+    ]
+  },
+  {
+    "unit_id": "ac59-diag-01",
+    "kind": "procedure",
+    "family": "condenser-head-and-suction-troubleshooting",
+    "section": "Chapter 4 - Trouble Diagnosis Chart: Water-Cooled High Head Pressure",
+    "page": 144,
+    "locator": "Ch. 4, pp. 144-146",
+    "title": "Water-cooled condenser high head pressure and high-pressure short-cycling",
+    "text": "On water-cooled condensers, high head pressure or short-cycling on the high-pressure cutout is caused by noncondensable air in the system, warm or restricted cooling water (clogged water strainer, partially closed valve, faulty water-regulating valve), limed/scaled water tubes, or refrigerant overcharge submerging condenser tubes in liquid. Correct by purging air from the condenser, clearing water strainers and regulating valves, descaling water tubing, venting the condenser water side, or drawing excess refrigerant into a service drum.",
+    "quote": "High pressure cutout may be tripping due to insufficient condenser capacity because condenser tubes are submerged. Draw off refrigerant.",
+    "anchors": [
+      "obstruction in condenser water supply strainer",
+      "condenser tubes submerged in liquid refrigerant",
+      "draw off refrigerant into service drum"
+    ],
+    "conditions": [
+      "Water-cooled condensing unit exhibits excessive head pressure or trips high-pressure cutout."
+    ],
+    "required_actions": [
+      "Inspect cooling water supply valve, water strainer, water-regulating valve, and tube scaling.",
+      "Purge noncondensable air from the condenser if head pressure stays elevated above saturation.",
+      "Draw excess refrigerant into a service drum (never exceeding 85% drum capacity) if tubes are submerged."
+    ],
+    "forbidden_actions": [
+      "Raise the high-pressure cutout limit above safe design pressure to mask a limed or overcharged condenser."
+    ],
+    "procedure_steps": [
+      "Confirm condenser water is turned on, clean water strainer, vent water side, and adjust water-regulating valve.",
+      "Clean limed condenser water tubing if water flow or heat rejection remains poor.",
+      "Purge noncondensable gas or draw excess liquid refrigerant into a weighed service drum."
+    ],
+    "exceptions": [],
+    "terms": [
+      "high head pressure",
+      "noncondensable gas",
+      "water regulating valve",
+      "limed condenser"
+    ]
+  },
+  {
+    "unit_id": "ac59-diag-02",
+    "kind": "procedure",
+    "family": "condenser-head-and-suction-troubleshooting",
+    "section": "Chapter 4 - Trouble Diagnosis Chart: Air-Cooled High Head Pressure",
+    "page": 148,
+    "locator": "Ch. 4, pp. 147-149",
+    "title": "Air-cooled condenser high head pressure: airflow restriction, air, overcharge",
+    "text": "On air-cooled condensers, high head pressure and high-pressure cutout short-cycling stem from restricted condenser airflow (debris, lint, loose articles, dirty fins), noncondensable air in the refrigerant circuit, refrigerant overcharge reducing effective condensing surface, or an incorrectly set high-pressure cutout. Clear airflow obstructions and brush/vacuum fins first, verify cutout calibration, purge noncondensable gases, or draw off excess refrigerant into a service drum.",
+    "quote": "Remove loose articles that would tend to restrict the flow of air. Purge air from system.",
+    "anchors": [
+      "air flow to condenser restricted",
+      "remove any debris that would block the air flow",
+      "purge air from condenser"
+    ],
+    "conditions": [
+      "Air-cooled refrigeration or AC unit exhibits high discharge head pressure or trips high-pressure cutout."
+    ],
+    "required_actions": [
+      "Remove debris, loose articles, and fin dust restricting air movement across the condenser.",
+      "Purge noncondensable gases from the condenser or draw excess refrigerant into a service drum.",
+      "Check high-pressure cutout calibration if mechanical head pressure is normal."
+    ],
+    "forbidden_actions": [
+      "Add more refrigerant when head pressure is already excessive."
+    ],
+    "procedure_steps": [
+      "Inspect condenser intake/discharge path, remove obstructions, and brush or vacuum finned tubing.",
+      "Measure discharge head pressure against ambient condensing temperature.",
+      "Purge noncondensables or recover overcharge into a service drum if head pressure remains high; verify cutout setting."
+    ],
+    "exceptions": [],
+    "terms": [
+      "air cooled condenser",
+      "airflow",
+      "overcharge",
+      "service drum"
+    ]
+  },
+  {
+    "unit_id": "ac59-diag-03",
+    "kind": "procedure",
+    "family": "condenser-head-and-suction-troubleshooting",
+    "section": "Chapter 4 - Trouble Diagnosis Chart: Low Head & High Suction Pressure",
+    "page": 144,
+    "locator": "Ch. 4, pp. 144-145, 148",
+    "title": "Differentiating low head pressure and high suction pressure causes",
+    "text": "Low head pressure arises from excessive or overly cold condenser water (unthrottled hand water valve), refrigerant shortage, liquid refrigerant flooding back from the evaporator, or leaky compressor suction/discharge valves. When low head pressure pairs with high suction pressure, suspect either an overfeeding expansion valve (loose/misplaced thermal bulb) or leaking compressor valve disks/rings; regulate the expansion valve and check bulb clamping, or test compressor valves with gages and pull the compressor head to replace worn valve disks.",
+    "quote": "Remove head, examine valve disks, or rings. Replace if worn.",
+    "anchors": [
+      "overfeeding of expansion valve",
+      "leaky suction or discharge valves",
+      "examine fastening of thermal"
+    ],
+    "conditions": [
+      "Manifold gages read abnormally low head pressure and/or abnormally high suction pressure."
+    ],
+    "required_actions": [
+      "Throttle excessive cold condenser water flow on water-cooled units if ambient water is cold.",
+      "Inspect TXV superheat adjustment and thermal-bulb clamping on the suction line for floodback.",
+      "Test compressor valves with manifold gages and pull the cylinder head to replace leaky valve disks/rings."
+    ],
+    "forbidden_actions": [
+      "Charge extra refrigerant when high suction pressure and crankcase sweating already show TXV floodback."
+    ],
+    "procedure_steps": [
+      "Compare compound suction and high-side head pressures alongside liquid sight-glass condition.",
+      "Check condenser water flow and sight glass to rule out overcooling or gas shortage.",
+      "Check TXV bulb attachment and superheat; if suction stays high and head low at shutoff, pull head and service compressor valves."
+    ],
+    "exceptions": [],
+    "terms": [
+      "low head pressure",
+      "high suction pressure",
+      "flooding back",
+      "valve disks"
+    ]
+  },
+  {
+    "unit_id": "ac59-diag-04",
+    "kind": "procedure",
+    "family": "condenser-head-and-suction-troubleshooting",
+    "section": "Chapter 4 - Trouble Diagnosis Chart: Low Suction Pressure & Restrictions",
+    "page": 144,
+    "locator": "Ch. 4, pp. 144-145, 148",
+    "title": "Low suction pressure: clogged screens, excess oil, and frozen expansion valve",
+    "text": "Low suction pressure is caused by a restricted liquid line or clogged expansion-valve/suction screens, insufficient refrigerant charge, excessive oil circulating in the system, an underfeeding expansion valve, or a stuck/moisture-frozen expansion valve. Pump down the low side before removing and cleaning screens, remove excess circulating oil, thaw or gently tap a frozen/stuck expansion valve (and dehydrate moisture), or adjust/recharge as verified.",
+    "quote": "Pump down, remove, examine, and clean screens.",
+    "anchors": [
+      "restricted liquid line",
+      "pump down remove examine and clean screens",
+      "tap or thaw expansion valve"
+    ],
+    "conditions": [
+      "Manifold compound gage shows abnormally low suction pressure with starved evaporator."
+    ],
+    "required_actions": [
+      "Pump down the system before opening liquid-line, expansion-valve, or suction screens for cleaning.",
+      "Thaw a moisture-frozen expansion valve safely and eliminate moisture via dehydrator/evacuation.",
+      "Check for refrigerant shortage and excess oil circulation."
+    ],
+    "forbidden_actions": [
+      "Apply an open blowtorch flame directly to an expansion valve body or thermal bulb to thaw ice.",
+      "Open strainer or screen housings under full liquid pressure without pumping down."
+    ],
+    "procedure_steps": [
+      "Inspect sight glass for gas shortage bubbles and feel liquid line for temperature drop across strainers.",
+      "If expansion valve is iced shut, thaw gently and place dehydrator in service.",
+      "If restriction persists, pump down low side, remove and clean liquid/TXV/suction screens, and remove excess circulating oil."
+    ],
+    "exceptions": [],
+    "terms": [
+      "low suction pressure",
+      "suction screens",
+      "frozen expansion valve",
+      "pump down"
+    ]
+  },
+  {
+    "unit_id": "ac59-fault-01",
+    "kind": "procedure",
+    "family": "compressor-fault-and-oil-troubleshooting",
+    "section": "Chapter 4 - Trouble Diagnosis Chart: Compressor Runs Continuously",
+    "page": 146,
+    "locator": "Ch. 4, pp. 146, 149",
+    "title": "Continuous compressor running: blown head gasket, leaking valves, stuck contacts",
+    "text": "When a compressor runs continuously without satisfying load, check for: refrigerant shortage or clogged screens (on temperature-controlled systems), badly leaking suction/discharge valves, a blown head gasket between cylinders, an overloaded space (requiring an additional parallel compressor if piped), or a faulty low-pressure switch / stuck electrical contacts. Leak-test and recharge if low, clean/adjust or replace stuck control contacts, or pump down and pull the compressor head to replace a blown inter-cylinder head gasket or leaking valves.",
+    "quote": "Head gasket blown between cylinders. Replace gasket.",
+    "anchors": [
+      "head gasket blown between cylinders",
+      "stuck electrical contacts",
+      "suction or discharge valves leak badly"
+    ],
+    "conditions": [
+      "Compressor runs nonstop without pulling space temperature down or cutting out."
+    ],
+    "required_actions": [
+      "Differentiate low-charge/clogged-screen starvation from internal compressor bypass (valves or blown head gasket).",
+      "Inspect low-pressure switch calibration and clean or replace welded/stuck electrical contacts.",
+      "Remove compressor head and replace blown inter-cylinder head gasket or worn valves when gage equalization proves internal leak."
+    ],
+    "forbidden_actions": [
+      "Allow a low-charge system to continue running nonstop until motor burnout occurs."
+    ],
+    "procedure_steps": [
+      "Check sight glass, suction/head pressures, and cabinet heat load.",
+      "Inspect low-pressure control settings and electrical contacts for sticking.",
+      "If compressor fails to pump differential with adequate charge, pump down, pull cylinder head, and replace blown head gasket or valves."
+    ],
+    "exceptions": [],
+    "terms": [
+      "head gasket",
+      "electrical contacts",
+      "runs continuously"
+    ]
+  },
+  {
+    "unit_id": "ac59-fault-02",
+    "kind": "procedure",
+    "family": "compressor-fault-and-oil-troubleshooting",
+    "section": "Chapter 4 - Trouble Diagnosis Chart: Noisy Compressor & Head Gasket Leaks",
+    "page": 146,
+    "locator": "Ch. 4, pp. 146, 150-151",
+    "title": "Compressor knock diagnosis: hydraulic oil knock, liquid slugging, worn pins",
+    "text": "Compressor noise stems from loose foundation bolts causing vibration, excessive oil in circulation causing hydraulic knock, liquid refrigerant flooding back from an overfeeding TXV causing liquid slugging, excessive head pressure, lack of oil, or worn piston pins and eccentrics. Bolt the base rigidly, verify oil level, flush and reset the TXV while checking thermal-bulb placement to stop floodback slugging, or overhaul worn mechanical parts. If an external head gasket leaks from stretched head bolts or crushed washers, replace gasket and washers and torque head bolts.",
+    "quote": "Too much oil in circulation causing hydraulic knock. Slugging due to flooding back of refrigerant.",
+    "anchors": [
+      "hydraulic knock",
+      "slugging due to flooding back",
+      "head bolts stretched or washers crushed"
+    ],
+    "conditions": [
+      "Reciprocating compressor exhibits knocking, slugging, vibration, or cylinder-head joint leakage."
+    ],
+    "required_actions": [
+      "Bolt compressor rigidly to foundation and verify proper crankcase oil charge.",
+      "Correct TXV overfeeding and loose/misplaced thermal bulb immediately to stop liquid slugging.",
+      "Replace crushed washers and stretched/loose head-gasket bolts on leaking cylinder heads."
+    ],
+    "forbidden_actions": [
+      "Ignore liquid floodback slugging or hydraulic oil knock on a running reciprocating compressor."
+    ],
+    "procedure_steps": [
+      "Check foundation bolts, belt alignment, head pressure, and crankcase oil sight glass.",
+      "Check suction superheat and crankcase sweating/frosting to identify liquid floodback or excess oil.",
+      "Flush/readjust TXV and secure thermal bulb, or shut down to repair worn pins/eccentrics and stretched head bolts."
+    ],
+    "exceptions": [],
+    "terms": [
+      "hydraulic knock",
+      "slugging",
+      "piston pins",
+      "eccentrics"
+    ]
+  },
+  {
+    "unit_id": "ac59-fault-03",
+    "kind": "procedure",
+    "family": "compressor-fault-and-oil-troubleshooting",
+    "section": "Chapter 4 - Trouble Diagnosis Chart: Crankcase Oil Loss, Non-Return & Frosting",
+    "page": 147,
+    "locator": "Ch. 4, pp. 146-147, 150-151",
+    "title": "Crankcase oil departure, oil non-return, and crankcase sweating/frosting",
+    "text": "Oil leaves the crankcase when liquid refrigerant floods back, piston rings or cylinders are worn, or suction pressure drops too rapidly on startup (cure rapid startup drop by briefly short-cycling/throttling the compressor on start). Oil fails to return to the crankcase when an underfeeding expansion valve starves the coil or a valve in the oil-return line is stuck shut. Sweating or frosting on cylinders and crankcase indicates liquid refrigerant (or excess oil) returning to the compressor and requires expansion-valve adjustment.",
+    "quote": "Crankcase frosting: Liquid refrigerant returning to compressor. Adjust expansion valve.",
+    "anchors": [
+      "on starting suction pressure drop too rapid",
+      "valve in oil return line closed or stuck shut",
+      "crankcase frosting"
+    ],
+    "conditions": [
+      "Crankcase oil level drops, fails to return, or compressor crankcase sweats or frosts over."
+    ],
+    "required_actions": [
+      "Readjust expansion valve and thermal bulb if floodback causes oil foaming/loss or crankcase frosting.",
+      "Open any closed/stuck oil-return line valve and ensure TXV wets the coil adequately for oil return.",
+      "Control rapid suction-pressure drop at startup and overhaul worn rings/cylinders if blowby persists."
+    ],
+    "forbidden_actions": [
+      "Keep adding fresh crankcase oil indefinitely without fixing a closed oil-return valve or starved evaporator."
+    ],
+    "procedure_steps": [
+      "Inspect crankcase exterior for sweating or frost indicating liquid floodback.",
+      "If floodback is present, raise TXV superheat and verify thermal-bulb contact.",
+      "If crankcase stays dry without floodback, inspect oil-return trap/valve and ensure coil flow velocity returns oil."
+    ],
+    "exceptions": [],
+    "terms": [
+      "crankcase frosting",
+      "crankcase sweating",
+      "oil return line",
+      "piston rings"
+    ]
+  },
+  {
+    "unit_id": "ac59-fault-04",
+    "kind": "procedure",
+    "family": "compressor-fault-and-oil-troubleshooting",
+    "section": "Chapter 4 - Trouble Diagnosis Chart: Compressor Will Not Start & Valve Chatter",
+    "page": 147,
+    "locator": "Ch. 4, pp. 147, 150-151",
+    "title": "Compressor no-start checklist and water-regulating valve chatter cure",
+    "text": "When a compressor will not start, check five causes: tripped thermal overload or blown fuses (examine root cause before resetting/replacing), open disconnect switch, loss of refrigerant charge holding a low-pressure control switch open, closed/failed liquid-line solenoid valve, or low/absent line voltage. On water-cooled units, a chattering water valve is caused by excessive supply water pressure and is cured by reducing incoming water pressure.",
+    "quote": "Water valve chatters: Water pressure too high. Reduce water pressure.",
+    "anchors": [
+      "no charge of refrigerant in system operated by a low",
+      "solenoid valve on liquid line closed",
+      "water valve chatters"
+    ],
+    "conditions": [
+      "Condensing unit fails to start on call for cooling, or condenser water valve chatters."
+    ],
+    "required_actions": [
+      "Check disconnect switch, line voltage, fuses, and tripped overload (finding cause before reset).",
+      "Check system refrigerant pressure if low-pressure control prevents cut-in, and test liquid-line solenoid.",
+      "Reduce incoming water supply pressure when a condenser water-regulating valve chatters."
+    ],
+    "forbidden_actions": [
+      "Install oversized fuses or bridge a tripped overload without finding the electrical/mechanical fault."
+    ],
+    "procedure_steps": [
+      "Verify disconnect switch is closed and measure supply voltage at starter terminals.",
+      "Inspect fuses and motor overload; if open, diagnose cause before resetting.",
+      "Check suction pressure across low-pressure cutout and verify liquid-line solenoid opens to restore suction cut-in."
+    ],
+    "exceptions": [],
+    "terms": [
+      "overload tripped",
+      "low pressure control switch",
+      "water valve chatters"
+    ]
+  },
+  {
+    "unit_id": "ac59-psych-01",
+    "kind": "concept",
+    "family": "psychrometrics-and-ac-plants",
+    "section": "Chapter 5 - Theory of Air Conditioning: Psychrometrics",
+    "page": 158,
+    "locator": "Ch. 5, pp. 158-167; App. I, p. 385",
+    "title": "Saturated air, dew-point condensation, humidity grains, and effective temperature",
+    "text": "Air holding the maximum water vapor possible at a given temperature is saturated (100% relative humidity), where dry-bulb, wet-bulb, and dew-point temperatures are identical. Cooling air below its dew point condenses excess vapor. Absolute humidity is vapor weight in grains per cubic foot (7,000 grains = 1 lb); specific humidity is grains per pound of dry air. Effective temperature (E.T.) combines dry-bulb, wet-bulb (measured by sling psychrometer), and air velocity from a psychrometric chart rather than a single thermometer.",
+    "quote": "Wet-bulb, dry-bulb, and dew-point temperatures of an air parcel are identical when the air is saturated.",
+    "anchors": [
+      "7 000 grains equal 1 pound",
+      "grains per pound of dry air",
+      "effective temperature",
+      "identical when the air is saturated"
+    ],
+    "conditions": [
+      "Measuring conditioned space psychrometrics with a sling psychrometer and chart."
+    ],
+    "required_actions": [
+      "Cool moist air below its dew-point coil surface temperature when condensation dehumidification is required.",
+      "Determine effective temperature from a psychrometric chart using dry-bulb, wet-bulb, and air velocity."
+    ],
+    "forbidden_actions": [
+      "Include liquid fog or condensed water droplets in specific or absolute vapor humidity definitions.",
+      "Claim effective temperature can be read directly from a single dry-bulb thermometer."
+    ],
+    "procedure_steps": [
+      "Whirl a sling psychrometer to record accurate dry-bulb and wet-bulb temperatures.",
+      "Measure air velocity in feet per minute across the occupied zone.",
+      "Locate relative humidity, dew point, and effective temperature on the psychrometric chart."
+    ],
+    "exceptions": [],
+    "terms": [
+      "saturated air",
+      "dew point",
+      "specific humidity",
+      "effective temperature",
+      "sling psychrometer"
+    ]
+  },
+  {
+    "unit_id": "ac59-psych-02",
+    "kind": "rule",
+    "family": "psychrometrics-and-ac-plants",
+    "section": "Chapter 5 - Sensation of Comfort and Space Heat Loads",
+    "page": 167,
+    "locator": "Ch. 5, pp. 166-170; App. I, p. 385",
+    "title": "Healthy relative humidity bands (40-50% winter, 50-60% summer) and velocity limits",
+    "text": "Normal light-work body comfort balances heat loss near 45% radiation, 30% convection/conduction, and 25% evaporation. Relative humidity below 45% parches mucous membranes, while above 70% dampens clothing; target 40 to 50% RH in winter and 50 to 60% RH in summer (30-70% acceptable overall) with air velocity between 15-20 fpm and 100 fpm (any perceptible draft is excessive). When computing winter heating loads, omit heat gains from personnel and electrical equipment.",
+    "quote": "For best health conditions, relative humidity of from 40 to 50 percent for cold weather, and from 50 to 60 percent for warm weather, is desirable.",
+    "anchors": [
+      "45 percent by radiation",
+      "40 to 50 percent for cold weather",
+      "50 to 60 percent for warm weather",
+      "100 fpm"
+    ],
+    "conditions": [
+      "Balancing comfort air conditioning humidity, register airflow, and seasonal load calculations."
+    ],
+    "required_actions": [
+      "Maintain 40-50% RH in cold weather and 50-60% RH in warm weather.",
+      "Keep room air motion between 15-20 fpm and 100 fpm without perceptible drafts.",
+      "Omit personnel and equipment heat gains when sizing winter heating loads."
+    ],
+    "forbidden_actions": [
+      "Direct perceptible high-velocity drafts (>100 fpm) onto occupants in comfort spaces.",
+      "Credit transient personnel or equipment heat gains to undersize winter heating coils."
+    ],
+    "procedure_steps": [
+      "Adjust supply register vanes and dampers to keep room velocity within 15-100 fpm.",
+      "Verify summer cooling/dehumidification holds 50-60% RH and winter humidification holds 40-50% RH.",
+      "Lock manual dampers once outside-air and return-air balance is set."
+    ],
+    "exceptions": [
+      "High-temperature workspaces such as laundries intentionally use high-velocity downward supply air for worker cooling."
+    ],
+    "terms": [
+      "relative humidity",
+      "comfort chart",
+      "100 fpm",
+      "latent heat"
+    ]
+  },
+  {
+    "unit_id": "ac59-psych-03",
+    "kind": "rule",
+    "family": "psychrometrics-and-ac-plants",
+    "section": "Chapter 5 - Self-Contained Units: Hospital and Surgical Operating Rooms",
+    "page": 173,
+    "locator": "Ch. 5, pp. 172-174",
+    "title": "Surgical operating room 100% outside air, no-table-draft, and static grounding",
+    "text": "An air conditioning system serving a surgical operating room must supply 100 percent outside air (zero recirculation) and exhaust directly outdoors to dilute anesthetic ether vapors, maintain 72 to 82 F at about 50 percent relative humidity, use extra air filters, and include static grounding equipment against electrostatic spark explosions. Supply air must never be directed toward or over the operating table. Recovery rooms must be held at 80 F or higher; clinics may mix 25% outside air with 75% recirculated air.",
+    "quote": "A system installed in a surgical operating room must supply 100 percent outside air to the space, to ensure that the vapors from ether and so forth will be diluted to the maximum extent.",
+    "anchors": [
+      "100 percent outside air",
+      "must not be directed toward or over an operating table",
+      "static grounding equipment",
+      "recovery rooms should be maintained at levels of 80 f"
+    ],
+    "conditions": [
+      "Installing, balancing, or servicing air conditioning in hospital operating, recovery, or clinic spaces."
+    ],
+    "required_actions": [
+      "Supply 100% outside air with full outdoor exhaust and extra filtration in surgical operating rooms.",
+      "Maintain 72-82 F and ~50% RH with verified electrostatic grounding on operating-room units.",
+      "Direct supply air away from the operating table and keep recovery rooms at 80 F or warmer."
+    ],
+    "forbidden_actions": [
+      "Recirculate return air containing anesthetic vapors from a surgical operating room.",
+      "Aim supply air grilles toward or over a surgical operating table.",
+      "Operate an operating-room conditioner without static grounding protection."
+    ],
+    "procedure_steps": [
+      "Verify dampers deliver 100% outside air and dedicated exhaust fans vent directly outdoors.",
+      "Check static grounding continuity and extra hospital filter elements.",
+      "Set operating room controls for 72-82 F and 50% RH, and adjust register vanes clear of the table."
+    ],
+    "exceptions": [
+      "General clinic spaces without anesthetic hazards may use 25% outside air and 75% recirculated air."
+    ],
+    "terms": [
+      "100 percent outside air",
+      "electrostatic spark",
+      "static grounding",
+      "recovery rooms"
+    ]
+  },
+  {
+    "unit_id": "ac59-psych-04",
+    "kind": "procedure",
+    "family": "psychrometrics-and-ac-plants",
+    "section": "Chapter 5 - Installation, Duct Insulation, and Summer-Winter Controls",
+    "page": 175,
+    "locator": "Ch. 5, pp. 174-177",
+    "title": "Duct slip-joint/insulation rules and Minneapolis-Honeywell summer-winter logic",
+    "text": "Connect metal ducts to AC cabinets with vibration-isolating asbestos/fire-resistant cloth collars, fit turning vanes at sharp bends, orient slip joints in the direction of airflow, and insulate supply ducts passing through unconditioned spaces with 1 inch of mineral wool, fiberglass, or rock cork (3-4 inches ceiling insulation under flat roofs/attics). On year-round Minneapolis-Honeywell systems (Fig. 5-6), SUMMER switch S1 deenergizes T1-T3 and V1-V4 while energizing room cooling thermostat T4; WINTER deenergizes T4, opens humidifier water solenoid V4, opens preheater V1 via T1 below 40 F outside air, holds 60 F dewpoint via T2/V2, and holds 80 F supply via T3/V3.",
+    "quote": "Slip joints must be in the direction of air flow. Supply air ducts that are carried through non conditioned spaces must be insulated to prevent undue warming of the air.",
+    "anchors": [
+      "slip joints must be in the direction of air flow",
+      "turning vanes",
+      "outside air goes below a temperature of 40 f",
+      "minneapolis honeywell"
+    ],
+    "conditions": [
+      "Inspecting ductwork or troubleshooting year-round summer-winter air conditioning controls."
+    ],
+    "required_actions": [
+      "Orient duct slip joints with airflow, add turning vanes at sharp elbows, and insulate ducts in unconditioned spaces (1 in.).",
+      "In SUMMER position, verify S1 energizes only room cooling thermostat T4 and deenergizes T1-T3 and V1-V4.",
+      "In WINTER position, verify T1 opens preheater V1 below 40 F, V4 opens humidifier water, T2 holds dewpoint, and T3 modulates discharge."
+    ],
+    "forbidden_actions": [
+      "Install duct slip joints facing against the direction of airflow.",
+      "Leave heating/humidifier valves V1-V4 energized when S1 is in SUMMER cooling mode."
+    ],
+    "procedure_steps": [
+      "Inspect canvas/fire-resistant vibration collars, slip-joint orientation, turning vanes, and 1-inch duct insulation.",
+      "Test S1 in SUMMER mode: confirm T4 cycles compressor while V1-V4 stay deenergized.",
+      "Test S1 in WINTER mode: confirm T4 is off, V4 opens, T1 triggers V1 below 40 F, and T2/T3 modulate V2/V3."
+    ],
+    "exceptions": [
+      "Supply ducts running entirely inside air-conditioned spaces require no thermal insulation."
+    ],
+    "terms": [
+      "slip joints",
+      "turning vanes",
+      "preheater",
+      "summer-winter switch"
+    ]
+  },
+  {
+    "unit_id": "ac59-maint-01",
+    "kind": "rule",
+    "family": "ac-overhaul-electrical-and-ventilation",
+    "section": "Chapter 5 - Repair and Overhaul: Filter Service, Low-Charge Ban & Hermetics",
+    "page": 179,
+    "locator": "Ch. 5, pp. 178-181",
+    "title": "Blower-off filter swap, low-charge frost burnout ban, and hermetic no-tamper rule",
+    "text": "Stop the blower before changing air filters, replace disposable filters when surface matting appears, and run the fan afterward to clear loose dust. Wire-brush fan scrolls, wheels, coil casings, and drain pans annually. Never operate an air conditioner with a very low refrigerant charge: insulating frost coats the evaporator, cooling stops, and nonstop running burns out the motor and damages the compressor. Never tamper with hermetically sealed refrigeration assemblies or factory-calibrated automatic controls.",
+    "quote": "Before you change a filter, stop the blower. After changing or cleaning a filter, operate the fan, to remove any loose dust.",
+    "anchors": [
+      "before you change a filter stop the blower",
+      "never operate the air conditioning system when the refrigerant supply",
+      "do not tamper with such components as hermetically sealed"
+    ],
+    "conditions": [
+      "Performing preventive maintenance or diagnosing iced coils and sealed-unit defects on packaged AC units."
+    ],
+    "required_actions": [
+      "Stop the blower before removing dirty filters and run the fan afterward to purge loose dust.",
+      "Shut down any AC unit immediately when low refrigerant charge causes coil frosting and nonstop operation.",
+      "Route defective hermetically sealed units and factory-calibrated controls to warranty or OEM service."
+    ],
+    "forbidden_actions": [
+      "Pull dirty air filters while the supply blower is running.",
+      "Continue operating an air conditioner with a very low refrigerant supply.",
+      "Cut open or tamper with hermetically sealed compressors or factory-calibrated automatic controls in the field."
+    ],
+    "procedure_steps": [
+      "Deenergize the blower, inspect filter media for surface matting, and clean or replace filters.",
+      "Run fan briefly to clear loose dust and inspect condenser/evaporator fins with brush or vacuum.",
+      "Verify full charge and quiet full-load operation indoors and outdoors without tampering with hermetic seals."
+    ],
+    "exceptions": [],
+    "terms": [
+      "matting",
+      "hermetically sealed",
+      "factory-calibrated",
+      "insulating frost"
+    ]
+  },
+  {
+    "unit_id": "ac59-maint-02",
+    "kind": "procedure",
+    "family": "ac-overhaul-electrical-and-ventilation",
+    "section": "Chapter 5 - Trouble-Shooting Chart for Air Conditioning Systems (Fig. 5-7)",
+    "page": 180,
+    "locator": "Ch. 5, pp. 180-181",
+    "title": "Ordered fault-location sequence for inadequate cooling and dead AC units",
+    "text": "Follow Figure 5-7's ordered fault tree rather than guessing at refrigerant first. When an AC unit runs with inadequate cooling: verify unit sizing/room load/air leakage, confirm fan operation and straight blades, clear cooling-air restrictions (dirty filter or cooling coil), clear condenser-air restrictions (outside damper/intake or dirty condenser coil), and only then inspect the refrigerant circuit (dirty capillary/strainer, leaks, oil/refrigerant charge) and electrical compressor controls. When a unit will not run at all, check in order: power ON, blown fuse/wiring, correct voltage, service cord, selector switch, tight terminals, motor overload, capacitors, relay, motor connections, and finally seized compressor.",
+    "quote": "RECOMMENDED SEQUENCE FOR FAULT LOCATION IN AIR CONDITIONERS HAVING INADEQUATE COOLING OUTPUT.",
+    "anchors": [
+      "cooling output is below unit capacity",
+      "dirty cooling coil",
+      "capacitors operative",
+      "seized compressor"
+    ],
+    "conditions": [
+      "Diagnosing a packaged air conditioner that delivers inadequate cooling or fails to run."
+    ],
+    "required_actions": [
+      "Eliminate airflow restrictions (fan, filter, evaporator coil, condenser coil) before opening the refrigerant system.",
+      "Step through power, fuse, voltage, cord, selector switch, terminals, overload, capacitors, and relay before condemning a compressor as seized."
+    ],
+    "forbidden_actions": [
+      "Tap into or recharge a sealed refrigerant circuit before checking air filters, coils, and fan blades.",
+      "Condemn and replace a hermetic compressor before testing voltage, overload, start/run capacitors, and relay."
+    ],
+    "procedure_steps": [
+      "For low cooling: check room load/sizing, fan blades, air filter, evaporator coil, and condenser coil airflow first.",
+      "If airflow is clear, check capillary/strainer restriction, leaks, charge, and compressor electrical drop.",
+      "For no-run: verify power/fuse, line voltage, cord, selector switch, tight terminals, overload, capacitors, and relay before compressor replacement."
+    ],
+    "exceptions": [],
+    "terms": [
+      "selector switch",
+      "motor overload",
+      "capacitors",
+      "seized compressor"
+    ]
+  },
+  {
+    "unit_id": "ac59-maint-03",
+    "kind": "procedure",
+    "family": "ac-overhaul-electrical-and-ventilation",
+    "section": "Chapter 5 - Repair Equipment: Hermetic Capacitor Current/Voltage Tester",
+    "page": 182,
+    "locator": "Ch. 5, p. 182; App. I, p. 385",
+    "title": "115 V parallel (622 MFD) vs. 230 V series (156 MFD) capacitor test-set wiring",
+    "text": "When using the fused hermetic ammeter/voltmeter electric current tester (Figure 5-9), wire the test capacitors in parallel (yielding 622 MFD) on 115-volt service by connecting capacitor lead M to lead Q and lead N to lead P. On 230-volt service, wire the capacitors in series (yielding 156 MFD) by connecting lead N to lead Q and leaving leads M and P disconnected with their loose ends taped separately.",
+    "quote": "In using the ampere and voltage testing device, you should wire your capacitors in parallel when testing on a 115-voltage service.",
+    "anchors": [
+      "wire your capacitors in parallel",
+      "622mfd",
+      "156mfd",
+      "wire the capacitors in series"
+    ],
+    "conditions": [
+      "Testing starting and running current on 115 V or 230 V single-phase hermetic AC compressors."
+    ],
+    "required_actions": [
+      "Wire test capacitors in parallel (M to Q, N to P; 622 MFD) for 115 V service.",
+      "Wire test capacitors in series (N to Q, tape loose M and P ends separately; 156 MFD) for 230 V service."
+    ],
+    "forbidden_actions": [
+      "Connect parallel-wired 115 V test capacitors across a 230 V compressor supply line.",
+      "Leave disconnected capacitor leads M and P untaped during 230 V series testing."
+    ],
+    "procedure_steps": [
+      "Verify line service voltage (115 V vs. 230 V) and confirm hermetic test-cord fuse is intact.",
+      "Jump M-to-Q and N-to-P in parallel for 115 V, or jump N-to-Q in series and tape M and P separately for 230 V.",
+      "Energize test cord and read starting and running amperage/voltage."
+    ],
+    "exceptions": [],
+    "terms": [
+      "in parallel",
+      "in series",
+      "622 MFD",
+      "156 MFD",
+      "hermetic test cord"
+    ]
+  },
+  {
+    "unit_id": "ac59-maint-04",
+    "kind": "rule",
+    "family": "ac-overhaul-electrical-and-ventilation",
+    "section": "Chapter 5 - Dehumidifying the Air and Ventilation System Safety",
+    "page": 183,
+    "locator": "Ch. 5, pp. 183-188; App. I, pp. 385-386",
+    "title": "Silica-gel adsorbents, sparkproof fans, 18-inch hood clearance, and solvent ban",
+    "text": "Adsorbent dehumidifiers (such as silica gel) extract water vapor without physical or chemical change, whereas absorbents (calcium chloride, lithium chloride, lithium bromide) change physically or chemically; sealed storage targets 40% RH, and climates remaining at or above 60 F use mechanical refrigeration dehumidifiers. Mechanical ventilation exhausting hazardous vapors requires sparkproof fans and motors; kitchen range exhaust ducts must be metal, cement, or asbestos board kept at least 18 inches from combustibles; and cleaning solvents must never be used on ventilation systems due to vapor contamination and fire danger.",
+    "quote": "Cleaning solvents are not recommended for use in the maintenance of a mechanical ventilation system because they introduce the danger of vapor contamination and fire.",
+    "anchors": [
+      "silica gel is an adsorbent",
+      "sparkproof fans and motors",
+      "at least 18 inches from any combustible material",
+      "danger of vapor contamination and fire"
+    ],
+    "conditions": [
+      "Selecting dehumidifiers for damp storage or servicing mechanical exhaust and ventilation ductwork."
+    ],
+    "required_actions": [
+      "Use sparkproof fans and motors with safe outdoor dispersion whenever exhausting hazardous vapors.",
+      "Construct kitchen-hood exhaust ducts of metal, cement, or asbestos board with >=18 inches clearance from combustibles.",
+      "Seal storage envelopes to hold ~40% RH with silica gel or use refrigeration dehumidifiers when entering air stays >=60 F."
+    ],
+    "forbidden_actions": [
+      "Clean mechanical ventilation fans or ductwork with volatile cleaning solvents.",
+      "Install standard arcing motors in hazardous-vapor exhaust ducts or route kitchen ducts within 18 inches of wood."
+    ],
+    "procedure_steps": [
+      "Verify hazardous-exhaust blowers use sparkproof fans/motors and kitchen ducts keep 18-inch combustible clearance.",
+      "Clean fan rotors, casings, and ducts without flammable solvents, and paint metal surfaces against corrosion.",
+      "Inspect gasketed storage doors and silica-gel or refrigeration dehumidifiers to hold 40% RH."
+    ],
+    "exceptions": [],
+    "terms": [
+      "adsorbent",
+      "absorbent",
+      "silica gel",
+      "sparkproof",
+      "cleaning solvents"
+    ]
+  }
+]

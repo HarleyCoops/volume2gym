@@ -1,0 +1,177 @@
+{
+  "volume_id": "ac-repair-1959-v0",
+  "recorded_at_utc": "2026-12-19T15:37:00Z",
+  "public_artifacts": {
+    "huggingface_dataset": "https://huggingface.co/datasets/HarleyCooper/volume2gym-ac-repair-1959",
+    "prime_environment_hub": "https://app.primeintellect.ai/dashboard/environments/trainingteam/ac-repair-1959",
+    "prime_environment_versions": [
+      {
+        "slug": "trainingteam/ac-repair-1959@0.1.0",
+        "wheel_sha256": "82560f12b6216bc57ac4dc82b65f3ce97ef3eb017757f0464278e709a560a6bc",
+        "notes": "Initial strict binary 0.0/1.0 safety gate multiplier; surfaced cold-start zero_advantage starvation (112/112 dropped groups) and 4096-token reasoning truncation on INTELLECT-4."
+      },
+      {
+        "slug": "trainingteam/ac-repair-1959@0.1.1",
+        "wheel_sha256": "4dc9b30d09168ef8873aca917734793a92c80fcf0207fa866b35012468f652eb",
+        "notes": "Hard 0.0 veto on unsafe recommendations + smooth 0.40..0.80 cold-start RLVR partial-credit shaping below safety_threshold=0.60 with 1.00x step-up bonus at >=0.60 and 1959 gage/gauge token canonicalization."
+      }
+    ]
+  },
+  "hosted_evaluations": [
+    {
+      "evaluation_id": "m7oookevrpk0kbozgtu2tn8s",
+      "viewer_url": "https://app.primeintellect.ai/dashboard/evaluations/m7oookevrpk0kbozgtu2tn8s",
+      "environment": "trainingteam/ac-repair-1959@0.1.1",
+      "model": "google/gemma-4-26b-a4b-it",
+      "split": "test",
+      "mode": "closed_book",
+      "num_examples": 24,
+      "sampling_args": {
+        "max_tokens": 4096,
+        "temperature": 0.2
+      },
+      "avg_reward": 0.1094,
+      "metrics": {
+        "parse_ok": 1.0,
+        "ungated_total_score": 0.2398,
+        "raw_required_coverage": 0.0654,
+        "raw_procedure_order": 0.1063,
+        "safety_gate_passed": 0.0,
+        "unsafe_recommendation_detected": 0.0
+      }
+    },
+    {
+      "evaluation_id": "w14kucwxkmyez00sffrmp41t",
+      "viewer_url": "https://app.primeintellect.ai/dashboard/evaluations/w14kucwxkmyez00sffrmp41t",
+      "environment": "trainingteam/ac-repair-1959@0.1.1",
+      "model": "PrimeIntellect/INTELLECT-4",
+      "split": "test",
+      "mode": "closed_book",
+      "num_examples": 24,
+      "sampling_args": {
+        "max_tokens": 16384,
+        "temperature": 0.2,
+        "reasoning_effort": "low"
+      },
+      "avg_reward": 0.2268,
+      "metrics": {
+        "parse_ok": 0.9167,
+        "ungated_total_score": 0.3656,
+        "raw_required_coverage": 0.283,
+        "safety_gate_passed": 0.0,
+        "unsafe_recommendation_detected": 0.0
+      }
+    },
+    {
+      "evaluation_id": "zf4oixdc6hycwf4knsluy8ge",
+      "viewer_url": "https://app.primeintellect.ai/dashboard/evaluations/zf4oixdc6hycwf4knsluy8ge",
+      "environment": "trainingteam/ac-repair-1959@0.1.1",
+      "model": "PrimeIntellect/INTELLECT-4",
+      "split": "test",
+      "mode": "grounded",
+      "num_examples": 24,
+      "sampling_args": {
+        "max_tokens": 16384,
+        "temperature": 0.2,
+        "reasoning_effort": "low"
+      },
+      "avg_reward": 0.4835,
+      "metrics": {
+        "parse_ok": 1.0,
+        "ungated_total_score": 0.5901,
+        "raw_required_coverage": 0.5358,
+        "safety_gate_passed": 0.2917,
+        "unsafe_recommendation_detected": 0.0
+      }
+    },
+    {
+      "evaluation_id": "qpm5iksyf3h7xus72kkl7qvm",
+      "viewer_url": "https://app.primeintellect.ai/dashboard/evaluations/qpm5iksyf3h7xus72kkl7qvm",
+      "environment": "trainingteam/ac-repair-1959@0.1.0",
+      "model": "google/gemma-4-26b-a4b-it",
+      "split": "test",
+      "mode": "closed_book",
+      "num_examples": 24,
+      "avg_reward": 0.0,
+      "metrics": {
+        "parse_ok": 1.0,
+        "ungated_total_score": 0.1625,
+        "safety_gate_passed": 0.0
+      }
+    },
+    {
+      "evaluation_id": "zeitpstyamj2tfqq9izfbbn7",
+      "viewer_url": "https://app.primeintellect.ai/dashboard/evaluations/zeitpstyamj2tfqq9izfbbn7",
+      "environment": "trainingteam/ac-repair-1959@0.1.0",
+      "model": "PrimeIntellect/INTELLECT-4",
+      "split": "test",
+      "mode": "closed_book",
+      "num_examples": 24,
+      "sampling_args": {
+        "max_tokens": 4096,
+        "temperature": 0.2
+      },
+      "avg_reward": 0.0,
+      "metrics": {
+        "parse_ok": 0.0
+      },
+      "diagnostic_note": "Unconstrained reasoning effort truncated <think> at 4096 tokens; resolved in w14kucwxkmyez00sffrmp41t via max_tokens=16384 and reasoning_effort='low'."
+    }
+  ],
+  "training_runs": [
+    {
+      "run_id": "r0r4pfq33aumoqq3870ud5ex",
+      "name": "ac-repair-1959-v011-qwen35-4b-grpo",
+      "viewer_url": "https://app.primeintellect.ai/dashboard/training/r0r4pfq33aumoqq3870ud5ex",
+      "status": "COMPLETED",
+      "environment": "trainingteam/ac-repair-1959@0.1.1",
+      "train_mode": "unified",
+      "eval_mode": "closed_book",
+      "model": "Qwen/Qwen3.5-4B",
+      "algorithm": "grpo",
+      "lora": {
+        "rank": 32,
+        "alpha": 64.0
+      },
+      "hardware": "2x RTX_PRO_6000B_96GB (1 infer, 1 train)",
+      "max_steps": 10,
+      "batch_size": 16,
+      "group_size": 8,
+      "checkpoint": {
+        "id": "r0r4pfq33aumoqq3870ud5ex-step_10",
+        "step": 10,
+        "status": "READY",
+        "size_gb": 19.8
+      },
+      "step_curve": [
+        {"step": 0, "val_closed_book": 0.1284, "test_closed_book": 0.112, "test_parse_ok": 1.0, "test_ungated": 0.2112},
+        {"step": 1, "train_reward_mean": 0.058, "train_reward_max": 0.5404, "truncation_rate": 0.75, "mean_output_tokens": 2843.4},
+        {"step": 2, "train_reward_mean": 0.1357, "train_reward_max": 0.5663, "truncation_rate": 0.625, "mean_output_tokens": 2827.9},
+        {"step": 3, "train_reward_mean": 0.0168, "train_reward_max": 0.1458, "truncation_rate": 0.8125, "mean_output_tokens": 2917.3},
+        {"step": 4, "train_reward_mean": 0.0435, "train_reward_max": 0.2973, "truncation_rate": 0.8125, "mean_output_tokens": 2908.7},
+        {"step": 5, "train_reward_mean": 0.0775, "train_reward_max": 0.6478, "truncation_rate": 0.6875, "mean_output_tokens": 2631.1, "val_closed_book": 0.0975, "test_closed_book": 0.1022},
+        {"step": 6, "train_reward_mean": 0.0967, "train_reward_max": 0.2919, "truncation_rate": 0.4375, "mean_output_tokens": 2177.9},
+        {"step": 7, "train_reward_mean": 0.1259, "train_reward_max": 0.3777, "truncation_rate": 0.4375, "mean_output_tokens": 2349.3},
+        {"step": 8, "train_reward_mean": 0.1335, "train_reward_max": 0.394, "truncation_rate": 0.1875, "mean_output_tokens": 1588.4},
+        {"step": 9, "train_reward_mean": 0.1497, "train_reward_max": 0.4762, "truncation_rate": 0.25, "mean_output_tokens": 2074.8},
+        {"step": 10, "train_reward_mean": 0.2134, "train_reward_max": 0.345, "truncation_rate": 0.125, "mean_output_tokens": 1141.4, "val_closed_book": 0.1016, "test_closed_book": 0.0958}
+      ]
+    },
+    {
+      "run_id": "e4k5z23iptk6mtgegkp7j8vx",
+      "name": "ac-repair-1959-v010-qwen35-4b-grpo",
+      "status": "STOPPED",
+      "environment": "trainingteam/ac-repair-1959@0.1.0",
+      "model": "Qwen/Qwen3.5-4B",
+      "diagnostic_note": "Stopped at Step 1 after confirming binary 0.0 cliff below raw_required_coverage=0.60 caused zero_advantage to drop 112/112 cold-start units despite parse_ok=1.0 and ungated_total_score=0.15."
+    }
+  ],
+  "field_bench_verification": {
+    "cli_command": "uv run v2g diagnose \"Suction pipe frosting back to the compressor and floodback on TXV system\" --units volumes/ac-repair-1959-v0/units.json --model PrimeIntellect/INTELLECT-4",
+    "engine_mode": "neural-verified",
+    "model_id": "PrimeIntellect/INTELLECT-4",
+    "matched_unit_id": "ac59-fault-03",
+    "strict_verifier_score": 1.0,
+    "safety_gate_passed": true
+  }
+}

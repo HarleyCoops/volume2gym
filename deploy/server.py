@@ -1,8 +1,15 @@
-"""Small dependency-light Source2Agent artifact service.
+"""Dependency-light Source2Agent operational API and Field Repairman Bench UI.
 
-This service deliberately exposes the checked compiler/reference path rather than
-pretending that a symbolic answer key is a trained model. Hosted neural inference
-is a separate Prime Lab integration and must publish its own evidence.
+Exposes:
+- GET  /health
+- GET  /bench                               (interactive 1959 AC & Refrigeration Bench Console)
+- GET  /volumes
+- GET  /volumes/<volume_id>
+- POST /compile
+- POST /reference-eval
+- POST /volumes/<volume_id>/compile
+- POST /volumes/<volume_id>/reference-eval
+- POST /volumes/<volume_id>/diagnose        (cited retrieval + model engine + safety-gate verifier)
 """
 
 from __future__ import annotations
@@ -16,12 +23,29 @@ from pathlib import Path
 from typing import Any
 from urllib.parse import urlparse
 
+from volume2gym.field_tool import (
+    DEFAULT_ENGINE_MODEL,
+    DEFAULT_PRIME_INFERENCE_BASE_URL,
+    diagnose_field_query,
+)
 from volume2gym.models import Split
-from volume2gym.pipeline import compile_build, inspect_build, load_build, validate_build
+from volume2gym.pipeline import (
+    compile_build,
+    inspect_build,
+    load_build,
+    load_canonical_units,
+    validate_build,
+)
 from volume2gym.trainers import SymbolicTrainer, evaluate_policy
 
 REPOSITORY_ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_VOLUME_ROOT = REPOSITORY_ROOT / "volumes"
+
+BENCH_HTML_PATH = Path(__file__).resolve().with_name("bench.html")
+
+
+def _bench_html() -> str:
+    return BENCH_HTML_PATH.read_text(encoding="utf-8")
 
 
 def _jsonable(value: Any) -> Any:
@@ -91,10 +115,7 @@ def _reference_eval(payload: dict[str, Any]) -> dict[str, Any]:
         tasks = load_build(build_path).tasks
         policy = SymbolicTrainer().train(tasks)
         records = evaluate_policy(policy, tasks)
-        scores = [
-            float(record.reward_ledger.total_score or 0.0)
-            for record in records
-        ]
+        scores = [float(record.reward_ledger.total_score or 0.0) for record in records]
         return {
             "product": "Source2Agent",
             "engine": "volume2gym",
@@ -145,10 +166,27 @@ def _available_volumes(*, volume_root: str | Path | None = None) -> list[dict[st
         return []
     descriptors: list[dict[str, Any]] = []
     for descriptor_path in sorted(root.glob("*/volume.json")):
-        descriptors.append(
-            _load_volume_descriptor(descriptor_path.parent.name, volume_root=root)
-        )
+        descriptors.append(_load_volume_descriptor(descriptor_path.parent.name, volume_root=root))
     return descriptors
+
+
+def _resolve_named_corpus_kwargs(
+    volume_id: str,
+    descriptor: dict[str, Any],
+    volume_dir: Path,
+) -> dict[str, Any]:
+    corpus = descriptor.get("corpus") or {}
+    if "units_path" in corpus:
+        units_path = (volume_dir / str(corpus["units_path"])).resolve()
+        if units_path.parent != volume_dir or not units_path.is_file():
+            raise ValueError(f"invalid units_path for volume {volume_id}")
+        return {"canonical_units_path": units_path}
+    if "rules_path" in corpus:
+        rules_path = (volume_dir / str(corpus["rules_path"])).resolve()
+        if rules_path.parent != volume_dir or not rules_path.is_file():
+            raise ValueError(f"invalid rules_path for volume {volume_id}")
+        return {"railroad_rules_path": rules_path}
+    raise ValueError(f"volume {volume_id} corpus must define units_path or rules_path")
 
 
 def _compile_named_volume(
@@ -158,20 +196,18 @@ def _compile_named_volume(
 ) -> dict[str, Any]:
     descriptor = _load_volume_descriptor(volume_id, volume_root=volume_root)
     volume_dir = _safe_volume_dir(volume_id, volume_root=volume_root)
-    rules_path = (volume_dir / str(descriptor["corpus"]["rules_path"])).resolve()
-    if rules_path.parent != volume_dir or not rules_path.is_file():
-        raise ValueError(f"invalid rules_path for volume {volume_id}")
+    source_kwargs = _resolve_named_corpus_kwargs(volume_id, descriptor, volume_dir)
     build_config = descriptor["build"]
     with tempfile.TemporaryDirectory(prefix=f"source2agent-{volume_id}-") as work:
         build_path = Path(work) / "build"
         compile_build(
             volume_id=volume_id,
             output_dir=build_path,
-            railroad_rules_path=rules_path,
             document_id=str(descriptor["document"]["document_id"]),
             seed=int(build_config["seed"]),
             group_by=str(build_config["group_by"]),
             source_revision=str(descriptor["document"]["source_revision"]),
+            **source_kwargs,
         )
         validated = validate_build(build_path)
         inspected = inspect_build(build_path)
@@ -192,18 +228,18 @@ def _reference_eval_named_volume(
 ) -> dict[str, Any]:
     descriptor = _load_volume_descriptor(volume_id, volume_root=volume_root)
     volume_dir = _safe_volume_dir(volume_id, volume_root=volume_root)
-    rules_path = (volume_dir / str(descriptor["corpus"]["rules_path"])).resolve()
+    source_kwargs = _resolve_named_corpus_kwargs(volume_id, descriptor, volume_dir)
     build_config = descriptor["build"]
     with tempfile.TemporaryDirectory(prefix=f"source2agent-eval-{volume_id}-") as work:
         build_path = Path(work) / "build"
         compile_build(
             volume_id=volume_id,
             output_dir=build_path,
-            railroad_rules_path=rules_path,
             document_id=str(descriptor["document"]["document_id"]),
             seed=int(build_config["seed"]),
             group_by=str(build_config["group_by"]),
             source_revision=str(descriptor["document"]["source_revision"]),
+            **source_kwargs,
         )
         tasks = tuple(task for task in load_build(build_path).tasks if task.split is Split.TEST)
         policy = SymbolicTrainer().train(tasks)
@@ -222,8 +258,39 @@ def _reference_eval_named_volume(
         }
 
 
+def _diagnose_named_volume(
+    volume_id: str,
+    payload: dict[str, Any],
+    *,
+    volume_root: str | Path | None = None,
+) -> dict[str, Any]:
+    descriptor = _load_volume_descriptor(volume_id, volume_root=volume_root)
+    volume_dir = _safe_volume_dir(volume_id, volume_root=volume_root)
+    corpus = descriptor.get("corpus") or {}
+    if "units_path" not in corpus:
+        raise ValueError(f"volume {volume_id} does not expose canonical units_path for /diagnose")
+    units_path = (volume_dir / str(corpus["units_path"])).resolve()
+    if units_path.parent != volume_dir or not units_path.is_file():
+        raise ValueError(f"invalid units_path for volume {volume_id}")
+
+    units = load_canonical_units(units_path)
+    diagnosis = diagnose_field_query(
+        str(payload.get("query") or ""),
+        units=units,
+        offline=bool(payload.get("offline", False)),
+        model=str(payload.get("model") or DEFAULT_ENGINE_MODEL),
+        api_base_url=str(payload.get("api_base_url") or DEFAULT_PRIME_INFERENCE_BASE_URL),
+    )
+    return {
+        "product": "Source2Agent",
+        "engine": "volume2gym",
+        "volume_id": volume_id,
+        **diagnosis.to_dict(),
+    }
+
+
 class Handler(BaseHTTPRequestHandler):
-    server_version = "Source2Agent/0.1"
+    server_version = "Source2Agent/0.2"
 
     def _send(self, status: int, payload: dict[str, Any]) -> None:
         body = json.dumps(payload, ensure_ascii=False, indent=2).encode("utf-8")
@@ -233,10 +300,21 @@ class Handler(BaseHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(body)
 
-    def do_GET(self) -> None:  # noqa: N802
+    def _send_html(self, status: int, html: str) -> None:
+        body = html.encode("utf-8")
+        self.send_response(status)
+        self.send_header("Content-Type", "text/html; charset=utf-8")
+        self.send_header("Content-Length", str(len(body)))
+        self.end_headers()
+        self.wfile.write(body)
+
+    def do_GET(self) -> None:
         path = urlparse(self.path).path
         if path == "/health":
             self._send(200, {"status": "healthy", "product": "Source2Agent"})
+            return
+        if path in {"/", "/bench"}:
+            self._send_html(200, _bench_html())
             return
         if path == "/volumes":
             volumes = _available_volumes()
@@ -257,10 +335,10 @@ class Handler(BaseHTTPRequestHandler):
             return
         self._send(404, {"error": "not found"})
 
-    def do_POST(self) -> None:  # noqa: N802
+    def do_POST(self) -> None:
         path = urlparse(self.path).path
         named_match = re.fullmatch(
-            r"/volumes/([a-z0-9_-]+)/(compile|reference-eval)", path
+            r"/volumes/([a-z0-9_-]+)/(compile|reference-eval|diagnose)", path
         )
         if path not in {"/compile", "/reference-eval"} and named_match is None:
             self._send(404, {"error": "not found"})
@@ -272,11 +350,12 @@ class Handler(BaseHTTPRequestHandler):
                 raise ValueError("request body must be a JSON object")
             if named_match:
                 volume_id, operation = named_match.groups()
-                result = (
-                    _compile_named_volume(volume_id)
-                    if operation == "compile"
-                    else _reference_eval_named_volume(volume_id)
-                )
+                if operation == "compile":
+                    result = _compile_named_volume(volume_id)
+                elif operation == "reference-eval":
+                    result = _reference_eval_named_volume(volume_id)
+                else:
+                    result = _diagnose_named_volume(volume_id, payload)
             else:
                 result = _compile(payload) if path == "/compile" else _reference_eval(payload)
             self._send(200, result)
@@ -290,7 +369,10 @@ class Handler(BaseHTTPRequestHandler):
 def main() -> None:
     port = int(os.environ.get("PORT", "8000"))
     server = ThreadingHTTPServer(("0.0.0.0", port), Handler)
-    print(f"Source2Agent listening on :{port}", flush=True)
+    print(
+        f"Source2Agent listening on :{port} (Field Bench UI at http://127.0.0.1:{port}/bench)",
+        flush=True,
+    )
     server.serve_forever()
 
 

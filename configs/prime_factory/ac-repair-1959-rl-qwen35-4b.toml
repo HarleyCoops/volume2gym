@@ -1,0 +1,96 @@
+# Prime Intellect Model Factory — Hyper-Specific 1959 Air Conditioning Repair GRPO LoRA
+# Compact 4B edge model (deployable via Prime Inference or quantized to GGUF for Substrate-Pi5 / van laptop)
+# Operated and monitored by Prime Agent (PrimeIntellect/INTELLECT-4 RLM Continual Harness).
+#
+# Validate:
+#   prime --plain train validate configs/prime_factory/ac-repair-1959-rl-qwen35-4b.toml
+# Launch:
+#   prime --plain train configs/prime_factory/ac-repair-1959-rl-qwen35-4b.toml --yes --output json
+
+mode = "rl"
+name = "ac-repair-1959-v011-qwen35-4b-grpo"
+gpu_type = "RTX_PRO_6000B_96GB"
+seq_len = 8192
+max_steps = 10
+
+[model]
+name = "Qwen/Qwen3.5-4B"
+
+[deployment]
+type = "single_node"
+num_infer_gpus = 1
+num_train_gpus = 1
+
+[ckpt]
+interval = 10
+keep_last = 1
+
+[trainer.model.lora]
+rank = 32
+alpha = 64.0
+dropout = 0.0
+
+[trainer.optim]
+lr = 2e-5
+weight_decay = 0.0
+
+[inference.vllm]
+enable_lora = true
+max_model_len = 8192
+enable_prefix_caching = true
+gpu_memory_utilization = 0.85
+
+[orchestrator]
+batch_size = 16
+max_staleness = 4
+
+[orchestrator.concurrency]
+max_inflight = 32
+
+[orchestrator.train]
+group_size = 8
+
+[orchestrator.train.algo]
+type = "grpo"
+
+[orchestrator.train.select]
+seed = 20261219
+shuffle = true
+
+[orchestrator.train.sampling]
+max_completion_tokens = 3072
+temperature = 0.8
+top_p = 0.95
+
+[[orchestrator.train.source]]
+name = "ac-repair-1959-unified-train"
+env.taskset.id = "trainingteam/ac-repair-1959@0.1.1"
+env.taskset.mode = "unified"
+env.taskset.split = "train"
+env.agent.harness.id = "null"
+env.agent.runtime.type = "subprocess"
+env.agent.scoring.skip.truncated = 0.0
+
+[orchestrator.train.source.curriculum.gates.zero_advantage]
+type = "advantage_range"
+
+[orchestrator.eval]
+interval = 5
+
+[[orchestrator.eval.source]]
+name = "ac-repair-1959-closed-book-val"
+env.taskset.id = "trainingteam/ac-repair-1959@0.1.1"
+env.taskset.mode = "closed_book"
+env.taskset.split = "val"
+env.agent.harness.id = "null"
+env.agent.runtime.type = "subprocess"
+group_size = 1
+
+[[orchestrator.eval.source]]
+name = "ac-repair-1959-closed-book-test"
+env.taskset.id = "trainingteam/ac-repair-1959@0.1.1"
+env.taskset.mode = "closed_book"
+env.taskset.split = "test"
+env.agent.harness.id = "null"
+env.agent.runtime.type = "subprocess"
+group_size = 1
