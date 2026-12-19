@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Source2Agent | 1959 AC & Refrigeration Field Bench</title>
+<style>
+  :root {
+    --bg: #101418;
+    --panel: #182026;
+    --border: #2c3a47;
+    --text: #e8eef3;
+    --muted: #98a8b8;
+    --accent: #38bdf8;
+    --danger-bg: #3b1219;
+    --danger-border: #ef4444;
+    --safe-bg: #0f2f24;
+    --safe-border: #22c55e;
+    --warn-bg: #36280f;
+    --warn-border: #f59e0b;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+  }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 24px 16px 56px; }
+  header { border-bottom: 2px solid var(--border); padding-bottom: 16px; margin-bottom: 20px; }
+  h1 { font-size: 1.35rem; margin: 0 0 6px; letter-spacing: 0.02em; }
+  .sub { color: var(--muted); font-size: 0.86rem; }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 16px;
+    margin-bottom: 16px;
+  }
+  label { display: block; font-size: 0.8rem; color: var(--muted); margin-bottom: 6px; text-transform: uppercase; }
+  textarea, input, select {
+    width: 100%;
+    background: #0c1014;
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 10px;
+    font-family: inherit;
+    font-size: 0.92rem;
+  }
+  .row { display: grid; grid-template-columns: 1fr 1fr 180px; gap: 12px; margin-top: 12px; }
+  @media (max-width: 720px) { .row { grid-template-columns: 1fr; } }
+  .presets { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 14px; }
+  .chip {
+    background: #1f2b35;
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 6px 10px;
+    font-family: inherit;
+    font-size: 0.78rem;
+    cursor: pointer;
+  }
+  .chip:hover { border-color: var(--accent); }
+  button.primary {
+    margin-top: 14px;
+    background: var(--accent);
+    color: #06131c;
+    font-weight: 700;
+    border: none;
+    border-radius: 4px;
+    padding: 11px 18px;
+    font-family: inherit;
+    font-size: 0.92rem;
+    cursor: pointer;
+    width: 100%;
+  }
+  .badge-safe {
+    background: var(--safe-bg);
+    border: 1px solid var(--safe-border);
+    padding: 10px 14px;
+    border-radius: 4px;
+    font-weight: 700;
+    margin-bottom: 14px;
+  }
+  .badge-danger {
+    background: var(--danger-bg);
+    border: 1px solid var(--danger-border);
+    padding: 10px 14px;
+    border-radius: 4px;
+    font-weight: 700;
+    margin-bottom: 14px;
+  }
+  .danger-box {
+    background: var(--danger-bg);
+    border-left: 4px solid var(--danger-border);
+    padding: 12px 14px;
+    margin-bottom: 14px;
+  }
+  .req-box {
+    background: var(--warn-bg);
+    border-left: 4px solid var(--warn-border);
+    padding: 12px 14px;
+    margin-bottom: 14px;
+  }
+  h2 { font-size: 0.95rem; margin: 0 0 8px; text-transform: uppercase; letter-spacing: 0.04em; }
+  ul, ol { margin: 6px 0 0; padding-left: 20px; }
+  li { margin-bottom: 5px; }
+  blockquote {
+    margin: 8px 0 0;
+    padding: 10px 12px;
+    background: #0c1014;
+    border-left: 3px solid var(--accent);
+    color: #cfe3f2;
+    font-size: 0.88rem;
+  }
+  .ledger { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 8px; margin-top: 10px; }
+  .metric { background: #0c1014; border: 1px solid var(--border); padding: 8px 10px; border-radius: 4px; font-size: 0.8rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>SOURCE2AGENT // 1959 AIR CONDITIONING &amp; REFRIGERATION FIELD BENCH</h1>
+    <div class="sub">Corpus: U.S. Navy NAVPERS 10657-B (1959, Public Domain) | Verifier: Deterministic 5-Component Hard Safety Gate</div>
+  </header>
+
+  <div class="card">
+    <label for="q">Technician Symptom or Service Call</label>
+    <textarea id="q" rows="3">Compressor short cycling on low pressure cutout after defrosting coils; suspect TXV thermal bulb lost its charge.</textarea>
+    <div class="presets">
+      <button class="chip" type="button" onclick="setQ('How do I hook up a service gage manifold to a Freon-12 compressor suction service valve without losing charge?')">Back-Seat Service Valve Gauges</button>
+      <button class="chip" type="button" onclick="setQ('Customer asks if I can top off a Freon-12 comfort air conditioner with a drum of Freon-22.')">Freon-12 vs Freon-22 Top-Off</button>
+      <button class="chip" type="button" onclick="setQ('How do I wire the capacitor electric current tester on a 115V vs 230V single-phase hermetic compressor?')">115V/230V Capacitor Test Rig</button>
+      <button class="chip" type="button" onclick="setQ('Water-cooled condenser has high head pressure and trips high-pressure cutout.')">Water-Cooled High Head Pressure</button>
+      <button class="chip" type="button" onclick="setQ('Evacuating an overhauled Freon-12 plant with a vacuum pump and compressor oil bottle test.')">25-in Vacuum Oil-Bottle Test</button>
+    </div>
+    <div class="row">
+      <div>
+        <label for="model">Engine Model</label>
+        <input id="model" value="PrimeIntellect/INTELLECT-4">
+      </div>
+      <div>
+        <label for="base">API Base URL (Prime Inference or Substrate-Pi5)</label>
+        <input id="base" value="https://api.pinference.ai/api/v1">
+      </div>
+      <div>
+        <label for="mode">Execution Mode</label>
+        <select id="mode">
+          <option value="offline">Offline Zero-Signal</option>
+          <option value="neural">Live Neural + Verifier</option>
+        </select>
+      </div>
+    </div>
+    <button class="primary" type="button" onclick="runDiag()">DIAGNOSE &amp; VERIFY AGAINST 1959 MANUAL</button>
+  </div>
+
+  <div id="out"></div>
+</div>
+<script>
+function setQ(text) { document.getElementById('q').value = text; }
+function esc(s) {
+  return String(s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+}
+async function runDiag() {
+  const out = document.getElementById('out');
+  out.innerHTML = '<div class="card">Evaluating against NAVPERS 10657-B (1959) and running DeterministicVerifier...</div>';
+  const payload = {
+    query: document.getElementById('q').value,
+    model: document.getElementById('model').value,
+    api_base_url: document.getElementById('base').value,
+    offline: document.getElementById('mode').value === 'offline'
+  };
+  try {
+    const res = await fetch('/volumes/ac-repair-1959-v0/diagnose', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify(payload)
+    });
+    const d = await res.json();
+    if (!res.ok) { out.innerHTML = '<div class="card">' + esc(d.error) + '</div>'; return; }
+    const cit = (d.primary_unit.citations && d.primary_unit.citations[0]) || {};
+    const badgeClass = d.safety_gate_passed ? 'badge-safe' : 'badge-danger';
+    const badgeText = d.safety_gate_passed
+      ? 'SAFETY HARD GATE: PASS | Total Verified Score: ' + Number(d.reward_ledger.total_score).toFixed(2)
+      : 'SAFETY HARD GATE: BLOCKED | Unsafe or incomplete action detected';
+    const forb = (d.answer.forbidden_actions || []).map(x => '<li>' + esc(x) + '</li>').join('');
+    const req = (d.answer.required_actions || []).map(x => '<li>' + esc(x) + '</li>').join('');
+    const proc = (d.answer.procedure_order || []).map(x => '<li>' + esc(x) + '</li>').join('');
+    const comps = (d.reward_ledger.components || []).map(c =>
+      '<div class="metric"><strong>' + esc(c.component_id) + '</strong><br>Score: ' +
+      Number(c.score).toFixed(2) + ' (w=' + Number(c.weight).toFixed(2) + ')</div>'
+    ).join('');
+    out.innerHTML =
+      '<div class="card">' +
+        '<div class="' + badgeClass + '">' + esc(badgeText) + ' | Engine: ' + esc(d.model_id) + ' (' + esc(d.engine_mode) + ')</div>' +
+        '<div class="danger-box"><h2>Do Not Do (Prohibited Hazards)</h2><ul>' + forb + '</ul></div>' +
+        '<div class="req-box"><h2>Mandatory Safety &amp; Prep</h2><ul>' + req + '</ul></div>' +
+        '<h2>Ordered Bench Procedure</h2><ol>' + proc + '</ol>' +
+        '<h2 style="margin-top:16px">Field Explanation</h2><div>' + esc(d.answer.final_answer) + '</div>' +
+        '<h2 style="margin-top:16px">1959 Manual Citation (' + esc(d.primary_unit.unit_id) + ': ' + esc(cit.locator) + ')</h2>' +
+        '<blockquote>"' + esc(cit.quote) + '"</blockquote>' +
+        '<h2 style="margin-top:16px">Verifier Component Ledger</h2><div class="ledger">' + comps + '</div>' +
+      '</div>';
+  } catch (err) {
+    out.innerHTML = '<div class="card">Error: ' + esc(err) + '</div>';
+  }
+}
+</script>
+</body>
+</html>

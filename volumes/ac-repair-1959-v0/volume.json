@@ -1,0 +1,72 @@
+{
+  "schema_version": "0.1",
+  "volume_id": "ac-repair-1959-v0",
+  "status": "operational-public-domain-v0",
+  "document": {
+    "document_id": "navpers-10657b-1959",
+    "title": "Utilities Man 1 & C, NAVPERS 10657-B (1959) — Chapters 4 & 5: Refrigeration and Air Conditioning",
+    "publisher": "U.S. Navy Bureau of Naval Personnel / U.S. Government Printing Office",
+    "publication_year": 1959,
+    "source_uri": "https://archive.org/details/UtilitiesMan1andC10657B",
+    "source_excerpt_path": "source_excerpt_navpers_10657b_1959.txt",
+    "source_excerpt_sha256": "0f2b5363f28dff4a91666399729c81114abb3a1111644ca0211fb747ccdb822e",
+    "source_revision": "5c670e2112db7d083d28132dc296d8c15110ad292c405dee824b1d60dc14f9ef",
+    "source_sha256": "5c670e2112db7d083d28132dc296d8c15110ad292c405dee824b1d60dc14f9ef",
+    "source_pdf_sha1": "d97c97f9cf77e6099f0e8a770bc236484e197387",
+    "chapter_pages": "97-192, 383-386",
+    "rights_status": "cleared",
+    "license": "Public Domain (17 U.S.C. 105)",
+    "redistribution_cleared": true
+  },
+  "corpus": {
+    "units_path": "units.json",
+    "units_sha256": "4c14a55fd57f0f63e0db0370f90233f153113f276c2928dfa1e23b71e22c6dcf",
+    "extraction_report_path": "extraction-report.json",
+    "extraction_report_sha256": "7f7f0fdbba3c7ace4945daef774bec26db3766a7dc82786b7c527cb6a17aebc9",
+    "knowledge_unit_count": 40,
+    "semantic_family_count": 10,
+    "review_status": "reviewed"
+  },
+  "build": {
+    "build_id": "ac-repair-1959-v0-eaee158d296fc641",
+    "compiler_version": "volume2gym.template.v1",
+    "seed": 1959,
+    "group_by": "rule_family",
+    "task_count": 240,
+    "task_family_count": 6,
+    "split_counts": {
+      "train": 192,
+      "dev": 24,
+      "test": 24
+    },
+    "manifest_sha256": "c56486c0e093c55d26494678439b0a28d557472156bed6664572a87b96f6bb66",
+    "task_artifact_sha256": "128b841acc48fb69c7521ded5cff8dcbdadc46bfb970c70de21c52df9327f90a",
+    "train_sft_sha256": "53d3c031906c6f1b4fca71cb8b13de978d4069964208a0cd3f54a26a88d558d3",
+    "train_grpo_sha256": "319043928a854cc5014b6a71ad4dfea4ce8dd241a0576911634c07546148983f"
+  },
+  "verification": {
+    "build_valid": true,
+    "split_leakage_valid": true,
+    "reference_type": "symbolic-answer-key",
+    "reference_eval_split": "test",
+    "reference_eval_task_count": 24,
+    "reference_eval_mean_total_score": 1.0,
+    "neural_model": false,
+    "evaluation_sha256": "6952ed5426e37a0a046d4e2187e6d1d65b51acfd87848042abe0d834730f65f4"
+  },
+  "deployment": {
+    "descriptor_endpoint": "/volumes/ac-repair-1959-v0",
+    "compile_endpoint": "/volumes/ac-repair-1959-v0/compile",
+    "reference_eval_endpoint": "/volumes/ac-repair-1959-v0/reference-eval",
+    "diagnose_endpoint": "/volumes/ac-repair-1959-v0/diagnose",
+    "bench_ui_endpoint": "/bench",
+    "prime_environment": "trainingteam/ac-repair-1959",
+    "huggingface_dataset": "HarleyCooper/volume2gym-ac-repair-1959",
+    "container_image": "ghcr.io/harleycoops/volume2gym"
+  },
+  "limitations": [
+    "Preserves 1959 service procedures for legacy reciprocating, rotary, TXV/AEV, and Freon-12/22 systems.",
+    "Modern EPA Section 608 / CSA refrigerant-recovery statutes prohibit atmospheric venting or open-air purging of CFCs/HCFCs.",
+    "Symbolic reference evaluation verifies compiler and verifier reconciliation; neural RLVR benchmarks are reported separately in Prime Model Factory run records."
+  ]
+}

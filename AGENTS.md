@@ -6,16 +6,21 @@ This repository is being rebranded from **Volume2Gym** to **Source2Agent**.
 
 Source2Agent compiles an authoritative source into a reproducible, source-grounded agent environment:
 
-```
-source volume → cited knowledge units → taskset → verifier → holdouts
-             → trainer export → model evaluation → failure ledger → deployment
+```mermaid
+flowchart LR
+    A["Source volume"] --> B["Cited knowledge units"]
+    B --> C["Taskset + holdouts"]
+    C --> D["Verifier + reward ledger"]
+    D --> E["Prime Model Factory (verifiers.v1 + GRPO)"]
+    E --> F["Prime Agent (INTELLECT-4) failure loop"]
+    F --> G["Deployed field bench"]
 ```
 
 The Python package remains `volume2gym` during the compatibility phase. Do not rename the import package, module paths, or existing `v2g` command unless a migration test and compatibility alias are added first.
 
 ## Prime Agent operating rules
 
-1. Read this file and the relevant files under `docs/` before editing.
+1. Read this file and the relevant files under `docs/` (`docs/prime-model-factory-runbook.md` and `docs/prime-agent-runbook.md`) before editing.
 2. Work in a branch. Do not push directly to `main`.
 3. Start with the smallest executable vertical slice.
 4. Run `bash scripts/prime-agent-gate.sh` after every material change.

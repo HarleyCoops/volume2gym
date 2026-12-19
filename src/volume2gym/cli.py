@@ -12,8 +12,21 @@ from typing import Any
 
 from .artifacts import ArtifactStore, sha256_file
 from .exporters import write_grpo_jsonl, write_sft_jsonl
+from .field_tool import (
+    DEFAULT_ENGINE_MODEL,
+    DEFAULT_PRIME_INFERENCE_BASE_URL,
+    diagnose_field_query,
+    format_field_card,
+    load_ac_1959_units,
+)
 from .models import Split, Task
-from .pipeline import compile_build, inspect_build, load_build, validate_build
+from .pipeline import (
+    compile_build,
+    inspect_build,
+    load_build,
+    load_canonical_units,
+    validate_build,
+)
 from .trainers import SymbolicTrainer, evaluate_policy
 
 
@@ -91,6 +104,39 @@ def build_parser() -> argparse.ArgumentParser:
         choices=("train", "dev", "test", "all"),
         default="all",
     )
+
+    diagnose_parser = subcommands.add_parser(
+        "diagnose",
+        help="run the field-technician 1959 AC & refrigeration bench assistant",
+    )
+    diagnose_parser.add_argument("query", help="symptom or service procedure question")
+    diagnose_parser.add_argument(
+        "--units",
+        type=Path,
+        default=None,
+        help="custom canonical KnowledgeUnit JSON/JSONL (defaults to ac-repair-1959-v0)",
+    )
+    diagnose_parser.add_argument(
+        "--offline",
+        action="store_true",
+        help="force zero-network deterministic manual card mode",
+    )
+    diagnose_parser.add_argument(
+        "--model",
+        default=DEFAULT_ENGINE_MODEL,
+        help=f"OpenAI-compatible engine model (default: {DEFAULT_ENGINE_MODEL})",
+    )
+    diagnose_parser.add_argument(
+        "--api-base-url",
+        default=DEFAULT_PRIME_INFERENCE_BASE_URL,
+        help="OpenAI-compatible API base URL (Prime Inference or local Substrate-Pi5 llama.cpp)",
+    )
+    diagnose_parser.add_argument(
+        "--format",
+        choices=("card", "json"),
+        default="card",
+        help="render human-readable bench card or machine-readable JSON",
+    )
     return parser
 
 
@@ -157,6 +203,23 @@ def main(argv: Sequence[str] | None = None) -> int:
                     summary_ref.model_dump(mode="json"),
                 ],
             }
+        elif arguments.command == "diagnose":
+            units = (
+                load_canonical_units(arguments.units)
+                if arguments.units is not None
+                else load_ac_1959_units()
+            )
+            diagnosis = diagnose_field_query(
+                arguments.query,
+                units=units,
+                offline=bool(arguments.offline),
+                model=str(arguments.model),
+                api_base_url=str(arguments.api_base_url),
+            )
+            if arguments.format == "card":
+                print(format_field_card(diagnosis))
+                return 0
+            result = diagnosis.to_dict()
         else:  # pragma: no cover - argparse protects the dispatch table
             parser.error(f"unknown command: {arguments.command}")
             return 2
@@ -189,8 +252,7 @@ def _component_means(records: Sequence[Any]) -> dict[str, float]:
         for component in record.reward_ledger.components:
             values[component.component_id].append(component.score)
     return {
-        component_id: sum(scores) / len(scores)
-        for component_id, scores in sorted(values.items())
+        component_id: sum(scores) / len(scores) for component_id, scores in sorted(values.items())
     }
 
 

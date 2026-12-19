@@ -1,0 +1,36 @@
+{
+  "volume_id": "ac-repair-1959-v0",
+  "document_id": "navpers-10657b-1959",
+  "title": "Utilities Man 1 & C, NAVPERS 10657-B (1959) - Chapters 4 & 5: Refrigeration and Air Conditioning",
+  "source_uri": "https://archive.org/details/UtilitiesMan1andC10657B",
+  "full_djvu_txt_sha256": "5c670e2112db7d083d28132dc296d8c15110ad292c405dee824b1d60dc14f9ef",
+  "full_pdf_sha1": "d97c97f9cf77e6099f0e8a770bc236484e197387",
+  "knowledge_unit_count": 40,
+  "compiled_task_count_expected": 240,
+  "task_families_per_unit": 6,
+  "semantic_family_count": 10,
+  "family_counts": {
+    "ac-overhaul-electrical-and-ventilation": 4,
+    "compressor-fault-and-oil-troubleshooting": 4,
+    "compressors-and-relief": 4,
+    "condenser-head-and-suction-troubleshooting": 4,
+    "evacuation-gauges-and-charging": 4,
+    "expansion-and-metering-controls": 4,
+    "leak-detection-and-startup": 4,
+    "pressure-switches-and-defrost": 4,
+    "psychrometrics-and-ac-plants": 4,
+    "refrigerant-chemistry-and-hazards": 4
+  },
+  "kind_counts": {
+    "concept": 3,
+    "procedure": 24,
+    "rule": 13
+  },
+  "verified_verbatim_anchors": 125,
+  "rights_status": "cleared",
+  "redistribution_cleared": true,
+  "review_status": "reviewed",
+  "excerpt_path": "source_excerpt_navpers_10657b_1959.txt",
+  "excerpt_sha256": "0f2b5363f28dff4a91666399729c81114abb3a1111644ca0211fb747ccdb822e",
+  "units_sha256": "4c14a55fd57f0f63e0db0370f90233f153113f276c2928dfa1e23b71e22c6dcf"
+}
