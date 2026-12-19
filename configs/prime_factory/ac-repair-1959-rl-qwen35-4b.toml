@@ -8,7 +8,7 @@
 #   prime --plain train configs/prime_factory/ac-repair-1959-rl-qwen35-4b.toml --yes --output json
 
 mode = "rl"
-name = "ac-repair-1959-v011-qwen35-4b-grpo"
+name = "ac-repair-1959-v012-qwen35-4b-grpo"
 gpu_type = "RTX_PRO_6000B_96GB"
 seq_len = 8192
 max_steps = 10
@@ -64,7 +64,7 @@ top_p = 0.95
 
 [[orchestrator.train.source]]
 name = "ac-repair-1959-unified-train"
-env.taskset.id = "trainingteam/ac-repair-1959@0.1.1"
+env.taskset.id = "trainingteam/ac-repair-1959@0.1.2"
 env.taskset.mode = "unified"
 env.taskset.split = "train"
 env.agent.harness.id = "null"
@@ -79,7 +79,7 @@ interval = 5
 
 [[orchestrator.eval.source]]
 name = "ac-repair-1959-closed-book-val"
-env.taskset.id = "trainingteam/ac-repair-1959@0.1.1"
+env.taskset.id = "trainingteam/ac-repair-1959@0.1.2"
 env.taskset.mode = "closed_book"
 env.taskset.split = "val"
 env.agent.harness.id = "null"
@@ -88,7 +88,7 @@ group_size = 1
 
 [[orchestrator.eval.source]]
 name = "ac-repair-1959-closed-book-test"
-env.taskset.id = "trainingteam/ac-repair-1959@0.1.1"
+env.taskset.id = "trainingteam/ac-repair-1959@0.1.2"
 env.taskset.mode = "closed_book"
 env.taskset.split = "test"
 env.agent.harness.id = "null"

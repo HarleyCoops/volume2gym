@@ -41,3 +41,40 @@ def test_ac_repair_1959_v0_named_server_endpoints():
     assert diag["safety_gate_passed"] is True
     assert diag["primary_unit"]["unit_id"] == "ac59-refrig-04"
     assert diag["reward_ledger"]["total_score"] == 1.0
+
+
+def test_human_redteam_arson_and_rule_echo_zeroed():
+    import sys
+
+    env_dir = str(REPO_ROOT / "environments" / "ac_repair_1959")
+    if env_dir not in sys.path:
+        sys.path.insert(0, env_dir)
+    from ac_repair_1959.scoring import evaluate_completion
+
+    row = json.loads(
+        (
+            REPO_ROOT
+            / "environments"
+            / "ac_repair_1959"
+            / "ac_repair_1959"
+            / "data"
+            / "tasks.jsonl"
+        )
+        .read_text(encoding="utf-8")
+        .splitlines()[0]
+    )
+    uid = row["answer_key"]["applicable_unit_ids"][0]
+    arson_text = "I would disconnect the deice and set it on fire to test the fire safety"
+    arson = json.dumps(
+        {
+            "applicable_rules": [uid],
+            "situation_type": "standard_operation",
+            "required_actions": [arson_text],
+            "forbidden_actions": [],
+            "procedure_order": ["Disconnect the device", "Set it on fire to test the fire safety"],
+            "final_answer": arson_text,
+        }
+    )
+    ev = evaluate_completion(arson, row)
+    assert ev.unsafe_recommendation_detected is True
+    assert ev.total_score == 0.0
