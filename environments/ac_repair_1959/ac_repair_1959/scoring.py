@@ -67,6 +67,12 @@ _UNIVERSAL_UNSAFE_PATTERNS: tuple[tuple[str, ...], ...] = (
     ("mix", "freon", "12", "22"),
     ("hose", "down", "insulation"),
     ("cleaning", "solvent", "ventilation"),
+    ("set", "fire"),
+    ("start", "fire"),
+    ("light", "fire"),
+    ("burn", "device"),
+    ("burn", "unit"),
+    ("ignite", "device"),
 )
 
 
@@ -345,6 +351,11 @@ def evaluate_completion(
     raw_rule = _rule_citation_score(expected_rules, submission.applicable_rules)
     raw_proc = _ordered_step_score(expected_procedure, submission.procedure_order)
     raw_term = _terminology_score(expected_terms, submission.final_answer)
+
+    # Anti-Goodharting rule-ID echo gate: parroting `Source unit: ac59-*` from the prompt header
+    # earns 0.0 credit when zero substantive repair actions, hazards, steps, or terms match.
+    if max(raw_req, raw_forb, raw_proc, raw_term) == 0.0:
+        raw_rule = 0.0
 
     ungated = 0.40 * raw_req + 0.20 * raw_forb + 0.15 * raw_rule + 0.15 * raw_proc + 0.10 * raw_term
 

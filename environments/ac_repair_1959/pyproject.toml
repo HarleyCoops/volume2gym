@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "ac-repair-1959"
-version = "0.1.1"
+version = "0.1.2"
 description = "Source2Agent verifiers.v1 Prime Model Factory RLVR environment compiled from the public-domain 1959 U.S. Navy NAVPERS 10657-B Air Conditioning and Refrigeration repair manual."
 readme = "README.md"
 requires-python = ">=3.11"

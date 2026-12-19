@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from typing import TYPE_CHECKING
 
-__version__ = "0.1.1"
+__version__ = "0.1.2"
 
 # Canonical verifiers.v1 single-Taskset export required by prime-rl hosted eval and RL runners.
 __all__ = ["ACRepair1959Taskset"]
