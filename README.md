@@ -27,6 +27,21 @@ Source2Agent ships as the compatible `volume2gym` Python package (`v2g`, `source
 
 ## Public Experiment: The 1959 Air Conditioning & Refrigeration Repairman
 
+<table>
+  <tr>
+    <td width="34%" align="center" valign="top">
+      <img src="docs/assets/ac-repair-1959/cover-navpers-10657b-1959.jpg" alt="Original 1959 NAVPERS 10657-B Utilities Man 1 and Chief Manual Cover" width="100%" />
+      <br />
+      <sub><b>Archival Source Plate (1959)</b>: <i>Utilities Man 1 &amp; Chief</i>, NAVPERS 10657-B, U.S. Navy Bureau of Naval Personnel (Public Domain, 17 U.S.C. 105).</sub>
+    </td>
+    <td width="66%" align="center" valign="top">
+      <img src="docs/assets/ac-repair-1959/fig-5-8-window-ac-cutaway-p182.jpg" alt="Figure 5-8 Critical maintenance points in a 1959 window-mounted air conditioning unit" width="100%" />
+      <br />
+      <sub><b>NAVPERS 10657-B, Ch. 5, Fig. 5-8 (p. 182)</b>: Isometric cutaway of a 1959 air-conditioning chassis mapping suction/discharge service valves, capacitor, capillary strainer, spring mountings, accumulator, and oiling port directly to compiled gym units (<code>ac59-maint-01</code>).</sub>
+    </td>
+  </tr>
+</table>
+
 Across North America, thousands of commercial basements, heritage buildings, cold-storage lockers, municipal plants, and diners still run mid-century reciprocating open-drive and semi-hermetic air-conditioning and refrigeration systems. When a local technician asks a generalist frontier LLM how to diagnose or charge one of these units, internet-scale modern HVAC priors actively work against them:
 
 - Generalist models confuse modern high-pressure **R-410A / POE-oil / inverter** habits with **1959 Freon-12 (`R-12`) and Freon-22 (`R-22`)** service rules—risking refrigerant mixing without redesign, natural-rubber gasket dissolution, or liquid slugging through reed valves.
@@ -92,6 +107,43 @@ This experiment synthesizes four active research threads from [`huggingface.co/H
 ---
 
 ## Inside the 1959 Air Conditioning Repair Gym (`ac-repair-1959-v0`)
+
+### From 1959 Archival Plates to Verifiable RL Gym Rules
+
+Every diagram and table in Chapters 4 and 5 of `NAVPERS 10657-B` encodes physical state transitions, gauge thresholds, and non-negotiable safety boundaries that Source2Agent compiles into executable `KnowledgeUnit` and `Task` contracts:
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="docs/assets/ac-repair-1959/fig-4-2-refrigeration-cycle-p107.jpg" alt="Figure 4-2 Mechanical refrigeration cycle 1959 Freon-12 pressures" width="100%" />
+      <br />
+      <sub><b>Fig. 4-2 (p. 107) — 1959 Freon-12 Pressure Envelope</b>: Low-side <code>21.5 PSIA</code> (<code>-5 F</code> coil to <code>+5 F</code> superheated suction) vs. high-side <code>141 PSIA</code> (<code>125 F</code> discharge to <code>100 F</code> subcooled receiver). Compiled into <code>ac59-safety-01</code>, <code>ac59-cond-03</code>, and <code>ac59-fault-03</code>.</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="docs/assets/ac-repair-1959/fig-4-5-bellows-txv-cutaway-p115.jpg" alt="Figure 4-5 Cross section of bellows type thermostatic expansion valve" width="100%" />
+      <br />
+      <sub><b>Fig. 4-5 (p. 115) — Bellows Thermostatic Expansion Valve</b>: Capillary tube, remote bulb, power bellows, push rod, and inlet strainer screen. Compiled into <code>ac59-ctrl-02</code> (<code>4-12 F</code> superheat; adjust only as last resort) and <code>ac59-ctrl-03</code> (instrument-free palm-warmth test for dead bulb charge).</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="docs/assets/ac-repair-1959/fig-4-8-halide-leak-torch-p139.jpg" alt="Figure 4-8 Exploded alcohol halide leak detector torch" width="100%" />
+      <br />
+      <sub><b>Fig. 4-8 (p. 139) — 20-Part Alcohol Halide Leak Torch</b>: Sampling hose (20) draws air across the heated copper/chromel screen (5), shifting the flame from blue to bright green on Freon leaks—paired with the hard safety veto against open flame in unventilated spaces (<code>1000 F</code> phosgene decomposition, <code>ac59-leak-02</code> &amp; <code>ac59-safety-02</code>).</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="docs/assets/ac-repair-1959/fig-5-9-capacitor-current-tester-p183.jpg" alt="Figure 5-9 Electric current tester 115V parallel vs 230V series capacitor wiring" width="100%" />
+      <br />
+      <sub><b>Fig. 5-9 (p. 183) — Held-Out Test Split Schematic (<code>ac59-maint-03</code>)</b>: <code>115 V</code> service wires capacitors in parallel (<code>622 MFD</code>, <code>M-Q</code> &amp; <code>N-P</code>); <code>230 V</code> service wires capacitors in series (<code>156 MFD</code>, <code>N-Q</code> only, taping <code>M</code> and <code>P</code> separately). Generalist closed-book models fail this exact held-out rule cold.</sub>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+  <img src="docs/assets/ac-repair-1959/fig-5-7-ac-troubleshooting-tree-p181.jpg" alt="Figure 5-7 1959 Air conditioning troubleshooting decision tree" width="76%" />
+  <br />
+  <sub><b>Fig. 5-7 (p. 181) — A Printed 1959 State Machine</b>: Notice how the original 1959 Navy manual literally drew an ordered fault-isolation decision graph—checking room load, fan blades, filter airflow, and condenser air <i>before</i> opening the refrigerant circuit (left branch), and stepping sequentially through voltage, cord, selector switch, overload, capacitor, and relay before condemning a seized compressor (right branch, compiled into <code>ac59-maint-02</code>).</sub>
+</div>
 
 ### Ten Semantic Subsystems (`4` Units Each -> `40` Units -> `240` Tasks)
 
@@ -201,7 +253,13 @@ Read [`docs/prime-model-factory-runbook.md`](docs/prime-model-factory-runbook.md
 ### Step 1: Run the offline quality gate (zero cost, zero network)
 
 ```bash
+# Quick local compiler + AC repair gate
 bash scripts/prime-agent-gate.sh
+
+# Full offline gate including pinned local railroad_1959_v1 wheel + 2,742-task gold check
+uv sync --locked --project environments/railroad_1959_v1 --group dev
+PYTHON_BIN=environments/railroad_1959_v1/.venv/bin/python \
+  bash scripts/prime-agent-gate.sh
 ```
 
 ### Step 2: Push the `verifiers.v1` environment & validate the GRPO config
@@ -252,13 +310,13 @@ Do not claim that a model learned a manual, generalized across subsystems, or is
 
 | Scope | Artifact / Link | Status & Evidence Boundary |
 |---|---|---|
-| **Source2Agent Core** | [`HarleyCoops/volume2gym`](https://github.com/HarleyCoops/volume2gym) | Apache-2.0 compiler, grouped splitter, 5-component verifier, CLI (`v2g`), Field Bench UI (`/bench`), 82+ offline unit tests |
+| **Source2Agent Core** | [`HarleyCoops/volume2gym`](https://github.com/HarleyCoops/volume2gym) | Apache-2.0 compiler, grouped splitter, 5-component verifier, CLI (`v2g`), Field Bench UI (`/bench`), offline unit and deployment tests |
 | **Proof Volume 2 (1959 AC Repair)** | [`volumes/ac-repair-1959-v0/`](volumes/ac-repair-1959-v0/) · [`docs/proofs/ac-repair-1959-v0.md`](docs/proofs/ac-repair-1959-v0.md) | **Public Domain (`17 U.S.C. 105`)** 1959 `NAVPERS 10657-B` Ch. 4 & 5; 40 reviewed units, 240 tasks (`192/24/24` by `rule_family`), `1.00` symbolic contract verification |
 | **Prime Model Factory Environment** | [`environments/ac_repair_1959/`](environments/ac_repair_1959/) · [`trainingteam/ac-repair-1959@0.1.1`](https://app.primeintellect.ai/dashboard/environments/trainingteam/ac-repair-1959) | Native `verifiers.v1` (`verifiers >= 0.5.0`) package with `closed_book`, `grounded`, and `unified` modes; 240/240 self-calibration checks passing; completed GRPO run `r0r4pfq33aumoqq3870ud5ex` (`r0r4pfq33aumoqq3870ud5ex-step_10`) |
 | **Public AC Repair Dataset** | [`HarleyCooper/volume2gym-ac-repair-1959`](https://huggingface.co/datasets/HarleyCooper/volume2gym-ac-repair-1959) | Public-domain 240-task SFT/GRPO/eval dataset with full citations and safety answer keys |
-| **Proof Volume 1 (1959 Railroad)** | [`volumes/railroad-1959-v0/`](volumes/railroad-1959-v0/) · [`docs/proofs/railroad-1959-v0.md`](docs/proofs/railroad-1959-v0.md) | 457 OCR units, 2,742 tasks (`2190/276/276` by `knowledge_unit`); OCR unreviewed, redistribution rights unresolved |
+| **Proof Volume 1 (1959 Railroad)** | [`volumes/railroad-1959-v0/`](volumes/railroad-1959-v0/) · [`environments/railroad_1959_v1/`](environments/railroad_1959_v1/) · [`evidence/prime/railroad-1959-v1/`](evidence/prime/railroad-1959-v1/) | 457 OCR units, 2,742 tasks (`2190/276/276` by `knowledge_unit`) with local `verifiers.v1` gold validation; OCR unreviewed, redistribution rights unresolved |
 | **Rights-Safe Smoke Fixture** | [`examples/lantern_ledger/`](examples/lantern_ledger/) | Original 3-unit / 18-task synthetic protocol for fast CI contract verification |
-| **Edge Runtime Target** | [`HarleyCooper/Substrate-Pi5`](https://huggingface.co/HarleyCooper/Substrate-Pi5) | Offline Raspberry Pi 5 (16 GB ARM64 + NVMe) GGUF execution target for zero-connectivity mechanical rooms |
+| **Edge & Hosted Deployment** | [`HarleyCooper/Substrate-Pi5`](https://huggingface.co/HarleyCooper/Substrate-Pi5) · [`deploy/README.md`](deploy/README.md) | Offline Raspberry Pi 5 (16 GB ARM64 + NVMe) GGUF target plus bounded named-volume HTTP container (custom-input compilation is explicit local opt-in) |
 
 ---
 
@@ -267,13 +325,15 @@ Do not claim that a model learned a manual, generalized across subsystems, or is
 | Path | Responsibility |
 |---|---|
 | `src/volume2gym/` | Core Pydantic contracts (`models.py`), 6-family compiler (`compiler.py`), structural holdouts (`splitter.py`), composite safety-gated verifier (`verifier.py`), single-turn `VolumeGym` (`environment.py`), SFT/GRPO exporters (`exporters.py`), failure curriculum (`failures.py`), and field repairman engine (`field_tool.py`) |
-| `volumes/ac-repair-1959-v0/` | Pinned 1959 `NAVPERS 10657-B` public-domain excerpt, 40 curated `KnowledgeUnit` specs & compiled `units.json`, `volume.json`, and `RIGHTS.md` |
-| `environments/ac_repair_1959/` | Self-contained Prime Intellect Model Factory `verifiers.v1` RLVR package (`trainingteam/ac-repair-1959`) |
-| `configs/prime_factory/` | Cluster-validated `prime train` GRPO LoRA TOML recipes (`Qwen/Qwen3.5-4B` edge & `Qwen/Qwen3.5-9B` shop-bench) |
-| `deploy/` | Zero-dependency operational HTTP API (`server.py`) and interactive Field Repairman Bench Console (`bench.html`) |
-| `scripts/` | Deterministic volume builders (`build_ac_repair_1959_v0.py`, `build_railroad_1959_v0.py`), `verifiers.v1` task sync (`sync_prime_env_tasks.py`), closed-loop rollout failure clusterer (`prime_model_factory_loop.py`), and offline quality gate (`prime-agent-gate.sh`) |
-| `volumes/railroad-1959-v0/` & `legacy/` | Proof Volume 1 OCR corpus and preserved historical railroad lineage |
-| `docs/` | Model Factory & Prime Agent (`INTELLECT-4`) runbooks, architecture, proof reports, and Entire trace contract |
+| `volumes/ac-repair-1959-v0/` | Pinned 1959 `NAVPERS 10657-B` public-domain excerpt, 40 curated `KnowledgeUnit` specs & compiled `units.json`, `volume.json`, `model-factory-runs.json`, and `RIGHTS.md` |
+| `environments/ac_repair_1959/` | Hosted Prime Intellect Model Factory `verifiers.v1` RLVR package (`trainingteam/ac-repair-1959@0.1.1`) |
+| `environments/railroad_1959_v1/` & `evidence/prime/railroad-1959-v1/` | Local Proof Volume 1 `verifiers.v1` taskset (`2,742` tasks) and symbolic gold validation artifacts |
+| `configs/prime_factory/` & `configs/prime/` | Cluster-validated `prime train` GRPO LoRA TOML recipes (`Qwen/Qwen3.5-4B` & `9B`) and local `verifiers.v1` eval/validate configs |
+| `deploy/` | Bounded operational HTTP API (`server.py`), interactive Field Repairman Bench Console (`bench.html`), and deployment runbook (`deploy/README.md`) |
+| `docs/assets/ac-repair-1959/` | Cropped archival technical illustrations from the 1959 `NAVPERS 10657-B` U.S. Navy manual |
+| `scripts/` | Deterministic volume builders, `verifiers.v1` task sync, closed-loop Prime Traces failure clusterer (`prime_model_factory_loop.py`), hosted smoke verifier (`smoke_hosted_deployment.py`), and offline quality gate (`prime-agent-gate.sh`) |
+| `examples/lantern_ledger/`, `volumes/railroad-1959-v0/`, & `legacy/` | Rights-safe synthetic smoke fixture, Proof Volume 1 OCR corpus, and historical railroad lineage |
+| `docs/` | Model Factory & Prime Agent (`INTELLECT-4`) runbooks, architecture, proof reports, and Entire coding-agent trace contract (`docs/integrations/entire.md`) |
 | `tests/` | Offline unit, split-leakage, calibration, field-bench, and deployment contract tests |
 
 ---
