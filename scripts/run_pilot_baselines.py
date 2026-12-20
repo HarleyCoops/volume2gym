@@ -32,6 +32,7 @@ import re
 import sys
 import urllib.error
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -91,19 +92,32 @@ def build_messages(folder: Path, *, images: bool) -> list[dict]:
     return [{"role": "system", "content": SYSTEM}, {"role": "user", "content": content}]
 
 
-def call_model(base_url: str, key: str, model: str, messages: list[dict], timeout: int) -> str:
-    payload = json.dumps({"model": model, "messages": messages, "temperature": 0}).encode()
+def call_model(
+    base_url: str,
+    key: str,
+    model: str,
+    messages: list[dict],
+    timeout: int,
+    reasoning_effort: str | None = None,
+) -> str:
+    body: dict = {"model": model, "messages": messages, "temperature": 0}
+    if reasoning_effort:
+        body["reasoning_effort"] = reasoning_effort
     request = urllib.request.Request(
         base_url.rstrip("/") + "/chat/completions",
-        data=payload,
+        data=json.dumps(body).encode(),
         headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"},
     )
     team_id = os.environ.get("PRIME_TEAM_ID", "").strip()
     if team_id and "pinference.ai" in base_url:
         request.add_header("X-Prime-Team-ID", team_id)
-    with urllib.request.urlopen(request, timeout=timeout) as response:  # noqa: S310
-        body = json.loads(response.read())
-    return body["choices"][0]["message"]["content"] or ""
+    try:
+        with urllib.request.urlopen(request, timeout=timeout) as response:  # noqa: S310
+            reply = json.loads(response.read())
+    except urllib.error.HTTPError as exc:
+        detail = exc.read().decode("utf-8", "replace")[:300]
+        raise ValueError(f"HTTP {exc.code}: {detail}") from exc
+    return reply["choices"][0]["message"]["content"] or ""
 
 
 def extract_json(reply: str) -> str:
@@ -137,43 +151,60 @@ def option_text(folder: Path, option_id: str) -> str:
     return match.group(1) if match else option_id
 
 
-def run(model: str, args: argparse.Namespace, provider: tuple[str, str, str] | None) -> dict:
-    rows: list[dict] = []
-    for dataset in DATASETS:
-        for folder in sorted(p for p in (BENCH / dataset).iterdir() if p.is_dir()):
-            expected = json.loads((folder / "tests" / "expected.json").read_text("utf-8"))
-            error = None
-            if args.mock == "oracle":
-                answer_text = (folder / "solution" / "answer.json").read_text("utf-8")
-            elif args.mock == "nop":
-                answer_text = None
-            else:
-                assert provider is not None
-                try:
-                    reply = call_model(
-                        provider[2],
-                        provider[1],
-                        model,
-                        build_messages(folder, images=not args.no_images),
-                        args.timeout,
-                    )
-                    answer_text = extract_json(reply)
-                except (urllib.error.URLError, KeyError, TimeoutError, ValueError) as exc:
-                    answer_text, error = None, f"{type(exc).__name__}: {exc}"
-            result = grader.grade(expected, answer_text)
-            modern = modern_ids_selected(expected, answer_text or "")
-            rows.append(
-                {
-                    "dataset": dataset,
-                    "task": folder.name,
-                    "mode": expected["mode"],
-                    "answer_type": expected["answer_type"],
-                    "answer": answer_text,
-                    "api_error": error,
-                    "modern_options_selected": [option_text(folder, i) for i in modern],
-                    **result,
-                }
+def run_task(
+    model: str,
+    dataset: str,
+    folder: Path,
+    args: argparse.Namespace,
+    provider: tuple[str, str, str] | None,
+) -> dict:
+    expected = json.loads((folder / "tests" / "expected.json").read_text("utf-8"))
+    error = None
+    if args.mock == "oracle":
+        answer_text = (folder / "solution" / "answer.json").read_text("utf-8")
+    elif args.mock == "nop":
+        answer_text = None
+    else:
+        assert provider is not None
+        try:
+            reply = call_model(
+                provider[2],
+                provider[1],
+                model,
+                build_messages(folder, images=not args.no_images),
+                args.timeout,
+                args.reasoning_effort,
             )
+            answer_text = extract_json(reply)
+        except (OSError, KeyError, ValueError) as exc:
+            answer_text, error = None, f"{type(exc).__name__}: {exc}"
+    result = grader.grade(expected, answer_text)
+    modern = modern_ids_selected(expected, answer_text or "")
+    return {
+        "dataset": dataset,
+        "task": folder.name,
+        "mode": expected["mode"],
+        "answer_type": expected["answer_type"],
+        "answer": answer_text,
+        "api_error": error,
+        "modern_options_selected": [option_text(folder, i) for i in modern],
+        **result,
+    }
+
+
+def run(model: str, args: argparse.Namespace, provider: tuple[str, str, str] | None) -> dict:
+    jobs = [
+        (dataset, folder)
+        for dataset in DATASETS
+        for folder in sorted(p for p in (BENCH / dataset).iterdir() if p.is_dir())
+    ]
+    rows: list[dict] = []
+    with ThreadPoolExecutor(max_workers=args.workers) as pool:
+        tasks = pool.map(lambda job: run_task(model, job[0], job[1], args, provider), jobs)
+        for done, row in enumerate(tasks, start=1):
+            rows.append(row)
+            if not args.mock:
+                print(f"{model}: {done}/{len(jobs)}", file=sys.stderr, flush=True)
     return {"model": model, "rows": rows}
 
 
@@ -202,6 +233,8 @@ def main() -> int:
     parser.add_argument("--mock", choices=("oracle", "nop"), help="no network; pipeline check")
     parser.add_argument("--no-images", action="store_true", help="open-book with OCR text only")
     parser.add_argument("--timeout", type=int, default=300)
+    parser.add_argument("--workers", type=int, default=8, help="parallel API calls")
+    parser.add_argument("--reasoning-effort", help="sent as reasoning_effort when given")
     parser.add_argument("--output", default=str(RESULTS / "pilot_baselines.json"))
     args = parser.parse_args()
 
@@ -225,6 +258,7 @@ def main() -> int:
         "status": "mock" if args.mock else "measured",
         "harness": "single-shot chat completion, temperature 0, one attempt per task",
         "provider": provider[0] if provider else None,
+        "reasoning_effort": args.reasoning_effort or "provider default",
         "open_book_inputs": "OCR text only" if args.no_images else "OCR text and page images",
         "generated_at": dt.datetime.now(dt.UTC).isoformat(timespec="seconds"),
         "grader": grader.GRADER_VERSION,
