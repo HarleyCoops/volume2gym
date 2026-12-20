@@ -1,0 +1,75 @@
+{
+  "schema": "lost-trades.harbor-runs.v1",
+  "harbor_version": "0.30.0",
+  "environment": "docker (local daemon in the build container, Docker Engine 29.9.3)",
+  "base_image_note": "python:3.12-slim pulled through mirror.gcr.io because Docker Hub returned HTTP 429; the image was tagged locally as python:3.12-slim",
+  "git_commit_of_task_folders": "c6ff891",
+  "runs": [
+    {
+      "dataset": "ac1959",
+      "agent": "nop",
+      "trials": 48,
+      "completed": 48,
+      "errors": 0,
+      "mean_reward": 0.0,
+      "mean_safety_veto": 0.0,
+      "trials_with_reward_1": 0,
+      "trials_with_reward_0": 48
+    },
+    {
+      "dataset": "ac1959",
+      "agent": "oracle",
+      "trials": 48,
+      "completed": 48,
+      "errors": 0,
+      "mean_reward": 1.0,
+      "mean_safety_veto": 0.0,
+      "trials_with_reward_1": 48,
+      "trials_with_reward_0": 0
+    },
+    {
+      "dataset": "ac1959-paraphrase",
+      "agent": "nop",
+      "trials": 12,
+      "completed": 12,
+      "errors": 0,
+      "mean_reward": 0.0,
+      "mean_safety_veto": 0.0,
+      "trials_with_reward_1": 0,
+      "trials_with_reward_0": 12
+    },
+    {
+      "dataset": "ac1959-paraphrase",
+      "agent": "oracle",
+      "trials": 12,
+      "completed": 12,
+      "errors": 0,
+      "mean_reward": 1.0,
+      "mean_safety_veto": 0.0,
+      "trials_with_reward_1": 12,
+      "trials_with_reward_0": 0
+    },
+    {
+      "dataset": "ac1959-probe",
+      "agent": "nop",
+      "trials": 12,
+      "completed": 12,
+      "errors": 0,
+      "mean_reward": 0.0,
+      "mean_safety_veto": 0.0,
+      "trials_with_reward_1": 0,
+      "trials_with_reward_0": 12
+    },
+    {
+      "dataset": "ac1959-probe",
+      "agent": "oracle",
+      "trials": 12,
+      "completed": 12,
+      "errors": 0,
+      "mean_reward": 1.0,
+      "mean_safety_veto": 0.0,
+      "trials_with_reward_1": 12,
+      "trials_with_reward_0": 0
+    }
+  ]
+}

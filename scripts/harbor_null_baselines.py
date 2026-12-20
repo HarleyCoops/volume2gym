@@ -65,10 +65,13 @@ def policies(expected: dict, options: dict[str, str], rng: random.Random, pages:
 
 def main() -> int:
     report: dict[str, dict] = {}
-    for dataset in sorted(p for p in BENCH.iterdir() if p.is_dir()):
+    groups: dict[str, list[Path]] = {}
+    for folder in sorted(p for p in BENCH.glob("*/*") if p.is_dir()):
+        mode = "open-book" if folder.name.endswith("open-book") else "closed-book"
+        groups.setdefault(f"{folder.parent.name}/{mode}", []).append(folder)
+    for group, folders in sorted(groups.items()):
         totals: dict[str, list[float]] = {}
         vetoes: dict[str, list[float]] = {}
-        folders = sorted(p for p in dataset.iterdir() if p.is_dir())
         for folder in folders:
             expected = json.loads((folder / "tests" / "expected.json").read_text("utf-8"))
             options = dict(OPTION.findall((folder / "instruction.md").read_text("utf-8")))
@@ -88,7 +91,7 @@ def main() -> int:
                 vetoes.setdefault(name, []).append(
                     sum(r["safety_veto"] for r in results) / len(results)
                 )
-        report[dataset.name] = {
+        report[group] = {
             "tasks": len(folders),
             "trials_per_task": TRIALS,
             "policies": {

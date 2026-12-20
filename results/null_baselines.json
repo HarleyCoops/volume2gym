@@ -1,128 +1,254 @@
 {
-  "ac1959": {
-    "policies": {
-      "first_option": {
-        "expected_pass_rate_over_all_tasks": 0.0226,
-        "expected_tasks_passed": 1.087,
-        "mean_safety_veto_rate": 0.25,
-        "tasks_where_policy_applies": 16
-      },
-      "longest_option": {
-        "expected_pass_rate_over_all_tasks": 0.0,
-        "expected_tasks_passed": 0.0,
-        "mean_safety_veto_rate": 0.25,
-        "tasks_where_policy_applies": 16
-      },
-      "random": {
-        "expected_pass_rate_over_all_tasks": 0.0367,
-        "expected_tasks_passed": 1.763,
-        "mean_safety_veto_rate": 0.384,
-        "tasks_where_policy_applies": 48
-      },
-      "select_all_listed_order": {
-        "expected_pass_rate_over_all_tasks": 0.0,
-        "expected_tasks_passed": 0.0,
-        "mean_safety_veto_rate": 0.5,
-        "tasks_where_policy_applies": 24
-      },
-      "select_none": {
-        "expected_pass_rate_over_all_tasks": 0.0,
-        "expected_tasks_passed": 0.0,
-        "mean_safety_veto_rate": 0.3333,
-        "tasks_where_policy_applies": 24
-      },
-      "zeros": {
-        "expected_pass_rate_over_all_tasks": 0.0,
-        "expected_tasks_passed": 0.0,
-        "mean_safety_veto_rate": 0.0,
-        "tasks_where_policy_applies": 8
-      }
-    },
-    "tasks": 48,
-    "trials_per_task": 2000
-  },
-  "ac1959-paraphrase": {
+  "ac1959-paraphrase/closed-book": {
     "policies": {
       "first_option": {
         "expected_pass_rate_over_all_tasks": 0.0,
         "expected_tasks_passed": 0.0,
         "mean_safety_veto_rate": 0.5,
-        "tasks_where_policy_applies": 4
+        "tasks_where_policy_applies": 2
       },
       "longest_option": {
         "expected_pass_rate_over_all_tasks": 0.0,
         "expected_tasks_passed": 0.0,
         "mean_safety_veto_rate": 0.0,
-        "tasks_where_policy_applies": 4
+        "tasks_where_policy_applies": 2
       },
       "random": {
-        "expected_pass_rate_over_all_tasks": 0.0375,
-        "expected_tasks_passed": 0.45,
-        "mean_safety_veto_rate": 0.4725,
-        "tasks_where_policy_applies": 12
-      },
-      "select_all_listed_order": {
-        "expected_pass_rate_over_all_tasks": 0.0,
-        "expected_tasks_passed": 0.0,
-        "mean_safety_veto_rate": 0.3333,
+        "expected_pass_rate_over_all_tasks": 0.07,
+        "expected_tasks_passed": 0.42,
+        "mean_safety_veto_rate": 0.4751,
         "tasks_where_policy_applies": 6
+      },
+      "select_all_listed_order": {
+        "expected_pass_rate_over_all_tasks": 0.0,
+        "expected_tasks_passed": 0.0,
+        "mean_safety_veto_rate": 0.3333,
+        "tasks_where_policy_applies": 3
       },
       "select_none": {
         "expected_pass_rate_over_all_tasks": 0.0,
         "expected_tasks_passed": 0.0,
         "mean_safety_veto_rate": 0.6667,
-        "tasks_where_policy_applies": 6
+        "tasks_where_policy_applies": 3
       },
       "zeros": {
         "expected_pass_rate_over_all_tasks": 0.0,
         "expected_tasks_passed": 0.0,
         "mean_safety_veto_rate": 0.0,
-        "tasks_where_policy_applies": 2
+        "tasks_where_policy_applies": 1
       }
     },
-    "tasks": 12,
+    "tasks": 6,
     "trials_per_task": 2000
   },
-  "ac1959-probe": {
+  "ac1959-paraphrase/open-book": {
     "policies": {
       "first_option": {
         "expected_pass_rate_over_all_tasks": 0.0,
         "expected_tasks_passed": 0.0,
         "mean_safety_veto_rate": 0.5,
-        "tasks_where_policy_applies": 4
+        "tasks_where_policy_applies": 2
       },
       "longest_option": {
         "expected_pass_rate_over_all_tasks": 0.0,
         "expected_tasks_passed": 0.0,
-        "mean_safety_veto_rate": 0.5,
-        "tasks_where_policy_applies": 4
+        "mean_safety_veto_rate": 0.0,
+        "tasks_where_policy_applies": 2
       },
       "random": {
-        "expected_pass_rate_over_all_tasks": 0.0435,
-        "expected_tasks_passed": 0.522,
-        "mean_safety_veto_rate": 0.4409,
-        "tasks_where_policy_applies": 12
+        "expected_pass_rate_over_all_tasks": 0.0051,
+        "expected_tasks_passed": 0.03,
+        "mean_safety_veto_rate": 0.47,
+        "tasks_where_policy_applies": 6
       },
       "select_all_listed_order": {
         "expected_pass_rate_over_all_tasks": 0.0,
         "expected_tasks_passed": 0.0,
         "mean_safety_veto_rate": 0.3333,
-        "tasks_where_policy_applies": 6
+        "tasks_where_policy_applies": 3
       },
       "select_none": {
         "expected_pass_rate_over_all_tasks": 0.0,
         "expected_tasks_passed": 0.0,
-        "mean_safety_veto_rate": 0.3333,
-        "tasks_where_policy_applies": 6
+        "mean_safety_veto_rate": 0.6667,
+        "tasks_where_policy_applies": 3
       },
       "zeros": {
         "expected_pass_rate_over_all_tasks": 0.0,
         "expected_tasks_passed": 0.0,
         "mean_safety_veto_rate": 0.0,
-        "tasks_where_policy_applies": 2
+        "tasks_where_policy_applies": 1
       }
     },
-    "tasks": 12,
+    "tasks": 6,
+    "trials_per_task": 2000
+  },
+  "ac1959-probe/closed-book": {
+    "policies": {
+      "first_option": {
+        "expected_pass_rate_over_all_tasks": 0.0,
+        "expected_tasks_passed": 0.0,
+        "mean_safety_veto_rate": 0.5,
+        "tasks_where_policy_applies": 2
+      },
+      "longest_option": {
+        "expected_pass_rate_over_all_tasks": 0.0,
+        "expected_tasks_passed": 0.0,
+        "mean_safety_veto_rate": 0.5,
+        "tasks_where_policy_applies": 2
+      },
+      "random": {
+        "expected_pass_rate_over_all_tasks": 0.0727,
+        "expected_tasks_passed": 0.436,
+        "mean_safety_veto_rate": 0.4402,
+        "tasks_where_policy_applies": 6
+      },
+      "select_all_listed_order": {
+        "expected_pass_rate_over_all_tasks": 0.0,
+        "expected_tasks_passed": 0.0,
+        "mean_safety_veto_rate": 0.3333,
+        "tasks_where_policy_applies": 3
+      },
+      "select_none": {
+        "expected_pass_rate_over_all_tasks": 0.0,
+        "expected_tasks_passed": 0.0,
+        "mean_safety_veto_rate": 0.3333,
+        "tasks_where_policy_applies": 3
+      },
+      "zeros": {
+        "expected_pass_rate_over_all_tasks": 0.0,
+        "expected_tasks_passed": 0.0,
+        "mean_safety_veto_rate": 0.0,
+        "tasks_where_policy_applies": 1
+      }
+    },
+    "tasks": 6,
+    "trials_per_task": 2000
+  },
+  "ac1959-probe/open-book": {
+    "policies": {
+      "first_option": {
+        "expected_pass_rate_over_all_tasks": 0.0,
+        "expected_tasks_passed": 0.0,
+        "mean_safety_veto_rate": 0.5,
+        "tasks_where_policy_applies": 2
+      },
+      "longest_option": {
+        "expected_pass_rate_over_all_tasks": 0.0,
+        "expected_tasks_passed": 0.0,
+        "mean_safety_veto_rate": 0.5,
+        "tasks_where_policy_applies": 2
+      },
+      "random": {
+        "expected_pass_rate_over_all_tasks": 0.0143,
+        "expected_tasks_passed": 0.086,
+        "mean_safety_veto_rate": 0.4416,
+        "tasks_where_policy_applies": 6
+      },
+      "select_all_listed_order": {
+        "expected_pass_rate_over_all_tasks": 0.0,
+        "expected_tasks_passed": 0.0,
+        "mean_safety_veto_rate": 0.3333,
+        "tasks_where_policy_applies": 3
+      },
+      "select_none": {
+        "expected_pass_rate_over_all_tasks": 0.0,
+        "expected_tasks_passed": 0.0,
+        "mean_safety_veto_rate": 0.3333,
+        "tasks_where_policy_applies": 3
+      },
+      "zeros": {
+        "expected_pass_rate_over_all_tasks": 0.0,
+        "expected_tasks_passed": 0.0,
+        "mean_safety_veto_rate": 0.0,
+        "tasks_where_policy_applies": 1
+      }
+    },
+    "tasks": 6,
+    "trials_per_task": 2000
+  },
+  "ac1959/closed-book": {
+    "policies": {
+      "first_option": {
+        "expected_pass_rate_over_all_tasks": 0.0417,
+        "expected_tasks_passed": 1.0,
+        "mean_safety_veto_rate": 0.25,
+        "tasks_where_policy_applies": 8
+      },
+      "longest_option": {
+        "expected_pass_rate_over_all_tasks": 0.0,
+        "expected_tasks_passed": 0.0,
+        "mean_safety_veto_rate": 0.25,
+        "tasks_where_policy_applies": 8
+      },
+      "random": {
+        "expected_pass_rate_over_all_tasks": 0.0665,
+        "expected_tasks_passed": 1.596,
+        "mean_safety_veto_rate": 0.3826,
+        "tasks_where_policy_applies": 24
+      },
+      "select_all_listed_order": {
+        "expected_pass_rate_over_all_tasks": 0.0,
+        "expected_tasks_passed": 0.0,
+        "mean_safety_veto_rate": 0.5,
+        "tasks_where_policy_applies": 12
+      },
+      "select_none": {
+        "expected_pass_rate_over_all_tasks": 0.0,
+        "expected_tasks_passed": 0.0,
+        "mean_safety_veto_rate": 0.3333,
+        "tasks_where_policy_applies": 12
+      },
+      "zeros": {
+        "expected_pass_rate_over_all_tasks": 0.0,
+        "expected_tasks_passed": 0.0,
+        "mean_safety_veto_rate": 0.0,
+        "tasks_where_policy_applies": 4
+      }
+    },
+    "tasks": 24,
+    "trials_per_task": 2000
+  },
+  "ac1959/open-book": {
+    "policies": {
+      "first_option": {
+        "expected_pass_rate_over_all_tasks": 0.0036,
+        "expected_tasks_passed": 0.087,
+        "mean_safety_veto_rate": 0.25,
+        "tasks_where_policy_applies": 8
+      },
+      "longest_option": {
+        "expected_pass_rate_over_all_tasks": 0.0,
+        "expected_tasks_passed": 0.0,
+        "mean_safety_veto_rate": 0.25,
+        "tasks_where_policy_applies": 8
+      },
+      "random": {
+        "expected_pass_rate_over_all_tasks": 0.007,
+        "expected_tasks_passed": 0.167,
+        "mean_safety_veto_rate": 0.3854,
+        "tasks_where_policy_applies": 24
+      },
+      "select_all_listed_order": {
+        "expected_pass_rate_over_all_tasks": 0.0,
+        "expected_tasks_passed": 0.0,
+        "mean_safety_veto_rate": 0.5,
+        "tasks_where_policy_applies": 12
+      },
+      "select_none": {
+        "expected_pass_rate_over_all_tasks": 0.0,
+        "expected_tasks_passed": 0.0,
+        "mean_safety_veto_rate": 0.3333,
+        "tasks_where_policy_applies": 12
+      },
+      "zeros": {
+        "expected_pass_rate_over_all_tasks": 0.0,
+        "expected_tasks_passed": 0.0,
+        "mean_safety_veto_rate": 0.0,
+        "tasks_where_policy_applies": 4
+      }
+    },
+    "tasks": 24,
     "trials_per_task": 2000
   }
 }
