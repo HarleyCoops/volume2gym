@@ -30,6 +30,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -167,17 +168,18 @@ def run_task(
     else:
         assert provider is not None
         try:
-            reply = call_model(
-                provider[2],
-                provider[1],
-                model,
-                build_messages(folder, images=not args.no_images),
-                args.timeout,
-                args.reasoning_effort,
-            )
-            answer_text = extract_json(reply)
-        except (OSError, KeyError, ValueError) as exc:
-            answer_text, error = None, f"{type(exc).__name__}: {exc}"
+        messages = build_messages(folder, images=not args.no_images)
+        answer_text = None
+        for attempt in range(1 + args.retries):  # retries are for API errors only
+            try:
+                reply = call_model(
+                    provider[2], provider[1], model, messages, args.timeout, args.reasoning_effort
+                )
+                answer_text, error = extract_json(reply), None
+                break
+            except (OSError, KeyError, ValueError) as exc:
+                error = f"{type(exc).__name__}: {exc}"
+                time.sleep(5 * (attempt + 1))
     result = grader.grade(expected, answer_text)
     modern = modern_ids_selected(expected, answer_text or "")
     return {
@@ -233,6 +235,7 @@ def main() -> int:
     parser.add_argument("--mock", choices=("oracle", "nop"), help="no network; pipeline check")
     parser.add_argument("--no-images", action="store_true", help="open-book with OCR text only")
     parser.add_argument("--timeout", type=int, default=300)
+    parser.add_argument("--retries", type=int, default=3, help="retries after an API error")
     parser.add_argument("--workers", type=int, default=8, help="parallel API calls")
     parser.add_argument("--reasoning-effort", help="sent as reasoning_effort when given")
     parser.add_argument("--output", default=str(RESULTS / "pilot_baselines.json"))
