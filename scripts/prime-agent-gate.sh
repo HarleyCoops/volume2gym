@@ -14,6 +14,7 @@ trap 'rm -rf "$build_dir"' EXIT
 
 "$python_bin" -m pytest
 "$python_bin" -m ruff check .
+"$python_bin" scripts/export_harbor.py --check
 "$uv_bin" lock --check
 "$uv_bin" lock --check --project environments/railroad_1959_v1
 

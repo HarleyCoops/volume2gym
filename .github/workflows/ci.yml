@@ -28,6 +28,8 @@ jobs:
           --python ${{ matrix.python-version }}
       - run: environments/railroad_1959_v1/.venv/bin/python -m ruff check src tests environments scripts
       - run: environments/railroad_1959_v1/.venv/bin/python -m pytest
+      - name: Lost Trades Bench Harbor tasks (generated folders current, oracle passes, bad answers fail)
+        run: environments/railroad_1959_v1/.venv/bin/python scripts/export_harbor.py --check
 
   container:
     needs: test
