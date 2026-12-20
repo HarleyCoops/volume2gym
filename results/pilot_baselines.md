@@ -13,7 +13,7 @@ modern-prior failure list and no Fig. 5-9 result exists for any model.**
 To run them, set one key and run:
 
 ```bash
-export OPENROUTER_API_KEY=...        # one key for Anthropic, OpenAI and Google models
+export PRIME_API_KEY=...             # Prime Inference; OPENROUTER_API_KEY or OPENAI_API_KEY also work
 python scripts/run_pilot_baselines.py --models <model-a> <model-b> <model-c>
 ```
 

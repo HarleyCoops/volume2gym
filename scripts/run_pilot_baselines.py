@@ -10,10 +10,11 @@ with the task's own ``tests/grade.py`` logic.
 It never invents a result. With no API key it stops and names the keys.
 
 Keys (first one found is used unless --provider is given):
+    PRIME_API_KEY        https://api.pinference.ai/api/v1  (Prime Inference; the same
+                         base URL as volume2gym.field_tool; PRIME_TEAM_ID is optional)
     OPENROUTER_API_KEY   https://openrouter.ai/api/v1
     OPENAI_API_KEY       https://api.openai.com/v1
     LOST_TRADES_API_KEY + LOST_TRADES_BASE_URL   any other OpenAI-compatible endpoint
-                         (for example Prime Inference; take the base URL from its docs)
 
 Examples:
     python scripts/run_pilot_baselines.py --models anthropic/claude-sonnet-4.5 openai/gpt-5
@@ -41,6 +42,7 @@ from volume2gym.harbor import grader  # noqa: E402
 BENCH = ROOT / "benchmarks" / "lost-trades"
 RESULTS = ROOT / "results"
 PROVIDERS = {
+    "prime": ("PRIME_API_KEY", "https://api.pinference.ai/api/v1"),
     "openrouter": ("OPENROUTER_API_KEY", "https://openrouter.ai/api/v1"),
     "openai": ("OPENAI_API_KEY", "https://api.openai.com/v1"),
     "custom": ("LOST_TRADES_API_KEY", os.environ.get("LOST_TRADES_BASE_URL", "")),
@@ -96,6 +98,9 @@ def call_model(base_url: str, key: str, model: str, messages: list[dict], timeou
         data=payload,
         headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"},
     )
+    team_id = os.environ.get("PRIME_TEAM_ID", "").strip()
+    if team_id and "pinference.ai" in base_url:
+        request.add_header("X-Prime-Team-ID", team_id)
     with urllib.request.urlopen(request, timeout=timeout) as response:  # noqa: S310
         body = json.loads(response.read())
     return body["choices"][0]["message"]["content"] or ""

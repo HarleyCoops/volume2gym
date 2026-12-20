@@ -2,7 +2,7 @@
   "schema": "lost-trades.pilot-baselines.v1",
   "status": "not_run",
   "reason": "No model API key was present in the build environment on 2026-12-20 (checked: ANTHROPIC_API_KEY, OPENAI_API_KEY, OPENROUTER_API_KEY, GOOGLE_API_KEY, GEMINI_API_KEY, PRIME_API_KEY). No model result exists. Nothing in this file is a model score.",
-  "keys_needed": "One of OPENROUTER_API_KEY (covers Anthropic, OpenAI and Google models with one key), OPENAI_API_KEY, or LOST_TRADES_API_KEY + LOST_TRADES_BASE_URL for another OpenAI-compatible endpoint.",
+  "keys_needed": "One of PRIME_API_KEY (Prime Inference), OPENROUTER_API_KEY, OPENAI_API_KEY, or LOST_TRADES_API_KEY + LOST_TRADES_BASE_URL for another OpenAI-compatible endpoint.",
   "command": "python scripts/run_pilot_baselines.py --models <model-a> <model-b> <model-c>",
   "models": [],
   "fig_5_9_probe": {
