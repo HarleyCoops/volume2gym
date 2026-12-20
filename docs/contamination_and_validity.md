@@ -68,9 +68,9 @@ Harbor tasks). The answer key content is the same; the option letters differ.
 | `v2g-fd0b51741d9c0b928d75` | Cylinder upright or inverted | choice |
 
 **Measured so far:** reference answers pass on all 12 and no-op fails on all 12 (Harbor
-oracle and nop runs). **Not measured:** model score stability between base and
-paraphrase. That needs model runs, and no model API key was available. The comparison
-command is in `results/pilot_baselines.md`.
+oracle and nop runs). **Measured once:** four models, one attempt per task; the
+base-against-paraphrase table is in `results/pilot_baselines.md`. Six tasks and one
+attempt are too few for a stability figure.
 
 Only the situation text is reworded. The option texts are the same. A stronger test
 would reword the options too; that is not built.

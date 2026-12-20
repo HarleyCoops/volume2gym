@@ -81,14 +81,19 @@ Measured on 2026-12-20, Harbor 0.30.0, Docker. Details: `results/pilot_baselines
 | No-op agent (Harbor) | 0 / 24 | 0 / 24 | 0 |
 | Uniform random answers (expected) | 1.6 / 24 | 0.2 / 24 | 38% of attempts |
 | Select every option (12 list-type tasks) | 0 / 12 | 0 / 12 | 50% |
-| Frontier models | **not run** | **not run** | **not run** |
+| `anthropic/claude-opus-5.5` (single-shot) | 16 / 24 | 24 / 24 | 0 |
+| `openai/gpt-6.1-sol` (single-shot) | 17 / 24 | 24 / 24 | 0 |
+| `google/gemini-4-carbon` (single-shot) | 18 / 24 | 24 / 24 | 0 |
+| `PrimeIntellect/INTELLECT-4` (single-shot, OCR text only) | 10 / 24 | 23 / 24 | 1 of 48 |
 
-**No model has been run on this pilot.** No model API key was available in the build
-environment. The claim that current-practice priors cause failures on these tasks is a
-hypothesis until the baselines exist. The runner is ready
-(`scripts/run_pilot_baselines.py`; Harbor agents also work). **[CONFIRM]** run at least
-two frontier models before submission; the form's Stage 3 needs "tested against at least
-one frontier model".
+Four models were run through Prime Inference on 2026-12-20, one attempt per task, with a
+single-shot harness (not a Harbor agent). Details and limits are in
+`results/pilot_baselines.md`. What this supports: closed-book, no model passed any of the
+4 numeric tasks, and all four failed the Fig. 5-9 capacitor values; open-book, three
+models are at ceiling, so the open-book pilot does not separate them. What it does not
+support: no model selected an option tagged as current practice, so the claim that
+current-practice priors cause the failures is still a hypothesis. **[CONFIRM]** repeat
+with several attempts per task and with Harbor agents before submission.
 
 Earlier gym evaluations (other scorer, other prompts, not comparable): on the same 24
 units, in closed-book mode, no evaluated model passed the gym's strict safety gate
@@ -153,7 +158,7 @@ Summary of `docs/lost_trades_roadmap.md`:
 
 ## Open items before submission
 
-- [ ] **[CONFIRM]** Run frontier baselines; fill the results table.
+- [x] Frontier baselines run once (single-shot, one attempt). **[CONFIRM]** repeat with several attempts and Harbor agents.
 - [ ] **[CONFIRM]** Expert review of the 24 pilot items (or state plainly that it is
       pending).
 - [ ] **[CONFIRM]** Decide the fate of the public gym dataset and the public/private
