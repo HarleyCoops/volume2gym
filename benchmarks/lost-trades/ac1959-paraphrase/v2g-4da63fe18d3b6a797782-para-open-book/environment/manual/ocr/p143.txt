@@ -1,0 +1,48 @@
+This pressure, of course, depends upon the refriger- 
+ant used, and the size of the evaporator. In small, domes- 
+tic units, automatic expansion valves are set to hold 
+evaporator pressures at from 14 to 18 psi for Freon 12 
+systems, and from 8 to 11 psi for methyl chloride 
+systems. 
+
+The thermostatic expansion valve, on the other hand, 
+is a constant superheat valve. Do not set this valve until 
+the refrigerator has reached the normal operating tem- 
+perature range, and has gone several times through the 
+operating cycle. Then adjust the valve so as to keep the 
+evaporator fully active during the last three-quarters of 
+the condensing unit running cycle. 
+
+Float valves, both high and low side, are actually non- 
+adjustable. The high-side float, however, operates on a 
+balanced charge, and you know that it is correctly oper- 
+ating if, at the end of the running period, the evaporator 
+is fully frosted. As regards the low-side float, the 
+amount of charge is not critical, since the function of the 
+float is to maintain the level of the refrigerant in the 
+evaporator. 
+
+The capillary tube is similar to the high-side float 
+valve, except that it continues to pass refrigerant into 
+the evaporator even after the condensing unit stops. Hie 
+capillary tube is functioning properly if the evaporator 
+is completely frosted at the end of the running period. 
+
+LOW PRESSURE CONTROL is set to cut in at 28.5 
+psi, corresponding to a temperature of 30 F. The usual 
+temperature range for a Freon 12 system that will main- 
+tain an average evaporator temperature of 20 F is from 
+22 F to 18 F. The pressure corresponding to 22 F is 
+22.5 psi, but a margin of 6 psi has to be allowed because 
+the expansion valve requires a 6 psi drop in evaporator 
+pressure before it opens. 
+
+To operate a Freon 12 system on a defrosting cycle, 
+set the low pressure control to cut out the condensing 
+unit at 19.7 psi (corresponding to 18 F), and to cut it in 
+at 33.5 psi (36 F). A pressure of 33.5 psi assures de- 
+frosting of the corners and bottom of the evaporator 
+before it starts up. Once the condensing unit starts, 
+evaporator pressure will quickly drop to 22.5 psi, and 
+an average operating pressure of 21 psi (20 F) will be 
+maintained.

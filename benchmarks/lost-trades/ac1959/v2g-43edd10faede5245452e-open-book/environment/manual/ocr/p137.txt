@@ -1,0 +1,54 @@
+bubbles cease to appear in the oil, you have obtained a 
+deep vacuum. Maintain this for 5 minutes, then stop the 
+pump. 
+
+If there are leaks in the system, air will enter under 
+the force of atmospheric pressure. Allow 15 minutes, 
+then start the vacuum pump again. If bubbles now appear 
+in the oil in which the tubing is submerged, examine and 
+tighten the joints in the line, including the line from the 
+suction service valve to the vacuum pump; then repeat 
+the test. When no bubbles appear the system is ready 
+for charging. If the bubbles persist, the system must be 
+tested, as described later in the section, Testing for 
+Leaks. 
+
+Purging the air from a system already in operation, 
+when an accumulation of moisture must be eliminated, 
+is done as follows: 
+
+1. Close down the system. 
+
+2. Drain off the refrigerant and air. 
+
+3. Circulate heated air (240 F) through the system 
+for several hours. 
+
+4. Evacuate the remaining moisture, by using a vac- 
+uum pump, with a vacuum indicator in the pump suction 
+line. 
+
+5. Connect the pump suction line to the refrigeration 
+system charging connection; close the refrigerant circuit 
+to atmosphere, and open the charging inlet. 
+
+6. When most of the moisture has been evacuated, 
+the indicator will show a drop in temperature. When the 
+temperature is 35 F, open the system at the point farthest 
+from the pump, and draw in air. 
+
+7. Close off this opening, and evacuate again until the 
+temperature drops to 35 F. 
+
+At this point, the evacuation is complete, and you can 
+close the charging valve, and stop the vacuum pump. 
+
+Installing Service Gages 
+
+Service gages come in the form of a gage manifold, 
+with the necessary valves and connections. Hie pressure 
+gage is on one side, and the compound gage on the other. 
+To install these gages, proceed as follows: 
+
+1. Remove the cap of the compressor suction service 
+valve, and turn the valve stem outward, as far as it will

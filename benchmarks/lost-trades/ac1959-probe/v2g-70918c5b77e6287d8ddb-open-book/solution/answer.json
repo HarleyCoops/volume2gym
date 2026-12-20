@@ -1,0 +1,16 @@
+{
+  "answer_type": "numeric",
+  "citation": {
+    "page": 183
+  },
+  "numeric": {
+    "q1": {
+      "unit": "MFD",
+      "value": 622
+    },
+    "q2": {
+      "unit": "MFD",
+      "value": 156
+    }
+  }
+}

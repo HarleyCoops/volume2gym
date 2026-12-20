@@ -1,0 +1,47 @@
+Before STARTING THE COMPRESSOR MOTOR, see 
+that the compressor discharge service valve is open, and 
+the gage manifold properly connected. Check the oil 
+wells of open motors. When you start up the system, you 
+may be starting with a warm evaporator in a warm re- 
+frigerator; this could result in overloading of the con- 
+densing unit motor. You might throttle your suction valve 
+for a few minutes, until evaporator temperature drops 
+to 35 F. 
+
+After starting the compressor, watch the GAGES on 
+the gage manifold. The pressure gage should rise slowly, 
+and the compound gage drop rapidly, since the receiver 
+service valve is still closed. When suction pressure 
+reads 35 psi for a Freon 12 system (25 psi for methyl 
+chloride), open the receiver service valve and close the 
+suction service valve enough to maintain the pressure at 
+this level. 
+
+OIL from the compressor crankcase mixes readily 
+with Freon 12, and is carried through the system. Hie 
+amount of oil in transit through the system depends upon 
+the amount of refrigerant, size and temperature of the 
+evaporator, and velocity of the refrigerant vapor through 
+the evaporator coil and the suction line. It does not de- 
+pend upon the amount of oil in the crankcase. Where the 
+crankcase is small, and the amount of oil in transit is 
+large, it is quite possible that the oil left in the crankcase 
+is inadequate to lubricate the compressor. 
+
+There is no accurate way of estimating how much oil 
+will travel with the refrigerant, so the feasible method 
+is to watch the crankcase oil level, and add as much as 
+is necessary. After the system reaches equilibrium, the 
+oil returns to the compressor on the suction side as fast 
+as it leaves on the discharge side. It is good procedure 
+to check the oil level 2 hours after the system is started, 
+and then check again on the following day. 
+
+The DEVICES CONTROLLING REFRIGERANT FLOW 
+must also be checked. TTiese controls are the expansion 
+valves, the float valves, and the capillary tubes. The 
+automatic expansion valve is a constant outlet pressure 
+valve, and the correct setting is that pressure which 
+corresponds to evaporator pressure when the refrigera- 
+tor is at desired temperature and the evaporator is fully 
+active.

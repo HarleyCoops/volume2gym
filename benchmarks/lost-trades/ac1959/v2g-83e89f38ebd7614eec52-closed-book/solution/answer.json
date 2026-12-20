@@ -1,0 +1,21 @@
+{
+  "answer_type": "numeric",
+  "numeric": {
+    "q1": {
+      "unit": "inHg",
+      "value": 25
+    },
+    "q2": {
+      "unit": "inches",
+      "value": 2
+    },
+    "q3": {
+      "unit": "minutes",
+      "value": 5
+    },
+    "q4": {
+      "unit": "minutes",
+      "value": 15
+    }
+  }
+}

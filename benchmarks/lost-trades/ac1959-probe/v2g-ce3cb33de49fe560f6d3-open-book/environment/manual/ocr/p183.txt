@@ -1,0 +1,73 @@
+illustrated in figure 5-9, for testing electric current and 
+voltage; a sling psychrometer; a halide torch; a gas torch 
+outfit; pressure gages; and a refrigerant charging as- 
+sembly. 
+
+
+
+n 
+
+
+
+FUSE FOR HERMETIC 
+TEST CORD 
+
+
+
+CURRENT 
+TESTER 
+
+
+
+SCREW BASE 
+OUTLET 
+
+r COMMON 
+SERIES TEST J 
+
+
+
+I : OS I 
+
+
+
+
+RUNNING 
+
+
+
+STARTING i 
+
+CAPACITORS 
+♦ 115V.(IN PARALLEL) - 622MFD 
+230V. (IN SERIES) - 156MFD 
+
+• FOR 115 V. SERVICE. WIRE CAPACITORS IN PARALLEL BY CONNECTING CAPACITOR LEADS 
+"M" TO "Q" AND "H" TO -P" WITH CONNECTORS FOR J10 V. SERVICE. WIRE 
+
+CAPACITORS IN SERIES BY CONNECTING CAPACITOR LEADS "N" TO "0" WITH A CONNECTOR 
+
+AND TAPE SEPARATELY f HOS OF LOOSE CAPACITOR LEADS "U" ANO "f. 
+
+Figure 5-9.-Electric current fester. 
+
+
+
+In using the ampere and voltage testing device, you 
+should wire your capacitors in parallel when testing on a 
+115 -voltage service. Do this by connecting capacitor 
+lead # to lead q, and lead n to lead P. For a 230 -volt 
+line, wire the capacitors in series; connect the capacitor 
+leads n and Q, and leave # and P loose, but tape their 
+ends. 
+
+Repair equipment should also include basic supplies 
+such as replaceable air filters, strainers, and tubing, 
+wiring, and fittings. There should also be a reserve sup- 
+ply of the proper refrigerant, and silica gel or similar 
+type of refrigerant moisture eliminator. 
+
+Repair spaces should be fitted with workbenches, 
+platform scales, and bins for storing supplies. Outdoor 
+racks in a shaded area will be required for storage of 
+refrigerant tanks.

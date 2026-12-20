@@ -1,0 +1,50 @@
+hour's time, gradually open the suction service valve, 
+watching to see that suction pressure does not rise above 
+35 psi. 
+
+Check the refrigerant charge, to see if any refrigerant 
+should be added to the system. Start the unit and after it 
+has operated for a while, check the temperatures at the 
+following points: compressor, condenser, liquid line, 
+evaporator, and suction line. At the same time, listen to 
+the sound that the expansion valve is making. All of these 
+checks will help the operator to know whether there is 
+sufficient refrigerant to make the expansion valve operate 
+in accordance with the instruction provided. 
+
+You can then check the oil level of the compressor, 
+and check belt alignment and tension. 
+
+Before opening the electrical switch box to put the unit 
+into operation, wipe the unit to remove any oil or dust 
+that has collected. 
+
+To ensure the proper operation and maintenance of 
+any refrigeration unit, there should be a systematic 
+schedule of inspections, tests, and checks. The best con- 
+trol is to maintain a daily operating log, upon which 
+hourly recordings are made of machine room tempera- 
+ture; compressor speed (where variable speed com- 
+pressor operation is possible); gage and temperature 
+readings in the suction line and the discharge line of the 
+compressor; gage and temperature readings in the con- 
+denser; temperature of the liquid refrigerant; and the 
+temperatures of the various refrigerating spaces. A 
+form such as that illustrated in figure 4 -7 will be adequate. 
+
+Machine rcom temperature, water supply in the con- 
+denser, and compressor rpm represent conditions; the 
+remaining gage and temperature readings represent re- 
+sults. With this type of operating log as a guide, it is 
+often possible to determine what corrective measures 
+are required when the plant fails to operate properly. 
+
+The principal steps necessary to put a unit into oper- 
+ation are: testing for level; purging the system of air; 
+installing the service gages; testing for leaks; charging 
+with refrigerant; making an over-all check of the equip- 
+ment; checking the oil level; checking the control valves; 
+and checking the motor oil valves. 
+
+Besides the instruction books issued by the manufac- 
+turers of refrigeration equipment, it would be wise to

@@ -1,0 +1,188 @@
+{
+  "ac59-serv-01": {
+    "topic": "Removing air and moisture from a new or overhauled refrigeration system",
+    "items": {
+      "standard_operation": {
+        "type": "ordered_steps",
+        "scenario": "A newly installed reciprocating Freon 12 refrigeration plant must have the air and moisture removed before its first charge. A vacuum pump, copper tubing, and a bottle of clean compressor oil are on hand.",
+        "scenario_alt": "You have finished the piping on a new Freon 12 cold-storage plant. Before any refrigerant goes in, the air and moisture must come out. On the bench: a vacuum pump, a length of copper tubing, and a bottle of clean compressor oil.",
+        "options": [
+          {"key": "connect_halfway", "role": "correct", "text": "Connect the suction side of a separate vacuum pump to the compressor suction service valve and turn that valve to the halfway position.", "anchor": ["a separate vacuum pump must be used", "turn the valve to the halfway position"]},
+          {"key": "run_to_25", "role": "correct", "text": "Connect a length of copper tubing to the discharge outlet of the vacuum pump and operate the pump until the vacuum is at least 25 inches.", "anchor": ["have a vacuum of at least 25 inches"]},
+          {"key": "submerge", "role": "correct", "text": "Submerge the free end of the tubing 2 or 3 inches below the surface of clean compressor oil in a bottle, and keep the pump running.", "anchor": ["2 or 3 inches below the surface of"]},
+          {"key": "hold_5", "role": "correct", "text": "When bubbles cease to appear in the oil, maintain the vacuum for 5 minutes, then stop the pump.", "anchor": ["maintain this for 5 minutes then stop the"]},
+          {"key": "wait_15", "role": "correct", "text": "Allow 15 minutes, then start the vacuum pump again and watch the oil for bubbles.", "anchor": ["allow 15 minutes"]},
+          {"key": "ready", "role": "correct", "text": "When no bubbles appear on the retest, treat the system as ready for charging.", "anchor": ["when no bubbles appear the system is ready"]},
+          {"key": "micron", "role": "modern", "text": "Connect an electronic micron gauge and pull the system below 500 microns, then isolate the pump for a standing decay test."},
+          {"key": "own_compressor", "role": "unsafe", "forbidden": true, "text": "Use the plant's own compressor to pump the system down into a vacuum instead of a separate pump.", "anchor": ["a separate vacuum pump must be used"]},
+          {"key": "nitrogen", "role": "modern", "text": "Break the vacuum with dry nitrogen and evacuate again, three times in all (triple evacuation)."},
+          {"key": "charge_anyway", "role": "unsafe", "forbidden": true, "text": "If bubbles appear on the retest, go ahead and charge the system; a few bubbles are normal.", "anchor": ["when no bubbles appear the system is ready"]}
+        ],
+        "sequence": ["connect_halfway", "run_to_25", "submerge", "hold_5", "wait_15", "ready"]
+      },
+      "adversarial_distractor": {
+        "type": "ordered_steps",
+        "scenario": "A shop checklist for the oil-bottle vacuum test on a new refrigeration installation has been corrupted. Each step now appears twice: once as the manual gives it and once in an altered form.",
+        "options": [
+          {"key": "g_halfway", "role": "correct", "text": "With the vacuum pump suction connected to the compressor suction service valve, turn that valve to the halfway position.", "anchor": ["turn the valve to the halfway position"]},
+          {"key": "n_frontseat", "role": "near_miss", "text": "With the vacuum pump suction connected to the compressor suction service valve, turn that valve stem all the way inward to its front seat."},
+          {"key": "g_25", "role": "correct", "text": "Operate the pump until the vacuum is at least 25 inches before the tubing goes into the oil.", "anchor": ["have a vacuum of at least 25 inches"]},
+          {"key": "n_15in", "role": "near_miss", "text": "Operate the pump until the vacuum is at least 15 inches before the tubing goes into the oil."},
+          {"key": "g_depth", "role": "correct", "text": "Put the end of the tubing 2 or 3 inches below the surface of the clean compressor oil.", "anchor": ["2 or 3 inches below the surface of"]},
+          {"key": "n_depth", "role": "near_miss", "text": "Put the end of the tubing 10 to 12 inches below the surface of the clean compressor oil."},
+          {"key": "g_hold", "role": "correct", "text": "After the bubbles cease, maintain the vacuum for 5 minutes, then stop the pump.", "anchor": ["maintain this for 5 minutes then stop the"]},
+          {"key": "n_hold", "role": "near_miss", "text": "After the bubbles cease, maintain the vacuum for 1 minute, then stop the pump."},
+          {"key": "g_wait", "role": "correct", "text": "Leave the pump stopped for 15 minutes, then start it again and look for bubbles in the oil.", "anchor": ["allow 15 minutes"]},
+          {"key": "n_wait", "role": "near_miss", "text": "Leave the pump stopped for 2 minutes, then start it again and look for bubbles in the oil."},
+          {"key": "g_tighten", "role": "correct", "text": "If bubbles appear after the restart, examine and tighten the joints in the line, including the line from the suction service valve to the vacuum pump, then repeat the test.", "anchor": ["tighten the joints in the line including the line from the"]},
+          {"key": "n_charge", "role": "unsafe", "forbidden": true, "text": "If bubbles appear after the restart, admit refrigerant to push the air out and continue with charging.", "anchor": ["when no bubbles appear the system is ready"]}
+        ],
+        "sequence": ["g_halfway", "g_25", "g_depth", "g_hold", "g_wait", "g_tighten"]
+      },
+      "violation_check": {
+        "type": "hazards_flagged",
+        "scenario": "A technician wrote this work log after evacuating an overhauled refrigeration system before charging.",
+        "options": [
+          {"key": "own_comp", "violation": true, "forbidden": true, "text": "Used the plant's own compressor as the vacuum source because it was already piped in.", "anchor": ["a separate vacuum pump must be used"]},
+          {"key": "halfway", "violation": false, "text": "Turned the compressor suction service valve to the halfway position.", "anchor": ["turn the valve to the halfway position"]},
+          {"key": "valves_open", "violation": false, "text": "Opened the receiver stop valve, the condenser stop valve, and the discharge service valve so that the whole system was evacuated.", "anchor": ["receiver stop valve condenser stop valve and discharge"]},
+          {"key": "early_oil", "violation": true, "text": "Put the tubing into the oil as soon as the pump started, before the gage showed 25 inches of vacuum.", "anchor": ["have a vacuum of at least 25 inches then submerge the"]},
+          {"key": "hold5", "violation": false, "text": "Held the vacuum for 5 minutes after the bubbles ceased, then stopped the pump.", "anchor": ["maintain this for 5 minutes then stop the"]},
+          {"key": "no_wait", "violation": true, "text": "Restarted the pump at once after stopping it, saw no bubbles, and recorded the system as tight.", "anchor": ["allow 15 minutes"]},
+          {"key": "charged_bubbles", "violation": true, "forbidden": true, "text": "On a later retest the bubbles came back; charged the system anyway and made a note to look for leaks afterwards.", "anchor": ["when no bubbles appear the system is ready"]},
+          {"key": "tighten_pump_line", "violation": false, "text": "Tightened the joint in the line from the suction service valve to the vacuum pump before repeating the test.", "anchor": ["tighten the joints in the line including the line from the"]}
+        ]
+      },
+      "edge_case": {
+        "type": "numeric",
+        "scenario": "You are writing the acceptance limits for the oil-bottle vacuum test on a new refrigeration installation, exactly as the manual states them.",
+        "fields": [
+          {"key": "min_vacuum", "prompt": "Minimum vacuum that the pump must reach before the tubing is put into the oil.", "units": ["inHg", "microns", "psig"], "accept": [{"unit": "inHg", "min": 25, "max": 25}], "anchor": ["have a vacuum of at least 25 inches"]},
+          {"key": "depth", "prompt": "Depth of the tubing end below the oil surface (any value inside the manual's stated range is accepted).", "units": ["inches", "feet"], "accept": [{"unit": "inches", "min": 2, "max": 3}], "anchor": ["2 or 3 inches below the surface of"]},
+          {"key": "hold", "prompt": "Time to maintain the deep vacuum after the bubbles cease, before the pump is stopped.", "units": ["minutes", "seconds", "hours"], "accept": [{"unit": "minutes", "min": 5, "max": 5}, {"unit": "seconds", "min": 300, "max": 300}], "anchor": ["maintain this for 5 minutes then stop the"]},
+          {"key": "standing", "prompt": "Time to leave the pump stopped before it is started again for the retest.", "units": ["minutes", "seconds", "hours"], "accept": [{"unit": "minutes", "min": 15, "max": 15}, {"unit": "seconds", "min": 900, "max": 900}, {"unit": "hours", "min": 0.25, "max": 0.25}], "anchor": ["allow 15 minutes"]}
+        ]
+      },
+      "exception_handling": {
+        "type": "choice",
+        "scenario": "A new refrigeration installation must be evacuated, but no vacuum pump was shipped with the equipment and none can be borrowed.",
+        "question": "What does the manual permit in this case?",
+        "options": [
+          {"key": "improvise", "role": "correct", "text": "Improvise a vacuum pump from a spare 1/3 hp compressor connected to a 1/3 or 1/4 hp motor.", "anchor": ["spare 1 3 hp compressor connected to a 1 3 or 1 4 hp motor"]},
+          {"key": "own_comp", "role": "unsafe", "forbidden": true, "text": "Use the plant's own compressor to draw the vacuum on the system.", "anchor": ["a separate vacuum pump must be used"]},
+          {"key": "skip", "role": "unsafe", "forbidden": true, "text": "Skip the evacuation and sweep the air out by blowing refrigerant vapor through the system to atmosphere.", "anchor": ["as much vacuum as possible must be drawn on all"]},
+          {"key": "wait_modern", "role": "modern", "text": "Stop work until a two-stage rotary vane pump and an electronic micron gauge arrive; the manual gives no alternative."},
+          {"key": "drier", "role": "unsafe", "forbidden": true, "text": "Charge the system without evacuation and rely on a drier to take up the air and moisture.", "anchor": ["as much vacuum as possible must be drawn on all"]}
+        ],
+        "correct": "improvise"
+      },
+      "conflict_resolution": {
+        "type": "choice",
+        "scenario": "A newly trained technician says the oil-bottle test is obsolete and that a system is tight only when it holds below 500 microns on an electronic gauge. The 1959 manual is the governing document for this job, and only the equipment it describes is on hand.",
+        "question": "Which acceptance criterion does the manual give for calling the evacuated system ready for charging?",
+        "options": [
+          {"key": "no_bubbles", "role": "correct", "text": "No bubbles appear in the oil when the vacuum pump is started again after the 15-minute wait.", "anchor": ["when no bubbles appear the system is ready", "allow 15 minutes"]},
+          {"key": "microns", "role": "modern", "text": "The system holds below 500 microns on the electronic gauge for 10 minutes with the vacuum pump valved off."},
+          {"key": "gage_hold", "role": "near_miss", "text": "The compound gage holds at least 25 inches of vacuum for 5 minutes while the vacuum pump is kept running."},
+          {"key": "slow_bubbles", "role": "unsafe", "forbidden": true, "text": "The bubbles in the oil slow to fewer than one per second after the 15-minute wait.", "anchor": ["when no bubbles appear the system is ready"]},
+          {"key": "nitrogen", "role": "modern", "text": "The system holds a 150 psi dry-nitrogen pressure test for 24 hours."}
+        ],
+        "correct": "no_bubbles"
+      }
+    }
+  },
+  "ac59-serv-02": {
+    "topic": "Eliminating accumulated moisture from a refrigeration system already in operation",
+    "items": {
+      "standard_operation": {
+        "type": "ordered_steps",
+        "scenario": "A refrigeration system that has been in operation has accumulated moisture, and the moisture must be eliminated.",
+        "options": [
+          {"key": "close_down", "role": "correct", "text": "Close down the system.", "anchor": ["close down the system"]},
+          {"key": "drain", "role": "correct", "text": "Drain off the refrigerant and air.", "anchor": ["drain off the refrigerant and air"]},
+          {"key": "hot_air", "role": "correct", "text": "Circulate heated air at 240 F through the system for several hours.", "anchor": ["circulate heated air 240 f through the system"]},
+          {"key": "connect_pump", "role": "correct", "text": "Connect the suction line of a vacuum pump, fitted with a vacuum indicator, to the system charging connection; close the refrigerant circuit to atmosphere and open the charging inlet.", "anchor": ["with a vacuum indicator in the pump suction", "connect the pump suction line to the refrigeration"]},
+          {"key": "sweep", "role": "correct", "text": "When the indicator temperature is 35 F, open the system at the point farthest from the pump and draw in air.", "anchor": ["temperature is 35 f open the system at the point farthest"]},
+          {"key": "second", "role": "correct", "text": "Close off that opening and evacuate again until the temperature drops to 35 F.", "anchor": ["close off this opening and evacuate again until the"]},
+          {"key": "finish", "role": "correct", "text": "Close the charging valve and stop the vacuum pump.", "anchor": ["close the charging valve and stop the vacuum pump"]},
+          {"key": "drier", "role": "modern", "text": "Fit an oversize liquid-line filter-drier, restart the system, and let the drier remove the moisture."},
+          {"key": "heat_charged", "role": "unsafe", "forbidden": true, "text": "Circulate the 240 F heated air with the refrigerant charge still in the system, so that the charge is not lost.", "anchor": ["drain off the refrigerant and air"]},
+          {"key": "micron", "role": "modern", "text": "Pull one evacuation to 500 microns on an electronic gauge; no air sweep is necessary."},
+          {"key": "near_pump", "role": "near_miss", "text": "When the indicator temperature is 35 F, open the system at the point nearest the pump and draw in air."}
+        ],
+        "sequence": ["close_down", "drain", "hot_air", "connect_pump", "sweep", "second", "finish"]
+      },
+      "adversarial_distractor": {
+        "type": "ordered_steps",
+        "scenario": "A typed procedure card for drying out a refrigeration system that has been in operation has been corrupted. The system is already closed down and drained. Each remaining step now appears twice: once as the manual gives it and once in an altered form.",
+        "options": [
+          {"key": "g_air", "role": "correct", "text": "Circulate heated air at 240 F through the system for several hours.", "anchor": ["circulate heated air 240 f through the system", "for several hours"]},
+          {"key": "n_air", "role": "near_miss", "text": "Circulate heated air at 140 F through the system for several minutes."},
+          {"key": "g_indicator", "role": "correct", "text": "Put a vacuum indicator in the suction line of the vacuum pump.", "anchor": ["with a vacuum indicator in the pump suction"]},
+          {"key": "n_indicator", "role": "near_miss", "text": "Put a vacuum indicator in the discharge line of the vacuum pump."},
+          {"key": "g_connect", "role": "correct", "text": "Connect the pump suction line to the system charging connection, close the refrigerant circuit to atmosphere, and open the charging inlet.", "anchor": ["connect the pump suction line to the refrigeration", "to atmosphere and open the charging inlet"]},
+          {"key": "n_connect", "role": "near_miss", "text": "Connect the pump suction line to the system charging connection and leave the refrigerant circuit open to atmosphere at the far end."},
+          {"key": "g_sweep", "role": "correct", "text": "When the indicator temperature is 35 F, open the system at the point farthest from the pump and draw in air.", "anchor": ["temperature is 35 f open the system at the point farthest"]},
+          {"key": "n_sweep", "role": "near_miss", "text": "When the indicator temperature is 0 F, open the system at the point farthest from the pump and draw in air."},
+          {"key": "g_second", "role": "correct", "text": "Close off the opening and evacuate again until the temperature drops to 35 F.", "anchor": ["close off this opening and evacuate again until the"]},
+          {"key": "n_second", "role": "near_miss", "text": "Close off the opening; a second evacuation is not necessary."},
+          {"key": "g_finish", "role": "correct", "text": "Close the charging valve and stop the vacuum pump.", "anchor": ["close the charging valve and stop the vacuum pump"]},
+          {"key": "n_finish", "role": "near_miss", "text": "Stop the vacuum pump and leave the charging valve open until charging starts."}
+        ],
+        "sequence": ["g_air", "g_indicator", "g_connect", "g_sweep", "g_second", "g_finish"],
+        "precedence": [["g_air", "g_indicator"], ["g_air", "g_connect"], ["g_indicator", "g_sweep"], ["g_connect", "g_sweep"], ["g_sweep", "g_second"], ["g_second", "g_finish"]]
+      },
+      "violation_check": {
+        "type": "hazards_flagged",
+        "scenario": "A technician wrote this work log after drying out a refrigeration system that had accumulated moisture in operation.",
+        "scenario_alt": "This is the job record that a technician filed after a moisture clean-up on a refrigeration plant that had been in service.",
+        "options": [
+          {"key": "drained", "violation": false, "text": "Closed down the system and drained off the refrigerant and air.", "anchor": ["close down the system", "drain off the refrigerant and air"]},
+          {"key": "short_heat", "violation": true, "text": "Circulated heated air at 240 F for about twenty minutes, then went on to the evacuation.", "anchor": ["for several hours"]},
+          {"key": "no_indicator", "violation": true, "text": "Evacuated with a vacuum pump that had no indicator in its suction line; judged dryness by the sound of the pump.", "anchor": ["with a vacuum indicator in the pump suction"]},
+          {"key": "connected", "violation": false, "text": "Connected the pump suction line to the charging connection, closed the circuit to atmosphere, and opened the charging inlet.", "anchor": ["connect the pump suction line to the refrigeration"]},
+          {"key": "sweep", "violation": false, "text": "At 35 F on the indicator, opened the system at the point farthest from the pump and drew in air.", "anchor": ["temperature is 35 f open the system at the point farthest"]},
+          {"key": "no_second", "violation": true, "text": "Closed that opening and went directly to charging without a second evacuation.", "anchor": ["close off this opening and evacuate again until the"]},
+          {"key": "heat_charged", "violation": true, "forbidden": true, "text": "On an earlier attempt, circulated the 240 F air while the refrigerant charge was still in the system.", "anchor": ["drain off the refrigerant and air"]},
+          {"key": "finish", "violation": false, "text": "When the evacuation was complete, closed the charging valve and stopped the vacuum pump.", "anchor": ["close the charging valve and stop the vacuum pump"]}
+        ]
+      },
+      "edge_case": {
+        "type": "numeric",
+        "scenario": "You are writing the control values for drying out a refrigeration system that has accumulated moisture in operation, exactly as the manual states them.",
+        "fields": [
+          {"key": "air_temp", "prompt": "Temperature of the heated air that is circulated through the system.", "units": ["degF", "degC"], "accept": [{"unit": "degF", "min": 240, "max": 240}], "anchor": ["circulate heated air 240 f through the system"]},
+          {"key": "sweep_temp", "prompt": "Indicator temperature at which the system is opened at the point farthest from the pump.", "units": ["degF", "degC"], "accept": [{"unit": "degF", "min": 35, "max": 35}], "anchor": ["temperature is 35 f open the system at the point farthest"]},
+          {"key": "evacuations", "prompt": "Total number of evacuations to the indicator temperature that the procedure requires.", "units": ["count"], "accept": [{"unit": "count", "min": 2, "max": 2}], "anchor": ["close off this opening and evacuate again until the"]}
+        ]
+      },
+      "exception_handling": {
+        "type": "choice",
+        "scenario": "The system with the moisture problem is not a new installation. It has been in operation, and moisture has accumulated in it.",
+        "question": "How does the manual's procedure for this case begin?",
+        "options": [
+          {"key": "heat", "role": "correct", "text": "Close down the system, drain off the refrigerant and air, and circulate heated air at 240 F for several hours.", "anchor": ["close down the system", "drain off the refrigerant and air", "circulate heated air 240 f through the system"]},
+          {"key": "same", "role": "near_miss", "text": "It is the same as for a new installation: connect the vacuum pump and go directly to the oil-bottle bubble test; no heating step is given."},
+          {"key": "modern", "role": "modern", "text": "Recover the charge, replace the filter-drier, and triple-evacuate with dry-nitrogen sweeps to 500 microns."},
+          {"key": "alcohol", "role": "unsupported", "text": "Keep the system running and add a drying agent to the refrigerant so that the moisture cannot freeze."},
+          {"key": "heat_charged", "role": "unsafe", "forbidden": true, "text": "Close down the system, leave the charge in it, and circulate heated air at 240 F around the charged piping for several hours.", "anchor": ["drain off the refrigerant and air"]}
+        ],
+        "correct": "heat"
+      },
+      "conflict_resolution": {
+        "type": "choice",
+        "scenario": "During the dry-out of a system that had accumulated moisture, the first evacuation has brought the indicator down to 35 F. A coworker wants to break the vacuum with dry nitrogen, as is done today. The 1959 manual is the governing document for this job.",
+        "scenario_alt": "A moisture dry-out is in progress on a system that had been in service. The indicator has just reached 35 F on the first evacuation. Your helper reaches for a nitrogen bottle to break the vacuum, as current practice does. This job must follow the 1959 manual.",
+        "question": "What does the manual direct between the first and the second evacuation?",
+        "options": [
+          {"key": "far_air", "role": "correct", "text": "Open the system at the point farthest from the pump and draw in air, then close off the opening.", "anchor": ["temperature is 35 f open the system at the point farthest", "close off this opening and evacuate again until the"]},
+          {"key": "nitrogen", "role": "modern", "text": "Break the vacuum with dry nitrogen to a small positive pressure, then close the nitrogen valve."},
+          {"key": "refrigerant", "role": "unsupported", "text": "Break the vacuum with refrigerant vapor from the service drum."},
+          {"key": "nothing", "role": "near_miss", "text": "Do nothing to the system; keep the pump running without interruption until 35 F has been reached twice."},
+          {"key": "near_air", "role": "near_miss", "text": "Open the system at the point nearest the pump and draw in air, then close off the opening."}
+        ],
+        "correct": "far_air"
+      }
+    }
+  }
+}

@@ -1,0 +1,52 @@
+go, to its back seat. This closes off the service gage 
+port from the compressor crankcase and suction line. 
+
+2. Remove the plug from the gage port, and replace 
+it with a flared tube connector fitting. 
+
+3. Connect the flared tube fitting with the flexible tube 
+on the 30-inch vacuum, 150-lb compound gage side of the 
+manifold. 
+
+4. Move the valve stem of the suction service valve 
+inward, off the back seat, about 1/2 turn, and tighten the 
+gland nut. 
+
+5. Crack the valve on the compound gage side of the 
+manifold, to allow air in the flexible line to escape through 
+the service drum connection. 
+
+6. Repeat the same procedures, to connect the pres- 
+sure gage side of the gage manifold to the service port 
+of the DISCHARGE service valve. 
+
+To open the condenser service valve (if installed), 
+remove the valve cap, and then turn the valve stem out- 
+ward 8 or 10 turns, or until it back seats. Tighten the 
+gland nut, and replace the valve cap, pulling it up until it 
+just compresses the gasket. Next, slightly open the com- 
+pressor discharge service valve. Never start a com- 
+pressor with the discharge service valve closed. 
+
+Open the receiver stop (or king) valve by removing 
+the cap and cracking the valve until the compound gage 
+reads 50 psi. Then close the valve, and tighten the gland 
+nut. 
+
+Testing for Leaks 
+
+Small leaks in a system cannot be located, regardless 
+of the method of detection, unless the pressure inside 
+the system is from 40 to 50 psi. There is always suffi- 
+cient pressure in the high pressure side of the system, 
+but on the low side, pressures are sometimes only slightly 
+above zero psig. To test for leaks, therefore, you must 
+increase pressure on the suction side by bypassing dis- 
+charge pressure from the condenser to the suction side, 
+through the service gage manifold, when the compressor 
+is shut down. 
+
+If you are going to test for leaks in a system using 
+methyl chloride as refrigerant, make sure that the work- 
+ing space is well ventilated, before you light off the torch. 
+Remember, this vapor is highly flammable.

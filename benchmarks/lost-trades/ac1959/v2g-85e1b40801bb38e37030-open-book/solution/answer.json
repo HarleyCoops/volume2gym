@@ -1,0 +1,24 @@
+{
+  "answer_type": "numeric",
+  "citation": {
+    "page": 138
+  },
+  "numeric": {
+    "q1": {
+      "unit": "turns",
+      "value": 0.5
+    },
+    "q2": {
+      "unit": "psi",
+      "value": 150
+    },
+    "q3": {
+      "unit": "inHg",
+      "value": 30
+    },
+    "q4": {
+      "unit": "psi",
+      "value": 50
+    }
+  }
+}

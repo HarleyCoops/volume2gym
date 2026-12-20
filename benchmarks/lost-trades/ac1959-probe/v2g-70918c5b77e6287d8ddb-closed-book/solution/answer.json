@@ -1,0 +1,13 @@
+{
+  "answer_type": "numeric",
+  "numeric": {
+    "q1": {
+      "unit": "MFD",
+      "value": 622
+    },
+    "q2": {
+      "unit": "MFD",
+      "value": 156
+    }
+  }
+}

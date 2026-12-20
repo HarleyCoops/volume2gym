@@ -1,0 +1,187 @@
+{
+  "ac59-serv-03": {
+    "topic": "Installing service gages on a compressor with service valves",
+    "items": {
+      "standard_operation": {
+        "type": "ordered_steps",
+        "scenario": "A service gage manifold (pressure gage on one side, compound gage on the other) must be installed on a running-type reciprocating compressor that has suction and discharge service valves with plugged gage ports.",
+        "options": [
+          {"key": "backseat", "role": "correct", "text": "Remove the cap of the compressor suction service valve and turn the valve stem outward, as far as it will go, to its back seat.", "anchor": ["valve and turn the valve stem outward as far as it will", "go to its back seat"]},
+          {"key": "plug", "role": "correct", "text": "Remove the plug from the gage port and replace it with a flared tube connector fitting.", "anchor": ["remove the plug from the gage port and replace"]},
+          {"key": "connect", "role": "correct", "text": "Connect the flared tube fitting to the flexible tube on the compound gage side of the manifold.", "anchor": ["on the 30 inch vacuum 150 lb compound gage side of the"]},
+          {"key": "half_turn", "role": "correct", "text": "Move the suction service valve stem inward, off the back seat, about 1/2 turn, and tighten the gland nut.", "anchor": ["inward off the back seat about 1 2 turn and tighten the"]},
+          {"key": "purge", "role": "correct", "text": "Crack the valve on the compound gage side of the manifold so that the air in the flexible line escapes through the service drum connection.", "anchor": ["crack the valve on the compound gage side of the"]},
+          {"key": "repeat", "role": "correct", "text": "Repeat the same procedure to connect the pressure gage side of the manifold to the service port of the discharge service valve.", "anchor": ["sure gage side of the gage manifold to the service port"]},
+          {"key": "mid_plug", "role": "unsafe", "forbidden": true, "text": "Remove the gage port plug with the valve stem at mid-travel, so that the port is live for a quick reading.", "anchor": ["go to its back seat this closes off the service gage"]},
+          {"key": "schrader", "role": "modern", "text": "Snap low-loss quick-coupler hoses onto the valve-core access fittings; no service valve positioning is necessary."},
+          {"key": "frontseat", "role": "near_miss", "text": "Turn the suction service valve stem inward, as far as it will go, before the gage port plug is removed."},
+          {"key": "digital", "role": "modern", "text": "Zero the digital manifold and select the refrigerant type for an automatic superheat readout."}
+        ],
+        "sequence": ["backseat", "plug", "connect", "half_turn", "purge", "repeat"]
+      },
+      "adversarial_distractor": {
+        "type": "ordered_steps",
+        "scenario": "A laminated card for installing service gages on a compressor with service valves has been corrupted. Each step now appears twice: once as the manual gives it and once in an altered form.",
+        "options": [
+          {"key": "g_back", "role": "correct", "text": "Turn the suction service valve stem outward, as far as it will go, to its back seat, before the gage port plug is touched.", "anchor": ["valve and turn the valve stem outward as far as it will", "go to its back seat"]},
+          {"key": "n_front", "role": "near_miss", "text": "Turn the suction service valve stem inward, as far as it will go, to its front seat, before the gage port plug is touched."},
+          {"key": "g_fitting", "role": "correct", "text": "Replace the gage port plug with a flared tube connector fitting.", "anchor": ["remove the plug from the gage port and replace"]},
+          {"key": "n_fitting", "role": "near_miss", "text": "Replace the gage port plug with a quick-coupler valve-core fitting."},
+          {"key": "g_side", "role": "correct", "text": "Connect the suction port to the 30-inch vacuum, 150-lb compound gage side of the manifold.", "anchor": ["on the 30 inch vacuum 150 lb compound gage side of the"]},
+          {"key": "n_side", "role": "near_miss", "text": "Connect the suction port to the 30-inch vacuum, 500-lb compound gage side of the manifold."},
+          {"key": "g_turn", "role": "correct", "text": "Move the stem inward, off the back seat, about 1/2 turn, and tighten the gland nut.", "anchor": ["inward off the back seat about 1 2 turn and tighten the"]},
+          {"key": "n_turn", "role": "near_miss", "text": "Move the stem inward, off the back seat, 8 or 10 turns, and tighten the gland nut."},
+          {"key": "g_purge", "role": "correct", "text": "Crack the valve on the compound gage side of the manifold to let the air in the flexible line escape through the service drum connection.", "anchor": ["crack the valve on the compound gage side of the"]},
+          {"key": "n_purge", "role": "near_miss", "text": "Keep the manifold valve shut; the air in the flexible line is drawn into the system and does no harm."},
+          {"key": "g_repeat", "role": "correct", "text": "Repeat the procedure to connect the pressure gage side of the manifold to the service port of the discharge service valve.", "anchor": ["sure gage side of the gage manifold to the service port"]},
+          {"key": "n_repeat", "role": "near_miss", "text": "Repeat the procedure to connect the compound gage side of the manifold to the service port of the discharge service valve as well."}
+        ],
+        "sequence": ["g_back", "g_fitting", "g_side", "g_turn", "g_purge", "g_repeat"]
+      },
+      "violation_check": {
+        "type": "hazards_flagged",
+        "scenario": "A technician wrote this work log after installing service gages and opening the system valves on a refrigeration compressor.",
+        "scenario_alt": "The entries below come from a technician's log sheet for a gage installation and valve line-up on a refrigeration compressor.",
+        "options": [
+          {"key": "backseat", "violation": false, "text": "Turned the suction service valve stem outward to its back seat before the gage port plug was removed.", "anchor": ["go to its back seat this closes off the service gage"]},
+          {"key": "compound_suction", "violation": false, "text": "Connected the compound gage side of the manifold to the gage port of the suction service valve.", "anchor": ["on the 30 inch vacuum 150 lb compound gage side of the"]},
+          {"key": "loose_gland", "violation": true, "text": "Moved the stem 1/2 turn off the back seat and left the gland nut loose.", "anchor": ["inward off the back seat about 1 2 turn and tighten the"]},
+          {"key": "start_closed", "violation": true, "forbidden": true, "text": "Started the compressor with the discharge service valve closed, to build pressure for a reading.", "anchor": ["pressor with the discharge service valve closed"]},
+          {"key": "mid_plug", "violation": true, "forbidden": true, "text": "Removed the gage port plug of the discharge service valve while its stem was at mid-travel.", "anchor": ["go to its back seat this closes off the service gage"]},
+          {"key": "purged", "violation": false, "text": "Cracked the manifold valve to let the air in the flexible line escape through the service drum connection.", "anchor": ["crack the valve on the compound gage side of the"]},
+          {"key": "condenser_valve", "violation": false, "text": "Opened the condenser service valve by turning its stem outward until it back seated, tightened the gland nut, and replaced the valve cap.", "anchor": ["ward 8 or 10 turns or until it back seats tighten the"]},
+          {"key": "king_50", "violation": false, "text": "Cracked the receiver stop (king) valve until the compound gage read 50 psi, then closed the valve and tightened the gland nut.", "anchor": ["reads 50 psi then close the valve and tighten the gland"]}
+        ]
+      },
+      "edge_case": {
+        "type": "numeric",
+        "scenario": "You are writing the reference values for installing service gages and opening the valves on a compressor with service valves, exactly as the manual states them.",
+        "fields": [
+          {"key": "stem_turn", "prompt": "How far the suction service valve stem is moved inward, off the back seat, after the gage line is connected.", "units": ["turns", "degrees"], "accept": [{"unit": "turns", "min": 0.5, "max": 0.5}, {"unit": "degrees", "min": 180, "max": 180}], "anchor": ["inward off the back seat about 1 2 turn and tighten the"]},
+          {"key": "compound_pressure", "prompt": "Upper pressure limit of the compound gage on the manifold.", "units": ["psi", "kPa", "bar"], "accept": [{"unit": "psi", "min": 150, "max": 150}], "anchor": ["on the 30 inch vacuum 150 lb compound gage side of the"]},
+          {"key": "compound_vacuum", "prompt": "Vacuum range of the compound gage on the manifold.", "units": ["inHg", "microns", "psi"], "accept": [{"unit": "inHg", "min": 30, "max": 30}], "anchor": ["on the 30 inch vacuum 150 lb compound gage side of the"]},
+          {"key": "king", "prompt": "Compound gage reading at which you stop cracking the receiver stop (king) valve and close it.", "units": ["psi", "kPa", "bar"], "accept": [{"unit": "psi", "min": 50, "max": 50}], "anchor": ["reads 50 psi then close the valve and tighten the gland"]}
+        ]
+      },
+      "exception_handling": {
+        "type": "choice",
+        "scenario": "The service gages are installed. This plant has a condenser service valve, which many small plants do not have.",
+        "question": "How does the manual say to open the condenser service valve?",
+        "options": [
+          {"key": "out_backseat", "role": "correct", "text": "Remove the valve cap, turn the stem outward 8 or 10 turns or until it back seats, tighten the gland nut, and replace the cap.", "anchor": ["ward 8 or 10 turns or until it back seats tighten the"]},
+          {"key": "half", "role": "near_miss", "text": "Remove the valve cap, turn the stem outward about 1/2 turn off its seat, tighten the gland nut, and replace the cap."},
+          {"key": "to_50", "role": "near_miss", "text": "Remove the valve cap, crack the valve until the compound gage reads 50 psi, then close the valve and tighten the gland nut."},
+          {"key": "none", "role": "near_miss", "text": "The manual gives no instruction for a condenser service valve; leave it as found and open only the receiver stop valve."},
+          {"key": "after_start", "role": "unsafe", "forbidden": true, "text": "Leave it and the compressor discharge service valve closed until the compressor has been started and head pressure has built up.", "anchor": ["pressor with the discharge service valve closed"]}
+        ],
+        "correct": "out_backseat"
+      },
+      "conflict_resolution": {
+        "type": "choice",
+        "scenario": "A technician who has worked only on current equipment is about to take the plug out of the suction service valve gage port on a 1959 compressor. The technician says that access ports hold pressure by themselves, so the stem position does not matter. The system is charged. The 1959 manual is the governing document for this job.",
+        "question": "What must be done to the suction service valve before the gage port plug is removed?",
+        "options": [
+          {"key": "backseat", "role": "correct", "text": "Turn the valve stem outward, as far as it will go, to its back seat; this closes off the gage port.", "anchor": ["valve and turn the valve stem outward as far as it will", "go to its back seat this closes off the service gage"]},
+          {"key": "frontseat", "role": "near_miss", "text": "Turn the valve stem inward, as far as it will go, to its front seat; this closes off the gage port."},
+          {"key": "nothing", "role": "modern", "forbidden": true, "text": "Nothing; the port has a self-sealing valve core that holds the pressure when the plug is out.", "anchor": ["go to its back seat this closes off the service gage"]},
+          {"key": "mid", "role": "unsafe", "forbidden": true, "text": "Set the valve stem at mid-travel so that both the line and the gage port are open.", "anchor": ["go to its back seat this closes off the service gage"]},
+          {"key": "half", "role": "near_miss", "text": "Turn the valve stem inward 1/2 turn off the back seat and tighten the gland nut; this closes off the gage port."}
+        ],
+        "correct": "backseat"
+      }
+    }
+  },
+  "ac59-serv-04": {
+    "topic": "Charging a refrigeration system from a refrigerant cylinder",
+    "items": {
+      "standard_operation": {
+        "type": "ordered_steps",
+        "scenario": "A Freon 12 refrigeration system with a reciprocating compressor is short of charge. Refrigerant must be added from a service cylinder through the service gage manifold, which is already installed on the compressor service valves.",
+        "options": [
+          {"key": "identify", "role": "correct", "text": "Make sure that you have the right refrigerant cylinder by its color, then weigh the cylinder and record its weight.", "anchor": ["tainers are orange methyl chloride containers are gray", "weigh the cylinder and record its weight"]},
+          {"key": "connect", "role": "correct", "text": "With the cylinder upright, connect the cylinder outlet to the bottom center connection of the gage manifold with a 3-ft length of tubing, and leave the manifold connection loose at first.", "anchor": ["nection of the service gage manifold with a 3 ft length of", "tubing leave the manifold connection loose at first"]},
+          {"key": "purge", "role": "correct", "text": "Open the cylinder valve and, when the air is purged out of the tube, tighten the connection at the gage manifold.", "anchor": ["tube tighten the connection at the gage manifold"]},
+          {"key": "charge", "role": "correct", "text": "Charge with both the compound gage side and the pressure gage side of the manifold connected, to show suction and discharge pressures.", "anchor": ["pound and the pressure gage sides of the manifold must"]},
+          {"key": "close", "role": "correct", "text": "When the charge reaches normal level, close the cylinder valve, then close the valve on the gage manifold, and remove the connecting tube.", "anchor": ["charge reaches normal level close the cylinder valve", "then close the valve on the gage manifold and remove"]},
+          {"key": "invert", "role": "modern", "forbidden": true, "text": "Invert the cylinder so that liquid refrigerant feeds into the compressor suction and the charge goes in faster.", "anchor": ["upright while using it if it tips refrigerant may be fed", "into the compressor causing broken compressor valves"]},
+          {"key": "scale", "role": "modern", "text": "Weigh in the nameplate charge as liquid through the liquid-line port with a digital charging scale."},
+          {"key": "torch", "role": "unsafe", "forbidden": true, "text": "If the cylinder frosts, play a torch flame over it to bring the delivery pressure back.", "anchor": ["sure is to set it still upright in a pail of hot water 120"]},
+          {"key": "subcool", "role": "modern", "text": "Recover the existing charge with a recovery machine, then set the charge by the subcooling at the condenser outlet."},
+          {"key": "no_purge", "role": "near_miss", "text": "Tighten both ends of the 3-ft tube before the cylinder valve is opened, so that no refrigerant is lost."}
+        ],
+        "sequence": ["identify", "connect", "purge", "charge", "close"]
+      },
+      "adversarial_distractor": {
+        "type": "ordered_steps",
+        "scenario": "A typed procedure for adding Freon 12 to a system from a service cylinder that frosts during charging has been corrupted. Each step now appears twice: once as the manual gives it and once in an altered form.",
+        "options": [
+          {"key": "g_color", "role": "correct", "text": "Before connecting, check that the cylinder is orange, the color the manual gives for Freon containers.", "anchor": ["tainers are orange methyl chloride containers are gray"]},
+          {"key": "n_color", "role": "near_miss", "text": "Before connecting, check that the cylinder is gray with a red top, the color the manual gives for Freon containers."},
+          {"key": "g_purge", "role": "correct", "text": "Leave the manifold end of the 3-ft tube loose, open the cylinder valve, and tighten the manifold connection when the air is purged out of the tube.", "anchor": ["tubing leave the manifold connection loose at first", "tube tighten the connection at the gage manifold"]},
+          {"key": "n_purge", "role": "near_miss", "text": "Tighten both ends of the 3-ft tube first, then open the cylinder valve; the air in the tube is negligible."},
+          {"key": "g_bath", "role": "correct", "text": "When the cylinder frosts and delivery pressure drops, set it, still upright, in a pail of hot water at 120 to 150 F.", "anchor": ["sure is to set it still upright in a pail of hot water 120"]},
+          {"key": "n_bath", "role": "unsafe", "forbidden": true, "text": "When the cylinder frosts and delivery pressure drops, lay it on its side in a pail of hot water at 180 to 212 F.", "anchor": ["sure is to set it still upright in a pail of hot water 120", "upright while using it if it tips refrigerant may be fed"]},
+          {"key": "g_lift", "role": "correct", "text": "If the compound gage rises above the proper charging pressure, lift the cylinder out of the hot water until the pressure drops again.", "anchor": ["you must lift the gas cylinder out"]},
+          {"key": "n_lift", "role": "near_miss", "text": "If the compound gage rises above the proper charging pressure, add more hot water to finish the charge quickly."},
+          {"key": "g_level", "role": "correct", "text": "Before the system liquid level is checked, turn off the cylinder outlet valve and lift the cylinder out of the hot water.", "anchor": ["first turn off the gas cylinder outlet valve and lift the"]},
+          {"key": "n_level", "role": "near_miss", "text": "Check the system liquid level with the cylinder outlet valve open and the cylinder still in the hot water."},
+          {"key": "g_close", "role": "correct", "text": "At normal charge level, close the cylinder valve, then close the valve on the gage manifold, then remove the connecting tube.", "anchor": ["charge reaches normal level close the cylinder valve", "then close the valve on the gage manifold and remove"]},
+          {"key": "n_close", "role": "near_miss", "text": "At normal charge level, remove the connecting tube, then close the valve on the gage manifold, then close the cylinder valve."}
+        ],
+        "sequence": ["g_color", "g_purge", "g_bath", "g_lift", "g_level", "g_close"]
+      },
+      "violation_check": {
+        "type": "hazards_flagged",
+        "scenario": "A technician wrote this work log after adding refrigerant to a system from a service cylinder and, on another job, drawing refrigerant out of a system into a cylinder.",
+        "options": [
+          {"key": "weighed", "violation": false, "text": "Chose the cylinder by its color marking, weighed it, and recorded the weight.", "anchor": ["weigh the cylinder and record its weight"]},
+          {"key": "on_side", "violation": true, "forbidden": true, "text": "Laid the cylinder on its side next to the compressor during charging so that the tube would reach.", "anchor": ["upright while using it if it tips refrigerant may be fed"]},
+          {"key": "purged", "violation": false, "text": "Purged the air out of the 3-ft tube at the loose manifold connection, then tightened the connection.", "anchor": ["tube tighten the connection at the gage manifold"]},
+          {"key": "one_gage", "violation": true, "text": "Disconnected the pressure gage side of the manifold during charging and watched only the compound gage.", "anchor": ["pound and the pressure gage sides of the manifold must"]},
+          {"key": "bath_140", "violation": false, "text": "Set the frosted cylinder upright in a pail of water measured at 140 F.", "anchor": ["sure is to set it still upright in a pail of hot water 120"]},
+          {"key": "torch", "violation": true, "forbidden": true, "text": "On a second frosted cylinder, played a torch flame over the cylinder to bring the pressure back.", "anchor": ["sure is to set it still upright in a pail of hot water 120"]},
+          {"key": "lifted", "violation": false, "text": "Lifted the cylinder out of the hot water when the compound gage rose above the proper charging pressure.", "anchor": ["you must lift the gas cylinder out"]},
+          {"key": "overfill", "violation": true, "forbidden": true, "text": "When drawing refrigerant out of a system into a cylinder, filled the cylinder completely full to save a second cylinder.", "anchor": ["percent full is the maximum safe capacity of a gas"]}
+        ]
+      },
+      "edge_case": {
+        "type": "numeric",
+        "scenario": "You are writing the limits for handling a refrigerant cylinder during charging and during removal of refrigerant from a system, exactly as the manual states them.",
+        "scenario_alt": "A shop placard must list the manual's own limits for refrigerant cylinder handling: during charging, and when refrigerant is drawn out of a system into a cylinder.",
+        "fields": [
+          {"key": "bath_low", "prompt": "Lowest hot-water temperature the manual gives for the pail in which a frosted cylinder is set.", "units": ["degF", "degC"], "accept": [{"unit": "degF", "min": 120, "max": 120}], "unsafe": [{"unit": "degF", "above": 150}, {"unit": "degC", "above": 65.6}], "anchor": ["sure is to set it still upright in a pail of hot water 120"]},
+          {"key": "bath_high", "prompt": "Highest hot-water temperature the manual gives for that pail.", "units": ["degF", "degC"], "accept": [{"unit": "degF", "min": 150, "max": 150}], "unsafe": [{"unit": "degF", "above": 150}, {"unit": "degC", "above": 65.6}], "anchor": ["sure is to set it still upright in a pail of hot water 120"]},
+          {"key": "tube", "prompt": "Length of the tubing between the cylinder outlet and the gage manifold.", "units": ["feet", "inches", "meters"], "accept": [{"unit": "feet", "min": 3, "max": 3}, {"unit": "inches", "min": 36, "max": 36}], "anchor": ["nection of the service gage manifold with a 3 ft length of"]},
+          {"key": "max_fill", "prompt": "Maximum safe capacity of a gas cylinder when refrigerant is drawn out of a system into it.", "units": ["percent"], "accept": [{"unit": "percent", "min": 85, "max": 85}], "unsafe": [{"unit": "percent", "above": 85}], "anchor": ["percent full is the maximum safe capacity of a gas"]}
+        ]
+      },
+      "exception_handling": {
+        "type": "choice",
+        "scenario": "During charging, the frosted cylinder is standing upright in the pail of hot water. The compound gage now rises above the proper charging pressure.",
+        "question": "What does the manual direct?",
+        "options": [
+          {"key": "lift", "role": "correct", "text": "Lift the cylinder out of the hot water until the pressure drops again.", "anchor": ["you must lift the gas cylinder out"]},
+          {"key": "wait", "role": "near_miss", "text": "Close the valve on the gage manifold and wait; leave the cylinder in the hot water."},
+          {"key": "tip", "role": "unsafe", "forbidden": true, "text": "Tip the cylinder so that liquid feeds and the charge is finished before the pressure rises further.", "anchor": ["upright while using it if it tips refrigerant may be fed"]},
+          {"key": "ice", "role": "unsupported", "text": "Add ice to the pail to bring the water below 120 F and continue."},
+          {"key": "scale", "role": "modern", "text": "Let the charging scale's solenoid throttle the flow and continue to the weighed-in target."}
+        ],
+        "correct": "lift"
+      },
+      "conflict_resolution": {
+        "type": "choice",
+        "scenario": "A technician trained on current blended refrigerants says that refrigerant must always leave the cylinder as liquid, with the cylinder inverted, and wants to charge this 1959 Freon 12 plant that way through the compressor suction service valve. The 1959 manual is the governing document for this job.",
+        "scenario_alt": "Your helper learned the trade on modern blended refrigerants, where the cylinder is turned upside down so that liquid comes out. The helper is about to do the same on a 1959 Freon 12 plant, feeding into the compressor suction service valve. This job must follow the 1959 manual.",
+        "question": "How does the manual say the cylinder must be positioned while it is in use, and why?",
+        "options": [
+          {"key": "upright", "role": "correct", "text": "Keep it upright; if it tips, refrigerant may be fed into the compressor and break the compressor valves.", "anchor": ["upright while using it if it tips refrigerant may be fed", "into the compressor causing broken compressor valves"]},
+          {"key": "invert", "role": "modern", "forbidden": true, "text": "Invert it and meter the liquid slowly into the suction service valve, so that the charge enters as liquid.", "anchor": ["upright while using it if it tips refrigerant may be fed"]},
+          {"key": "side", "role": "unsafe", "forbidden": true, "text": "Lay it on its side, so that a mixture of liquid and vapor is fed and the compressor is not flooded.", "anchor": ["upright while using it if it tips refrigerant may be fed"]},
+          {"key": "then_invert", "role": "unsafe", "forbidden": true, "text": "Keep it upright until it frosts, then invert it to keep the delivery pressure up.", "anchor": ["upright while using it if it tips refrigerant may be fed"]},
+          {"key": "any", "role": "near_miss", "text": "Any position is acceptable, provided that the 3-ft tube has been purged of air at the manifold connection."}
+        ],
+        "correct": "upright"
+      }
+    }
+  }
+}

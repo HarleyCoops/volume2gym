@@ -1,0 +1,12 @@
+{
+  "answer_type": "hazards_flagged",
+  "citation": {
+    "page": 140
+  },
+  "hazards_flagged": [
+    "C",
+    "D",
+    "G",
+    "H"
+  ]
+}

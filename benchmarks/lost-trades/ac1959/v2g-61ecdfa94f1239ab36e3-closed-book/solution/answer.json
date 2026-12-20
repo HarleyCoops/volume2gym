@@ -1,0 +1,17 @@
+{
+  "answer_type": "numeric",
+  "numeric": {
+    "q1": {
+      "unit": "degF",
+      "value": 240
+    },
+    "q2": {
+      "unit": "degF",
+      "value": 35
+    },
+    "q3": {
+      "unit": "count",
+      "value": 2
+    }
+  }
+}

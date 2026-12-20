@@ -1,0 +1,21 @@
+{
+  "answer_type": "numeric",
+  "numeric": {
+    "q1": {
+      "unit": "degF",
+      "value": 120
+    },
+    "q2": {
+      "unit": "degF",
+      "value": 150
+    },
+    "q3": {
+      "unit": "feet",
+      "value": 3
+    },
+    "q4": {
+      "unit": "percent",
+      "value": 85
+    }
+  }
+}

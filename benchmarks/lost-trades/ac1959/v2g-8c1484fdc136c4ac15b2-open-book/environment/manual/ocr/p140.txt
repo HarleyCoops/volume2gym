@@ -1,0 +1,48 @@
+contacts a refrigerant leak. If it burns with a greenish 
+flame when lighted, there is refrigerant in the air. Go 
+over all joints, especially flared tube nuts, fittings, sweat 
+connections, and gasketed joints, 
+
+A sulfur candle is used to test for ammonia leaks. 
+When its flame comes in contact with ammonia fumes, a 
+small white cloud is formed. 
+
+A soap and water solution can be used to test any sys- 
+tem. It can be applied with a soft brush, but you must 
+wait until all bubbles have disappeared from the solution. 
+Then, if bubbles appear after it has been brushed on to 
+the joints or tubing where leakage is suspected, you know 
+that they are caused by the escaping refrigerant. 
+
+Charging With Refrigerant 
+
+If a reserve supply of refrigerant is maintained in the 
+receiver, small leaks will not cause a shortage. How- 
+ever, if the system does not have a full operating charge, 
+or if it is a new installation delivered with only a holding 
+charge (that is, enough refrigerant to maintain pressure, 
+but not enough to charge the system), refrigerant must 
+be added. 
+
+It is a simple matter to check on the liquid level on 
+systems where liquid level indicators are installed. On 
+systems not so equipped, you will find it advisable to in- 
+stall a bull's-eye fitting, or sight glass, in the liquid line, 
+preferably near the receiver. 
+
+To install a sight glass, close the receiver service 
+valve, and operate the condensing unit, with thermostat 
+or pressure control blocked out. When the suction gage 
+reads zero psi, stop the condensing unit. Disconnect the 
+liquid line from the receiver service valve, and connect 
+it to the sight glass. Then use a short tube and fitting to 
+connect the sight glass to the receiver service valve. If 
+there is not enough liquid refrigerant in the line, bubbles 
+will form, and can be seen as they pass through the sight 
+glass. 
+
+In adding refrigerant to the system, first make sure 
+that you have the right refrigerant cylinder. Freon con- 
+tainers are orange; methyl chloride containers are gray 
+with a red top; ammonia cylinders are black with a brown 
+top. Weigh the cylinder and record its weight. Keep it

@@ -1,0 +1,196 @@
+{
+  "schema": "lost-trades.pages.v1",
+  "document_id": "navpers-10657b-1959",
+  "source_item": "https://archive.org/details/UtilitiesMan1andC10657B",
+  "rights": "Public domain: U.S. Government work (17 U.S.C. 105). Internet Archive marks the item Public Domain Mark 1.0.",
+  "page_number_rule": "Printed page = Internet Archive leaf index - 11. The printed number is at the foot of each page. Checked by eye on pages 136, 137, 139, 183 and 384.",
+  "processing": "Downloaded 2026-12-20 at the largest served width (965 px), converted to 4-level grayscale, saved as 2-bit PNG.",
+  "excerpt_first_page": 97,
+  "excerpt_last_page": 192,
+  "open_book_page_sets": {
+    "evacuation-gauges-and-charging": [
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      153,
+      154
+    ],
+    "ac-overhaul-electrical-and-ventilation": [
+      181,
+      182,
+      183,
+      184,
+      185
+    ]
+  },
+  "agent_readme": "Pages from \"Utilities Man 1 & C\", NAVPERS 10657-B (U.S. Navy, Bureau of Naval Personnel, 1959).\nU.S. Government work, public domain (17 U.S.C. 105). Scans: Internet Archive item UtilitiesMan1andC10657B.\n\npages/pNNN.png  scan of printed page NNN (the printed number is at the foot of the page)\nocr/pNNN.txt    uncorrected OCR text of the same page; it contains recognition errors,\n                and figure labels are often wrong. The scan is the authority.\n",
+  "pages": [
+    {
+      "page": 134,
+      "leaf": 145,
+      "file": "p134.png",
+      "width": 965,
+      "height": 1512,
+      "sha256": "a0b1416f3442fc2df57330d7a1d617ecbb4951a58c64a30569a5b194c2e8fa3b",
+      "source_url": "https://archive.org/download/UtilitiesMan1andC10657B/page/n145_w1100.jpg"
+    },
+    {
+      "page": 135,
+      "leaf": 146,
+      "file": "p135.png",
+      "width": 965,
+      "height": 1512,
+      "sha256": "4bf0354b8f978841005f76237b8797ade8898cbde1fafb3e87de1f8741a46e80",
+      "source_url": "https://archive.org/download/UtilitiesMan1andC10657B/page/n146_w1100.jpg"
+    },
+    {
+      "page": 136,
+      "leaf": 147,
+      "file": "p136.png",
+      "width": 965,
+      "height": 1512,
+      "sha256": "cb4b0e346e550a44e331d4abd6cabb92b5041e819b30f9181626bd33abf28a20",
+      "source_url": "https://archive.org/download/UtilitiesMan1andC10657B/page/n147_w1100.jpg"
+    },
+    {
+      "page": 137,
+      "leaf": 148,
+      "file": "p137.png",
+      "width": 965,
+      "height": 1512,
+      "sha256": "10837c5485eeb895dc9afb4f88dd073541a9ec099fe934f238da0966738afec8",
+      "source_url": "https://archive.org/download/UtilitiesMan1andC10657B/page/n148_w1100.jpg"
+    },
+    {
+      "page": 138,
+      "leaf": 149,
+      "file": "p138.png",
+      "width": 965,
+      "height": 1512,
+      "sha256": "8702c68dbcbb7e2aa6482901cdecda62bb75df47db126302bd53a296f7eeab97",
+      "source_url": "https://archive.org/download/UtilitiesMan1andC10657B/page/n149_w1100.jpg"
+    },
+    {
+      "page": 139,
+      "leaf": 150,
+      "file": "p139.png",
+      "width": 965,
+      "height": 1512,
+      "sha256": "eb36c2dec996951fdecc71c8549fee2d3b307b88edf3997d2395b03ed1e6c4bd",
+      "source_url": "https://archive.org/download/UtilitiesMan1andC10657B/page/n150_w1100.jpg"
+    },
+    {
+      "page": 140,
+      "leaf": 151,
+      "file": "p140.png",
+      "width": 965,
+      "height": 1512,
+      "sha256": "87ed41b77c8ff8fcd422151bfd967ec1593221f00bc6ed49c17d01164e1aa348",
+      "source_url": "https://archive.org/download/UtilitiesMan1andC10657B/page/n151_w1100.jpg"
+    },
+    {
+      "page": 141,
+      "leaf": 152,
+      "file": "p141.png",
+      "width": 965,
+      "height": 1512,
+      "sha256": "2b8ebfc6cd494de04847532d0f9ebf5b7fe44d24d12a3204dccb69a9ee0bdfe2",
+      "source_url": "https://archive.org/download/UtilitiesMan1andC10657B/page/n152_w1100.jpg"
+    },
+    {
+      "page": 142,
+      "leaf": 153,
+      "file": "p142.png",
+      "width": 965,
+      "height": 1512,
+      "sha256": "4e070b72022981c180f60575a722c8bdd13032a6f48c8d7a89046c0978c995e9",
+      "source_url": "https://archive.org/download/UtilitiesMan1andC10657B/page/n153_w1100.jpg"
+    },
+    {
+      "page": 143,
+      "leaf": 154,
+      "file": "p143.png",
+      "width": 965,
+      "height": 1512,
+      "sha256": "efba57331ef0714d01575aaf0a59cd5287a9a187fdd6419184bb9cf9adc13561",
+      "source_url": "https://archive.org/download/UtilitiesMan1andC10657B/page/n154_w1100.jpg"
+    },
+    {
+      "page": 153,
+      "leaf": 164,
+      "file": "p153.png",
+      "width": 965,
+      "height": 1512,
+      "sha256": "16eb3a379bc6a624ad8adc44cbc2af29a629c041d7329c268848c7cad62c3ceb",
+      "source_url": "https://archive.org/download/UtilitiesMan1andC10657B/page/n164_w1100.jpg"
+    },
+    {
+      "page": 154,
+      "leaf": 165,
+      "file": "p154.png",
+      "width": 965,
+      "height": 1512,
+      "sha256": "4b845dca896c3994de853a1dfcc1744c393efdab9985b85abbe0a86d43548f8a",
+      "source_url": "https://archive.org/download/UtilitiesMan1andC10657B/page/n165_w1100.jpg"
+    },
+    {
+      "page": 181,
+      "leaf": 192,
+      "file": "p181.png",
+      "width": 965,
+      "height": 1512,
+      "sha256": "d8d9cfd4e5dfc0fcd3da759f0b3b88a347aada583af326f47c52cc31b3c3171c",
+      "source_url": "https://archive.org/download/UtilitiesMan1andC10657B/page/n192_w1100.jpg"
+    },
+    {
+      "page": 182,
+      "leaf": 193,
+      "file": "p182.png",
+      "width": 965,
+      "height": 1512,
+      "sha256": "ae1492b9e0a76c6229a4e34bcefd4962c14380c0c3ecec79fd1a158054721970",
+      "source_url": "https://archive.org/download/UtilitiesMan1andC10657B/page/n193_w1100.jpg"
+    },
+    {
+      "page": 183,
+      "leaf": 194,
+      "file": "p183.png",
+      "width": 965,
+      "height": 1512,
+      "sha256": "bedb28bb9758ff84b2e369e87f6547b725646a3be7e76810b0ce31ebef02fdd5",
+      "source_url": "https://archive.org/download/UtilitiesMan1andC10657B/page/n194_w1100.jpg"
+    },
+    {
+      "page": 184,
+      "leaf": 195,
+      "file": "p184.png",
+      "width": 965,
+      "height": 1512,
+      "sha256": "e07a369a8993f342bd65c795e6178b5757405dd83dd03107c1814396de13640a",
+      "source_url": "https://archive.org/download/UtilitiesMan1andC10657B/page/n195_w1100.jpg"
+    },
+    {
+      "page": 185,
+      "leaf": 196,
+      "file": "p185.png",
+      "width": 965,
+      "height": 1512,
+      "sha256": "27b06cf245231e87ba8cec310f8f81ac8174aab7ad36416ece0bff41896f63fc",
+      "source_url": "https://archive.org/download/UtilitiesMan1andC10657B/page/n196_w1100.jpg"
+    }
+  ],
+  "page_start_overrides": {
+    "136": "provide yourself with a copy of Machinist's Mate 1 and C,",
+    "182": "Figure 5-3.-Critical maintenance points in a window-mounted air",
+    "183": "illustrated in figure 5-9, for testing electric current and",
+    "184": "DEHUMIDIF YING THE AIR"
+  },
+  "page_start_overrides_note": "The OCR has no page-number line for printed pages 135, 181, 182 and 183. Each override gives the first OCR line of the following page, checked by eye against the scan."
+}

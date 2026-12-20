@@ -1,0 +1,45 @@
+provide yourself with a copy of Machinist's Mate 1 and C, 
+NavPers 10525. Chapter 11 of this training course con- 
+tains a great deal of helpful information, as well as a 
+trouble -diagnosis chart. Refrigeration, Air Conditioning, 
+Evaporative (Desert) Cooling and Ventilation, War De- 
+partment Technical Manual 5-670, is another excellent 
+guide to the proper operation and maintenance of refrig- 
+erating and air conditioning equipment. This text, also, 
+has a very practical and complete trouble -shooting chart. 
+
+Testing for Levelness 
+
+Before starting up any new refrigeration installations, 
+use a spirit level to test the levelness of cabinets, con- 
+densing units, and evaporative condensers. Where nec- 
+essary, use shims, washers, or anchor plates, to ensure 
+that the equipment is level. 
+
+Purging Air 
+
+As much vacuum as possible must be drawn on all 
+new or overhauled installations, in order to remove air 
+and moisture from the system. 
+
+A separate vacuum pump must be used. If none is 
+available, you can improvise one by using a spare 1/3 
+hp compressor connected to a 1/3 or 1/4 hp motor. 
+Connect the suction side of the vacuum pump to the suc- 
+tion service valve of the refrigerator compressor, and 
+turn the valve to the halfway position, so that vacuum is 
+drawn from compressor crankcase and suction line back 
+through the evaporator, expansion valve and liquid line, 
+to the receiver stop valve (king valve) if closed. If the 
+receiver stop valve, condenser stop valve, and discharge 
+service valve are open, there will be complete evacua- 
+tion; the vacuum pump will draw back through the receiver 
+and condenser to the compressor discharge valve plate 
+in the head of the compressor. 
+
+Connect a length of copper tubing to the discharge 
+outlet of the vacuum pump. Operate the pump until you 
+have a vacuum of at least 25 inches. Then submerge the 
+other end of the tubing in a bottle of clean compressor 
+oil; the end should be 2 or 3 inches below the surface of 
+the oil. Continue to operate the vacuum pump. When

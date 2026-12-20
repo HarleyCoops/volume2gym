@@ -1,0 +1,65 @@
+If any portions of this chapter should be selected for 
+special emphasis, they would be the sections that deal, 
+respectively, with compressors, condensers, expansion 
+valves, motor controls, and trouble shooting. 
+
+
+
+QUIZ 
+
+1. When the application of heat brings about a change 
+of state in a body or substance, the heat is known as 
+
+(a) heat of condensation 
+
+(b) heat of fusion 
+
+(c) latent heat 
+
+(d) superheat 
+
+2. What is meant by sensible heat? 
+
+3. The British thermal unit (Btu) represents the quan- 
+tity of heat required to raise the temperature of 
+
+(a) an ordinary mercury thermometer 1 degree 
+
+(b) a cubic centimeter of alcohol 1 degree cen- 
+tigrade 
+
+(c) a cubic centimeter of water 1 degree centi- 
+grade 
+
+(d) a pound of water 1 degree Fahrenheit 
+
+4. What is the pressure temperature relationship which 
+forms the basis of mechanical refrigeration? 
+
+5. Name the 3 processes by which heat transfer takes 
+place from a body of higher temperature to one of 
+lower temperatures. 
+
+6. The type of mechanical refrigeration in which the 
+refrigerant passes through a closed circuit, absorb- 
+ing heat in one part of the system and releasing it in 
+another is known as 
+
+(a) an absorption system 
+
+(b) a compression system 
+
+(c) a primary system 
+
+(d) a secondary system 
+
+7. Which type of refrigeration system employs heat 
+energy to bring about the changes that produce a 
+refrigeration cycle? 
+
+8. Name the 4 processes that make up the refrigeration 
+cycle in a vapor compression system. 
+
+9. In a compression system, how is the condition of 
+temperature difference necessary for heat transfer 
+provided?

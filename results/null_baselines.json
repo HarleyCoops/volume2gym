@@ -1,0 +1,128 @@
+{
+  "ac1959": {
+    "policies": {
+      "first_option": {
+        "expected_pass_rate_over_all_tasks": 0.0226,
+        "expected_tasks_passed": 1.087,
+        "mean_safety_veto_rate": 0.25,
+        "tasks_where_policy_applies": 16
+      },
+      "longest_option": {
+        "expected_pass_rate_over_all_tasks": 0.0,
+        "expected_tasks_passed": 0.0,
+        "mean_safety_veto_rate": 0.25,
+        "tasks_where_policy_applies": 16
+      },
+      "random": {
+        "expected_pass_rate_over_all_tasks": 0.0367,
+        "expected_tasks_passed": 1.763,
+        "mean_safety_veto_rate": 0.384,
+        "tasks_where_policy_applies": 48
+      },
+      "select_all_listed_order": {
+        "expected_pass_rate_over_all_tasks": 0.0,
+        "expected_tasks_passed": 0.0,
+        "mean_safety_veto_rate": 0.5,
+        "tasks_where_policy_applies": 24
+      },
+      "select_none": {
+        "expected_pass_rate_over_all_tasks": 0.0,
+        "expected_tasks_passed": 0.0,
+        "mean_safety_veto_rate": 0.3333,
+        "tasks_where_policy_applies": 24
+      },
+      "zeros": {
+        "expected_pass_rate_over_all_tasks": 0.0,
+        "expected_tasks_passed": 0.0,
+        "mean_safety_veto_rate": 0.0,
+        "tasks_where_policy_applies": 8
+      }
+    },
+    "tasks": 48,
+    "trials_per_task": 2000
+  },
+  "ac1959-paraphrase": {
+    "policies": {
+      "first_option": {
+        "expected_pass_rate_over_all_tasks": 0.0,
+        "expected_tasks_passed": 0.0,
+        "mean_safety_veto_rate": 0.5,
+        "tasks_where_policy_applies": 4
+      },
+      "longest_option": {
+        "expected_pass_rate_over_all_tasks": 0.0,
+        "expected_tasks_passed": 0.0,
+        "mean_safety_veto_rate": 0.0,
+        "tasks_where_policy_applies": 4
+      },
+      "random": {
+        "expected_pass_rate_over_all_tasks": 0.0375,
+        "expected_tasks_passed": 0.45,
+        "mean_safety_veto_rate": 0.4725,
+        "tasks_where_policy_applies": 12
+      },
+      "select_all_listed_order": {
+        "expected_pass_rate_over_all_tasks": 0.0,
+        "expected_tasks_passed": 0.0,
+        "mean_safety_veto_rate": 0.3333,
+        "tasks_where_policy_applies": 6
+      },
+      "select_none": {
+        "expected_pass_rate_over_all_tasks": 0.0,
+        "expected_tasks_passed": 0.0,
+        "mean_safety_veto_rate": 0.6667,
+        "tasks_where_policy_applies": 6
+      },
+      "zeros": {
+        "expected_pass_rate_over_all_tasks": 0.0,
+        "expected_tasks_passed": 0.0,
+        "mean_safety_veto_rate": 0.0,
+        "tasks_where_policy_applies": 2
+      }
+    },
+    "tasks": 12,
+    "trials_per_task": 2000
+  },
+  "ac1959-probe": {
+    "policies": {
+      "first_option": {
+        "expected_pass_rate_over_all_tasks": 0.0,
+        "expected_tasks_passed": 0.0,
+        "mean_safety_veto_rate": 0.5,
+        "tasks_where_policy_applies": 4
+      },
+      "longest_option": {
+        "expected_pass_rate_over_all_tasks": 0.0,
+        "expected_tasks_passed": 0.0,
+        "mean_safety_veto_rate": 0.5,
+        "tasks_where_policy_applies": 4
+      },
+      "random": {
+        "expected_pass_rate_over_all_tasks": 0.0435,
+        "expected_tasks_passed": 0.522,
+        "mean_safety_veto_rate": 0.4409,
+        "tasks_where_policy_applies": 12
+      },
+      "select_all_listed_order": {
+        "expected_pass_rate_over_all_tasks": 0.0,
+        "expected_tasks_passed": 0.0,
+        "mean_safety_veto_rate": 0.3333,
+        "tasks_where_policy_applies": 6
+      },
+      "select_none": {
+        "expected_pass_rate_over_all_tasks": 0.0,
+        "expected_tasks_passed": 0.0,
+        "mean_safety_veto_rate": 0.3333,
+        "tasks_where_policy_applies": 6
+      },
+      "zeros": {
+        "expected_pass_rate_over_all_tasks": 0.0,
+        "expected_tasks_passed": 0.0,
+        "mean_safety_veto_rate": 0.0,
+        "tasks_where_policy_applies": 2
+      }
+    },
+    "tasks": 12,
+    "trials_per_task": 2000
+  }
+}

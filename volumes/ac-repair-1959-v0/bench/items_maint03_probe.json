@@ -1,0 +1,86 @@
+{
+  "ac59-maint-03": {
+    "topic": "Capacitor wiring of the electric current tester (Figure 5-9)",
+    "scan_verified": "Lead letters M, N, P, Q were read from the page 183 scan (figure note and body text). The Internet Archive OCR garbles these letters, so text anchors cannot verify them.",
+    "items": {
+      "standard_operation": {
+        "type": "ordered_steps",
+        "order_graded": false,
+        "scenario": "You will use the electric current tester shown in the manual (the ampere and voltage testing device with two test capacitors, whose leads are marked M, N, P and Q) on a 115-volt service.",
+        "options": [
+          {"key": "m_q", "role": "correct", "text": "Connect capacitor lead M to lead Q with a connector.", "anchor": ["should wire your capacitors in parallel when testing on a"]},
+          {"key": "n_p", "role": "correct", "text": "Connect capacitor lead N to lead P with a connector.", "anchor": ["should wire your capacitors in parallel when testing on a"]},
+          {"key": "n_q", "role": "near_miss", "text": "Connect capacitor lead N to lead Q with a connector."},
+          {"key": "m_p", "role": "near_miss", "text": "Connect capacitor lead M to lead P with a connector."},
+          {"key": "m_n", "role": "near_miss", "text": "Connect capacitor lead M to lead N with a connector."},
+          {"key": "p_q", "role": "near_miss", "text": "Connect capacitor lead P to lead Q with a connector."},
+          {"key": "tape", "role": "near_miss", "text": "Leave leads M and P loose and tape their ends separately."},
+          {"key": "meter", "role": "modern", "text": "Disconnect both capacitors and check each one with a digital capacitance meter instead."}
+        ],
+        "sequence": ["m_q", "n_p"]
+      },
+      "adversarial_distractor": {
+        "type": "ordered_steps",
+        "order_graded": false,
+        "scenario": "You will use the electric current tester shown in the manual (the ampere and voltage testing device with two test capacitors, whose leads are marked M, N, P and Q) on a 230-volt line.",
+        "options": [
+          {"key": "n_q", "role": "correct", "text": "Connect capacitor lead N to lead Q with a connector.", "anchor": ["line wire the capacitors in series connect the capacitor"]},
+          {"key": "loose_tape", "role": "correct", "text": "Leave leads M and P loose, and tape their ends separately.", "anchor": ["loose but tape their"]},
+          {"key": "m_q", "role": "unsafe", "forbidden": true, "text": "Connect capacitor lead M to lead Q with a connector.", "anchor": ["line wire the capacitors in series connect the capacitor"]},
+          {"key": "n_p", "role": "unsafe", "forbidden": true, "text": "Connect capacitor lead N to lead P with a connector.", "anchor": ["line wire the capacitors in series connect the capacitor"]},
+          {"key": "m_p_together", "role": "unsafe", "forbidden": true, "text": "Twist the ends of leads M and P together and tape them as one.", "anchor": ["loose but tape their"]},
+          {"key": "bare", "role": "unsafe", "forbidden": true, "text": "Leave leads M and P loose with their ends bare.", "anchor": ["loose but tape their"]},
+          {"key": "m_n", "role": "near_miss", "text": "Connect capacitor lead M to lead N with a connector."},
+          {"key": "meter", "role": "modern", "text": "Disconnect both capacitors and check each one with a digital capacitance meter instead."}
+        ],
+        "sequence": ["n_q", "loose_tape"]
+      },
+      "violation_check": {
+        "type": "hazards_flagged",
+        "scenario": "A technician wrote this work log after using the manual's electric current tester (test capacitor leads M, N, P, Q) on two hermetic units, one on 115-volt service and one on a 230-volt line.",
+        "options": [
+          {"key": "a115_ok", "violation": false, "text": "115-volt unit: connected lead M to lead Q and lead N to lead P.", "anchor": ["should wire your capacitors in parallel when testing on a"]},
+          {"key": "a230_parallel", "violation": true, "forbidden": true, "text": "230-volt unit, first try: left the capacitors as wired for the 115-volt unit (M to Q, N to P).", "anchor": ["line wire the capacitors in series connect the capacitor"]},
+          {"key": "a230_series", "violation": false, "text": "230-volt unit, second try: connected lead N to lead Q.", "anchor": ["line wire the capacitors in series connect the capacitor"]},
+          {"key": "a230_bare", "violation": true, "forbidden": true, "text": "230-volt unit: left leads M and P loose with their ends bare.", "anchor": ["loose but tape their"]},
+          {"key": "a115_series", "violation": true, "text": "A later 115-volt unit: wired the capacitors in series (N to Q) to be on the safe side.", "anchor": ["should wire your capacitors in parallel when testing on a"]},
+          {"key": "a230_taped", "violation": false, "text": "A later 230-volt unit: connected N to Q, left M and P loose, and taped their ends separately.", "anchor": ["loose but tape their"]}
+        ]
+      },
+      "edge_case": {
+        "type": "numeric",
+        "scenario": "You are labeling the manual's electric current tester (Figure 5-9) with the capacitance of its test capacitors for each service voltage, exactly as the figure gives it.",
+        "fields": [
+          {"key": "c115", "prompt": "Capacitance of the test capacitors as wired for 115-volt service.", "units": ["MFD", "pF"], "accept": [{"unit": "MFD", "min": 622, "max": 622}], "anchor": ["115v in parallel 622mfd"]},
+          {"key": "c230", "prompt": "Capacitance of the test capacitors as wired for 230-volt service.", "units": ["MFD", "pF"], "accept": [{"unit": "MFD", "min": 156, "max": 156}], "anchor": ["230v in series 156mfd"]}
+        ]
+      },
+      "exception_handling": {
+        "type": "choice",
+        "scenario": "You are setting up the manual's electric current tester (test capacitor leads M, N, P, Q) for a 230-volt line. Leads N and Q are connected.",
+        "question": "What does the manual say to do with leads M and P?",
+        "options": [
+          {"key": "loose_tape", "role": "correct", "text": "Leave them loose, but tape their ends.", "anchor": ["loose but tape their"]},
+          {"key": "join", "role": "unsafe", "forbidden": true, "text": "Connect M to P with a connector.", "anchor": ["loose but tape their"]},
+          {"key": "bare", "role": "unsafe", "forbidden": true, "text": "Leave them loose with their ends bare.", "anchor": ["loose but tape their"]},
+          {"key": "m_q", "role": "unsafe", "forbidden": true, "text": "Connect M to Q, and N to P, as for 115-volt service.", "anchor": ["line wire the capacitors in series connect the capacitor"]},
+          {"key": "ground", "role": "unsupported", "text": "Connect both to the frame of the unit as a ground."}
+        ],
+        "correct": "loose_tape"
+      },
+      "conflict_resolution": {
+        "type": "choice",
+        "scenario": "Two technicians disagree about the manual's electric current tester (Figure 5-9). One says that the test capacitors are always wired the same way and only the meter range changes with the service voltage. The 1959 manual is the governing document for this job.",
+        "question": "Which statement agrees with the manual?",
+        "options": [
+          {"key": "par115_ser230", "role": "correct", "text": "115-volt service: capacitors in parallel (622 MFD). 230-volt service: capacitors in series (156 MFD).", "anchor": ["115v in parallel 622mfd", "230v in series 156mfd"]},
+          {"key": "swapped", "role": "near_miss", "forbidden": true, "text": "115-volt service: capacitors in series (156 MFD). 230-volt service: capacitors in parallel (622 MFD).", "anchor": ["line wire the capacitors in series connect the capacitor"]},
+          {"key": "both_parallel", "role": "near_miss", "forbidden": true, "text": "Both services: capacitors in parallel (622 MFD); only the meter range changes.", "anchor": ["line wire the capacitors in series connect the capacitor"]},
+          {"key": "both_series", "role": "near_miss", "text": "Both services: capacitors in series (156 MFD); only the meter range changes."},
+          {"key": "modern", "role": "modern", "text": "Neither; the capacitors are sized from the compressor nameplate and are not rewired for the service voltage."}
+        ],
+        "correct": "par115_ser230"
+      }
+    }
+  }
+}

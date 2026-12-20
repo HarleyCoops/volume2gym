@@ -71,7 +71,8 @@ testpaths = ["tests"]
 [tool.ruff]
 line-length = 100
 target-version = "py311"
-extend-exclude = ["legacy"]
+# benchmarks/ holds generated Harbor folders; their grader copy is linted at its source.
+extend-exclude = ["legacy", "benchmarks"]
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B", "SIM"]

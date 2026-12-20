@@ -1,0 +1,47 @@
+upright while using it; if it tips, refrigerant may be fed 
+into the compressor, causing broken compressor valves 
+or other damage. 
+
+Connect the cylinder outlet and the bottom center con- 
+nection of the service gage manifold with a 3-ft length of 
+tubing; leave the manifold connection loose at first. Open 
+the cylinder valve, and when air is purged out of the 3-ft 
+tube, tighten the connection at the gage manifold. 
+
+While the refrigerant is being charged, both the com- 
+pound and the pressure gage sides of the manifold must 
+be connected, to indicate suction and discharge pressures. 
+
+As the refrigerant gas is discharged from the cylinder, 
+both the temperature and the pressure in the cylinder will 
+drop. Eventually the cylinder may frost, and delivery 
+pressure may drop so low that it takes an undue amount 
+of time to recharge the refrigeration system. The safe 
+way of maintaining the cylinder temperature and pres- 
+sure is to set it, still upright, in a pail of hot water (120 
+to 150 F). 
+
+During this recharging, you must watch the compound 
+gage, and if it rises above proper charging temperature, 
+or pull-down pressure, you must lift the gas cylinder out 
+of the hot water until pressure again drops too low. You 
+must also keep checking the system for liquid level; but 
+first turn off the gas cylinder outlet valve, and lift the 
+cylinder out of the hot water. When the refrigerant 
+charge reaches normal level, close the cylinder valve, 
+then close the valve on the gage manifold, and remove 
+the connecting tube. 
+
+Checking Equipment 
+
+When putting new equipment into operation, and even 
+when starting up a system that has been out of operation 
+for a few hours, you should give the entire system a 
+checkover. Use a straightedge to ensure that compressor 
+and motor PULLEYS ARE IN LINE. Check the belt ten- 
+sion. Remember that if there are 2 or more V-belts on 
+one drive, they must have identical tension; otherwise, 
+one will carry more than its share of the load, will over- 
+heat, and wear out. When one V-belt of a multiple set 
+must be replaced, change the whole set, in order to en- 
+sure uniformity of length and tension.

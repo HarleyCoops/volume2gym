@@ -1,0 +1,58 @@
+The halide torch, illustrated in figure 4-8, is the best 
+device for testing for leaks in Freon 12 or methyl chloride 
+systems. Keep the flame of the torch as low as possible, 
+so that even a small refrigerant leak will cause the flame 
+to change color. Hie torch should show a blue flame when 
+lighted, and this will change to a greenish flame when it 
+
+
+
+
+1. CHIMNEY 
+
+2, FLAME RING SCREW AND HUT 
+X FLAME RING 
+
+4. CLAMP WASHER 
+
+5. CHROMEL SCREEN 
+
+6. MIXING VENTURI 
+
+7. FUEL JET 
+
+8. VALVE STEM AND WHEEL 
+ASSEMBLY, GENERATOR VALVE' 
+BODY ONLY. AHO BRASS 
+PRIMING CUP 
+
+9. FUEL TANK 
+
+
+
+■K>. BASE CAP 
+
+11. FINE WICK SCREEN 
+
+12. COARSE WICK SCREEN 
+1]. WICK ASSEMBL Y 
+
+I*. BRASS DISK 
+
+15. EXTRA FUEL JET 
+
+14. EXTRA BASE CAP WASHER 
+
+17. JET CLEANING WIRE 
+
+18. COMPOSITION CASE 
+
+19. CASE SETSCREW 
+
+20. METAL SAMPLING TUBE ONLY. 
+SAMPLING TUBE HUT, AH D 
+SAMP L IMG TUBE FERRULE 
+
+
+
+Figure 4-8.-Halide torch, alcohol type.
