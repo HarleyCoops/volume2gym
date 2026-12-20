@@ -167,7 +167,6 @@ def run_task(
         answer_text = None
     else:
         assert provider is not None
-        try:
         messages = build_messages(folder, images=not args.no_images)
         answer_text = None
         for attempt in range(1 + args.retries):  # retries are for API errors only
