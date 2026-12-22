@@ -544,6 +544,37 @@ def pad_right(seqs: list[list[int]], pad_val: int, device: torch.device) -> tupl
 # ---------------------------------------------------------------------------
 
 
+def decoder_backbone(model: nn.Module) -> nn.Module:
+    """Return the transformer decoder without the LM head.
+
+    Hidden-state-only passes ([PRED] queries and manual-passage targets) never need vocabulary
+    logits. Calling the full causal LM there materializes a [batch, seq, vocab] tensor (about
+    248k columns on Qwen3.5), which is what pushed Qwen3.5-2B past 80 GB in the llm_jepa regime.
+    The returned module shares weights and LoRA layers with `model`, so adapters and
+    `disable_adapter()` still apply, and its hidden_states tuple is identical to the causal LM's.
+    """
+    base = model.get_base_model() if hasattr(model, "get_base_model") else model
+    inner = getattr(base, "model", None)
+    return inner if isinstance(inner, nn.Module) else base
+
+
+def token_weighted_nll_sum(logits: torch.Tensor, labels: torch.Tensor) -> tuple[torch.Tensor, int]:
+    """Summed next-token NLL and supervised-token count, matching the HF causal-LM loss convention.
+
+    Dividing each micro-batch's sum by the full batch's token count makes gradient accumulation
+    reproduce the full-batch mean loss exactly (up to floating-point summation order).
+    """
+    shift_logits = logits[:, :-1, :].float()
+    shift_labels = labels[:, 1:]
+    loss_sum = F.cross_entropy(
+        shift_logits.reshape(-1, shift_logits.shape[-1]),
+        shift_labels.reshape(-1),
+        ignore_index=-100,
+        reduction="sum",
+    )
+    return loss_sum, int((shift_labels != -100).sum().item())
+
+
 def extract_multi_tap_pred_states(
     model: nn.Module,
     predictor_head: MultiTapJEPAPredictor,
@@ -556,13 +587,15 @@ def extract_multi_tap_pred_states(
 
     Uses a temporary forward hook on get_input_embeddings() while passing standard input_ids so both
     dense Qwen3ForCausalLM and hybrid/multimodal Qwen3_5 models compute position_ids natively.
+    Runs the decoder backbone only, so no vocabulary logits are built.
     """
     k = predictor_head.num_pred_tokens
     augmented = [seq + [pad_token_id] * k for seq in context_seqs]
     input_ids, attn_mask = pad_right(augmented, pad_token_id, device)
     pred_positions = [len(seq) for seq in context_seqs]
 
-    embed_layer = model.get_input_embeddings()
+    backbone = decoder_backbone(model)
+    embed_layer = backbone.get_input_embeddings()
 
     def _inject_pred_offsets(_module, _inputs, output: torch.Tensor) -> torch.Tensor:
         patched = output.clone()
@@ -573,7 +606,7 @@ def extract_multi_tap_pred_states(
 
     handle = embed_layer.register_forward_hook(_inject_pred_offsets)
     try:
-        outputs = model(
+        outputs = backbone(
             input_ids=input_ids,
             attention_mask=attn_mask,
             output_hidden_states=True,
@@ -610,15 +643,16 @@ def extract_target_manual_states(
 
     was_training = peft_model.training
     peft_model.eval()
+    backbone = decoder_backbone(peft_model)
 
-    online_out = peft_model(
+    online_out = backbone(
         input_ids=input_ids,
         attention_mask=attn_mask,
         output_hidden_states=True,
         use_cache=False,
     )
     with peft_model.disable_adapter():
-        base_out = peft_model(
+        base_out = backbone(
             input_ids=input_ids,
             attention_mask=attn_mask,
             output_hidden_states=True,
@@ -932,8 +966,17 @@ def train_and_evaluate_regime(
     seed: int,
     device: torch.device,
     output_dir: Path,
+    gradient_checkpointing: bool = False,
+    sft_micro_batch_size: int = 0,
 ) -> dict[str, Any]:
     from peft import LoraConfig, get_peft_model
+
+    memory_config = {
+        "hidden_state_passes": "decoder_backbone_only",
+        "gradient_checkpointing": bool(gradient_checkpointing),
+        "sft_micro_batch_size": int(sft_micro_batch_size) if sft_micro_batch_size > 0 else int(batch_size),
+        "effective_batch_size": int(batch_size),
+    }
 
     torch.manual_seed(seed)
     np.random.seed(seed)
@@ -966,6 +1009,7 @@ def train_and_evaluate_regime(
             "test_verifier_bf16": test_ver,
             "latent_geometry": geom,
             "substrate_quant_audit": quant,
+            "memory_config": memory_config,
             "q4_0_score_retention_ratio": float(q4_score / bf16_score) if test_ver["avg_total_score"] > 0 else 0.0,
         }
 
@@ -978,6 +1022,10 @@ def train_and_evaluate_regime(
         task_type="CAUSAL_LM",
         target_modules=lora_targets,
     )
+    if gradient_checkpointing:
+        # Non-reentrant checkpointing lets gradients reach the [PRED] embedding-hook offsets and the
+        # LoRA adapters without enable_input_require_grads(), and restores dropout RNG on recompute.
+        base_model.gradient_checkpointing_enable(gradient_checkpointing_kwargs={"use_reentrant": False})
     peft_model = get_peft_model(base_model, lora_cfg)
     predictor_head = MultiTapJEPAPredictor(
         hidden_size=int(arch_info["hidden_size"]),
@@ -1014,16 +1062,42 @@ def train_and_evaluate_regime(
             for group in optimizer.param_groups:
                 group["lr"] = cur_lr
 
-            sft_ids, sft_mask = pad_right([b["sft_ids"] for b in batch_items], pad_id, device)
-            sft_labels, _ = pad_right([b["sft_labels"] for b in batch_items], -100, device)
+            optimizer.zero_grad(set_to_none=True)
+            use_micro = 0 < sft_micro_batch_size < len(batch_items)
 
-            out_sft = peft_model(
-                input_ids=sft_ids,
-                attention_mask=sft_mask,
-                labels=sft_labels,
-                use_cache=False,
-            )
-            nll_loss = out_sft.loss
+            if not use_micro:
+                sft_ids, sft_mask = pad_right([b["sft_ids"] for b in batch_items], pad_id, device)
+                sft_labels, _ = pad_right([b["sft_labels"] for b in batch_items], -100, device)
+                out_sft = peft_model(
+                    input_ids=sft_ids,
+                    attention_mask=sft_mask,
+                    labels=sft_labels,
+                    use_cache=False,
+                )
+                nll_loss = out_sft.loss
+            else:
+                # Token-weighted gradient accumulation over SFT micro-batches. Each micro-batch's
+                # graph (including its float32 vocabulary logits) is freed right after backward.
+                total_tokens = sum(
+                    sum(1 for tok in b["sft_labels"][1:] if tok != -100) for b in batch_items
+                )
+                total_tokens = max(1, total_tokens)
+                nll_accum = 0.0
+                for ms in range(0, len(batch_items), sft_micro_batch_size):
+                    chunk = batch_items[ms : ms + sft_micro_batch_size]
+                    m_ids, m_mask = pad_right([b["sft_ids"] for b in chunk], pad_id, device)
+                    m_labels, _ = pad_right([b["sft_labels"] for b in chunk], -100, device)
+                    m_out = peft_model(input_ids=m_ids, attention_mask=m_mask, use_cache=False)
+                    m_sum, _m_tokens = token_weighted_nll_sum(m_out.logits, m_labels)
+                    m_part = m_sum / float(total_tokens)
+                    if not torch.isfinite(m_part):
+                        raise RuntimeError(
+                            f"Non-finite SFT micro-batch loss in {regime_name} at step {global_step}: {m_part}"
+                        )
+                    m_part.backward()
+                    nll_accum += float(m_part.detach().item())
+                    del m_out, m_sum, m_part
+                nll_loss = torch.tensor(nll_accum, device=device, dtype=torch.float32)
 
             jepa_val = torch.zeros((), device=device, dtype=torch.float32)
             sigreg_val = torch.zeros((), device=device, dtype=torch.float32)
@@ -1064,12 +1138,20 @@ def train_and_evaluate_regime(
                     rms = stacked_iso.square().mean().sqrt().clamp_min(1e-4)
                     sigreg_val = predictor_head.sigreg(stacked_iso / rms, use_queue=True)
 
-            total_loss = nll_loss.float() + lam_jepa * jepa_val + lam_sigreg * sigreg_val
-            if not torch.isfinite(total_loss):
-                raise RuntimeError(f"Non-finite loss in {regime_name} at step {global_step}: {total_loss}")
-
-            optimizer.zero_grad(set_to_none=True)
-            total_loss.backward()
+            if not use_micro:
+                total_loss = nll_loss.float() + lam_jepa * jepa_val + lam_sigreg * sigreg_val
+                if not torch.isfinite(total_loss):
+                    raise RuntimeError(f"Non-finite loss in {regime_name} at step {global_step}: {total_loss}")
+                total_loss.backward()
+            else:
+                # SFT gradients are already accumulated; add the latent terms on the full batch so
+                # SIGReg still sees all `batch_size` samples per step.
+                aux_loss = lam_jepa * jepa_val + lam_sigreg * sigreg_val
+                total_loss = nll_loss + aux_loss.detach()
+                if not torch.isfinite(total_loss):
+                    raise RuntimeError(f"Non-finite loss in {regime_name} at step {global_step}: {total_loss}")
+                if aux_loss.requires_grad:
+                    aux_loss.backward()
             torch.nn.utils.clip_grad_norm_(trainable_params, 1.0)
             optimizer.step()
 
@@ -1124,6 +1206,7 @@ def train_and_evaluate_regime(
         "lam_sigreg": lam_sigreg,
         "lora_r": lora_r,
         "lora_targets": lora_targets,
+        "memory_config": memory_config,
         "epochs": epochs,
         "steps": total_steps,
         "batch_size": batch_size,
@@ -1181,6 +1264,25 @@ def main() -> None:
     parser.add_argument("--output-dir", default="runs/llm_lejepa_ac1959")
     parser.add_argument("--results", default="results/llm_lejepa_substrate_ac1959.json")
     parser.add_argument("--hub-repo", default="")
+    parser.add_argument(
+        "--regimes",
+        nargs="+",
+        default=["base_zero_shot", "sft_only", "llm_jepa", "llm_lejepa_sigreg"],
+        choices=["base_zero_shot", "sft_only", "llm_jepa", "llm_lejepa_sigreg"],
+        help="Subset of regimes to run (used to resume a partially completed experiment).",
+    )
+    parser.add_argument(
+        "--resume-results-url",
+        default="",
+        help="URL of an existing results JSON; completed regimes are kept and new ones merged in.",
+    )
+    parser.add_argument("--gradient-checkpointing", action="store_true")
+    parser.add_argument(
+        "--sft-micro-batch-size",
+        type=int,
+        default=0,
+        help="Split each SFT batch into micro-batches of this size with gradient accumulation (0 = off).",
+    )
     args = parser.parse_args()
 
     from datasets import load_dataset
@@ -1199,12 +1301,13 @@ def main() -> None:
     results_path = Path(args.results)
     results_path.parent.mkdir(parents=True, exist_ok=True)
 
-    regimes = [
+    all_regimes = [
         ("base_zero_shot", 0.0, 0.0),
         ("sft_only", 0.0, 0.0),
         ("llm_jepa", args.lam_jepa, 0.0),
         ("llm_lejepa_sigreg", args.lam_jepa, args.lam_sigreg),
     ]
+    regimes = [r for r in all_regimes if r[0] in set(args.regimes)]
 
     full_report: dict[str, Any] = {
         "experiment": "small_model_llm_lejepa_substrate_ac1959",
@@ -1215,10 +1318,21 @@ def main() -> None:
         "gpu_name": torch.cuda.get_device_name(0) if device.type == "cuda" else None,
         "models": {},
     }
+    if args.resume_results_url:
+        import urllib.request
+
+        with urllib.request.urlopen(args.resume_results_url) as resp:
+            prior = json.loads(resp.read().decode("utf-8"))
+        if prior.get("seed") != args.seed or prior.get("dataset") != args.dataset:
+            raise RuntimeError("Resume results were produced with a different seed or dataset")
+        full_report = prior
+        full_report.setdefault("models", {})
+        kept = {m: sorted(r.keys()) for m, r in full_report["models"].items()}
+        print(f"[resume] loaded prior results from {args.resume_results_url}: {kept}", flush=True)
 
     for model_idx, requested_model in enumerate(args.models):
         active_model = requested_model
-        model_results: dict[str, Any] = {}
+        model_results: dict[str, Any] = dict(full_report["models"].get(active_model, {}))
         for r_idx, (regime_name, l_jepa, l_sigreg) in enumerate(regimes):
             print(f"\n=== RUNNING {active_model} :: {regime_name} (jepa={l_jepa}, sigreg={l_sigreg}) ===", flush=True)
             try:
@@ -1237,6 +1351,8 @@ def main() -> None:
                     seed=args.seed,
                     device=device,
                     output_dir=out_dir,
+                    gradient_checkpointing=args.gradient_checkpointing,
+                    sft_micro_batch_size=args.sft_micro_batch_size,
                 )
             except Exception as exc:
                 if r_idx == 0 and model_idx > 0 and args.fallback_second_model and active_model != args.fallback_second_model:
@@ -1260,6 +1376,8 @@ def main() -> None:
                         seed=args.seed,
                         device=device,
                         output_dir=out_dir,
+                        gradient_checkpointing=args.gradient_checkpointing,
+                        sft_micro_batch_size=args.sft_micro_batch_size,
                     )
                 else:
                     raise

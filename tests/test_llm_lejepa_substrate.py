@@ -65,3 +65,60 @@ def test_consolidation_tap_selection_for_hybrid_and_dense() -> None:
     mid_q3, last_q3 = _MOD.select_consolidation_taps(28, "qwen3")
     assert 16 <= mid_q3 < 27
     assert last_q3 == 27
+
+
+def test_micro_batch_token_weighted_nll_matches_full_batch_mean() -> None:
+    """Gradient accumulation over SFT micro-batches must reproduce the full-batch mean NLL."""
+    torch.manual_seed(7)
+    vocab = 50
+    logits = torch.randn(8, 12, vocab, requires_grad=True)
+    labels = torch.randint(0, vocab, (8, 12))
+    # Mask prompts and right padding with -100, with uneven supervised lengths per row.
+    for row in range(8):
+        labels[row, : 2 + row % 3] = -100
+        labels[row, 12 - (row % 4) :] = -100
+
+    full = torch.nn.functional.cross_entropy(
+        logits[:, :-1, :].reshape(-1, vocab), labels[:, 1:].reshape(-1), ignore_index=-100
+    )
+    full_grad = torch.autograd.grad(full, logits)[0]
+
+    total_tokens = int((labels[:, 1:] != -100).sum())
+    accum = torch.zeros(())
+    grad_accum = torch.zeros_like(logits)
+    for start in range(0, 8, 4):
+        part_logits = logits[start : start + 4]
+        part_sum, _ = _MOD.token_weighted_nll_sum(part_logits, labels[start : start + 4])
+        part = part_sum / total_tokens
+        grad_accum[start : start + 4] += torch.autograd.grad(part, part_logits)[0]
+        accum = accum + part.detach()
+
+    assert torch.allclose(accum, full.detach(), atol=1e-6)
+    assert torch.allclose(grad_accum, full_grad, atol=1e-7)
+
+
+def test_decoder_backbone_strips_lm_head_and_peft_wrapper() -> None:
+    class _Decoder(torch.nn.Module):
+        def __init__(self) -> None:
+            super().__init__()
+            self.layer = torch.nn.Linear(4, 4)
+
+    class _CausalLM(torch.nn.Module):
+        def __init__(self) -> None:
+            super().__init__()
+            self.model = _Decoder()
+            self.lm_head = torch.nn.Linear(4, 100)
+
+    class _PeftLike(torch.nn.Module):
+        def __init__(self, inner: torch.nn.Module) -> None:
+            super().__init__()
+            self.base = inner
+
+        def get_base_model(self) -> torch.nn.Module:
+            return self.base
+
+    causal = _CausalLM()
+    assert _MOD.decoder_backbone(causal) is causal.model
+    assert _MOD.decoder_backbone(_PeftLike(causal)) is causal.model
+    plain = _Decoder()
+    assert _MOD.decoder_backbone(plain) is plain
