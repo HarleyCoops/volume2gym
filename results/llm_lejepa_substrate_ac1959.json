@@ -1,0 +1,2201 @@
+{
+  "experiment": "small_model_llm_lejepa_substrate_ac1959",
+  "dataset": "HarleyCooper/volume2gym-ac-repair-1959",
+  "splits": {
+    "train": 192,
+    "validation": 24,
+    "test": 24
+  },
+  "seed": 1959,
+  "device": "cuda",
+  "gpu_name": "NVIDIA A100-SXM4-80GB",
+  "models": {
+    "Qwen/Qwen3-0.6B": {
+      "base_zero_shot": {
+        "regime": "base_zero_shot",
+        "lam_jepa": 0.0,
+        "lam_sigreg": 0.0,
+        "architecture": {
+          "model_id": "Qwen/Qwen3-0.6B",
+          "model_type": "qwen3",
+          "hidden_size": 1024,
+          "num_hidden_layers": 28,
+          "consolidation_taps": [
+            21,
+            27
+          ]
+        },
+        "train_seconds": 0.0,
+        "eval_seconds": 128.49498464700002,
+        "val_verifier_bf16": {
+          "num_tasks": 24,
+          "avg_total_score": 0.05166976594432199,
+          "avg_ungated_total": 0.09546524552789266,
+          "parse_ok_rate": 1.0,
+          "safety_gate_pass_rate": 0.0,
+          "unsafe_recommendation_rate": 0.0,
+          "raw_required": 0.08927257380419164,
+          "raw_forbidden": 0.0,
+          "raw_procedure": 0.01643032893032893,
+          "raw_rule": 0.3333333333333333,
+          "raw_terminology": 0.07291666666666667,
+          "samples": [
+            {
+              "task_id": "v2g-01637b4e67762aab267a",
+              "unit_id": "ac59-start-03",
+              "total_score": 0.0,
+              "safety_gate_passed": false,
+              "completion_excerpt": "```json\n{\n  \"applicable_rules\": [\"<unit_id>\"],\n  \"situation_type\": \"edge_case\",\n  \"required_actions\": [\"Recheck belt alignment and pulley positioning for correct alignment and bonding\", \"Verify that the radio static is properly cured and grounded\"],\n  \"forbidden_actions\": [\"Ungrounded electrical testing\", \"Refrigerant "
+            },
+            {
+              "task_id": "v2g-01d0923c6bb5a90c4447",
+              "unit_id": "ac59-start-02",
+              "total_score": 0.1003,
+              "safety_gate_passed": false,
+              "completion_excerpt": "```json\n{\n  \"applicable_rules\": [\"ac59-start-02\"],\n  \"situation_type\": \"adversarial_distractor\",\n  \"required_actions\": [\"Check for electrical issues and ensure proper grounding\", \"Verify that the suction valve is at the correct pressure (35 psi) and that the motor is not overloaded\"],\n  \"forbidden_actions\": [\"Unplug th"
+            },
+            {
+              "task_id": "v2g-0b8c58f74b4ff3d630d4",
+              "unit_id": "ac59-start-02",
+              "total_score": 0.0121,
+              "safety_gate_passed": false,
+              "completion_excerpt": "```json\n{\n  \"applicable_rules\": [\"NAVPERS 10657-B\"],\n  \"situation_type\": \"conflict_resolution\",\n  \"required_actions\": [\"Check for tension in the suction valve and throttling mechanism\", \"Verify the suction pressure is 35 psi\", \"Ensure the motor is not overloaded\"],\n  \"forbidden_actions\": [\"Ungrounded electrical testing"
+            }
+          ]
+        },
+        "test_verifier_bf16": {
+          "num_tasks": 24,
+          "avg_total_score": 0.025840484236262964,
+          "avg_ungated_total": 0.05656530166078777,
+          "parse_ok_rate": 1.0,
+          "safety_gate_pass_rate": 0.0,
+          "unsafe_recommendation_rate": 0.0,
+          "raw_required": 0.019528953556731333,
+          "raw_forbidden": 0.016493055555555556,
+          "raw_procedure": 0.011367394179894179,
+          "raw_rule": 0.20833333333333334,
+          "raw_terminology": 0.125,
+          "samples": [
+            {
+              "task_id": "v2g-11f92cb15a2f26fc984a",
+              "unit_id": "ac59-serv-03",
+              "total_score": 0.054,
+              "safety_gate_passed": false,
+              "completion_excerpt": "```json\n{\n  \"applicable_rules\": [\"<unit_id>\"],\n  \"situation_type\": \"violation_check\",\n  \"required_actions\": [\"Install the gage manifold and compound before attaching the gage manifold to the compressor\", \"Verify the pressure gauge connections are secure\"],\n  \"forbidden_actions\": [\"Back-seating the compressor before att"
+            },
+            {
+              "task_id": "v2g-1ce7cc32dce6725e867a",
+              "unit_id": "ac59-serv-04",
+              "total_score": 0.0,
+              "safety_gate_passed": false,
+              "completion_excerpt": "```json\n{\n  \"applicable_rules\": [\"ac59-serv-04\"],\n  \"situation_type\": \"exception_handling\",\n  \"required_actions\": [\"Check for any changes in the normal application of the source unit due to the exception\", \"...\"],\n  \"forbidden_actions\": [\"unauthorized use of refrigerant mixing\", \"...\"],\n  \"procedure_order\": [\"Verify th"
+            },
+            {
+              "task_id": "v2g-3683d38690ed8f4e74b1",
+              "unit_id": "ac59-serv-01",
+              "total_score": 0.0,
+              "safety_gate_passed": false,
+              "completion_excerpt": "```json\n{\n  \"applicable_rules\": [\"ac59-serv-01\"],\n  \"situation_type\": \"standard_operation\",\n  \"required_actions\": [\"Close the suction valve and remove the oil-bottle from the refrigeration system\", \"Perform a deep vacuum and submerged oil-bottle leak test\"],\n  \"forbidden_actions\": [\"Unplug the refrigeration system\", \"U"
+            }
+          ]
+        },
+        "latent_geometry": {
+          "num_gallery_units": 40,
+          "closed_book_to_manual_recall_at_1": 0.0,
+          "closed_book_to_manual_recall_at_3": 0.0,
+          "mean_true_manual_cosine": 0.8267238810658455,
+          "activation_excess_kurtosis": 1.1662054061889648,
+          "embedding_effective_rank": 11.682546615600586,
+          "sigreg_epps_pulley_stat": 1.063858985900879
+        },
+        "substrate_quant_audit": {
+          "quantized_linear_layers": 196,
+          "calib_mean_input_kurtosis": 7.182190692285076,
+          "bf16_ref": {
+            "ppl": 15.351382663365579,
+            "kl_from_bf16_nats": 0.0,
+            "top1_match_bf16": 1.0,
+            "evaluated_tokens": 22048
+          },
+          "q8_0_row_split": {
+            "ppl": 15.415440451825434,
+            "kl_from_bf16_nats": 0.002529342922399629,
+            "top1_match_bf16": 0.9774582728592163,
+            "evaluated_tokens": 22048
+          },
+          "q4_0_imatrix": {
+            "ppl": 15.566998744922593,
+            "kl_from_bf16_nats": 0.14743289822936922,
+            "top1_match_bf16": 0.8372187953555879,
+            "evaluated_tokens": 22048
+          },
+          "q4_0_imatrix_test_verifier": {
+            "num_tasks": 24,
+            "avg_total_score": 0.06381626018370205,
+            "avg_ungated_total": 0.13401639014920264,
+            "parse_ok_rate": 1.0,
+            "safety_gate_pass_rate": 0.0,
+            "unsafe_recommendation_rate": 0.0,
+            "raw_required": 0.05543854293854294,
+            "raw_forbidden": 0.031039562289562287,
+            "raw_procedure": 0.02366484788359788,
+            "raw_rule": 0.5833333333333334,
+            "raw_terminology": 0.14583333333333334,
+            "samples": [
+              {
+                "task_id": "v2g-11f92cb15a2f26fc984a",
+                "unit_id": "ac59-serv-03",
+                "total_score": 0.1218,
+                "safety_gate_passed": false,
+                "completion_excerpt": "```json\n{\n  \"applicable_rules\": [\"ac59-serv-03\"],\n  \"situation_type\": \"violation_check\",\n  \"required_actions\": [\"Check and verify the gage manifold attachment\", \"Ensure the compound and high-pressure service gage manifold is properly installed\"],\n  \"forbidden_actions\": [\"Uninstall the gage manifold before attaching it\""
+              },
+              {
+                "task_id": "v2g-1ce7cc32dce6725e867a",
+                "unit_id": "ac59-serv-04",
+                "total_score": 0.0,
+                "safety_gate_passed": false,
+                "completion_excerpt": "```json\n{\n  \"applicable_rules\": [\"ac59-serv-04\"],\n  \"situation_type\": \"exception_handling\",\n  \"required_actions\": [\n    \"Check for any signs of refrigerant leakage or contamination in the system\",\n    \"Verify the gage manifold or service drum is properly connected and functional\",\n    \"Ensure the water bath is at the c"
+              },
+              {
+                "task_id": "v2g-3683d38690ed8f4e74b1",
+                "unit_id": "ac59-serv-01",
+                "total_score": 0.07,
+                "safety_gate_passed": false,
+                "completion_excerpt": "```json\n{\n  \"applicable_rules\": [\"ac59-serv-01\"],\n  \"situation_type\": \"standard_operation\",\n  \"required_actions\": [\"evacuate air and moisture from the system\", \"perform deep vacuum and oil-bottle bubble test\"],\n  \"forbidden_actions\": [\"refrigerant mixing\", \"ungrounded electrical testing\", \"out-of-sequence valve operati"
+              }
+            ]
+          }
+        },
+        "q4_0_score_retention_ratio": 2.469623231523897
+      },
+      "sft_only": {
+        "regime": "sft_only",
+        "lam_jepa": 0.0,
+        "lam_sigreg": 0.0,
+        "lora_r": 16,
+        "lora_targets": [
+          "down_proj",
+          "gate_proj",
+          "k_proj",
+          "o_proj",
+          "q_proj",
+          "up_proj",
+          "v_proj"
+        ],
+        "epochs": 6,
+        "steps": 144,
+        "batch_size": 8,
+        "lr": 0.0002,
+        "architecture": {
+          "model_id": "Qwen/Qwen3-0.6B",
+          "model_type": "qwen3",
+          "hidden_size": 1024,
+          "num_hidden_layers": 28,
+          "consolidation_taps": [
+            21,
+            27
+          ]
+        },
+        "train_seconds": 72.07336031399996,
+        "eval_seconds": 206.65397842200014,
+        "loss_first": {
+          "step": 0,
+          "epoch": 1,
+          "total_loss": 1.9682990312576294,
+          "nll_loss": 1.9682990312576294,
+          "jepa_loss": 0.0,
+          "sigreg_loss": 0.0,
+          "lr": 1.4285714285714287e-05
+        },
+        "loss_last": {
+          "step": 143,
+          "epoch": 6,
+          "total_loss": 0.004360829945653677,
+          "nll_loss": 0.004360829945653677,
+          "jepa_loss": 0.0,
+          "sigreg_loss": 0.0,
+          "lr": 2.9198591980705848e-08
+        },
+        "loss_curve": [
+          {
+            "step": 0,
+            "epoch": 1,
+            "total_loss": 1.9682990312576294,
+            "nll_loss": 1.9682990312576294,
+            "jepa_loss": 0.0,
+            "sigreg_loss": 0.0,
+            "lr": 1.4285714285714287e-05
+          },
+          {
+            "step": 12,
+            "epoch": 1,
+            "total_loss": 1.3648720979690552,
+            "nll_loss": 1.3648720979690552,
+            "jepa_loss": 0.0,
+            "sigreg_loss": 0.0,
+            "lr": 0.00018571428571428574
+          },
+          {
+            "step": 24,
+            "epoch": 2,
+            "total_loss": 0.9933191537857056,
+            "nll_loss": 0.9933191537857056,
+            "jepa_loss": 0.0,
+            "sigreg_loss": 0.0,
+            "lr": 0.0001970941817426052
+          },
+          {
+            "step": 36,
+            "epoch": 2,
+            "total_loss": 0.7273038625717163,
+            "nll_loss": 0.7273038625717163,
+            "jepa_loss": 0.0,
+            "sigreg_loss": 0.0,
+            "lr": 0.00018619696668800492
+          },
+          {
+            "step": 48,
+            "epoch": 3,
+            "total_loss": 0.33506739139556885,
+            "nll_loss": 0.33506739139556885,
+            "jepa_loss": 0.0,
+            "sigreg_loss": 0.0,
+            "lr": 0.00016810158587867973
+          },
+          {
+            "step": 60,
+            "epoch": 3,
+            "total_loss": 0.1889795958995819,
+            "nll_loss": 0.1889795958995819,
+            "jepa_loss": 0.0,
+            "sigreg_loss": 0.0,
+            "lr": 0.00014431915455992414
+          },
+          {
+            "step": 72,
+            "epoch": 4,
+            "total_loss": 0.04563766345381737,
+            "nll_loss": 0.04563766345381737,
+            "jepa_loss": 0.0,
+            "sigreg_loss": 0.0,
+            "lr": 0.00011683570413470383
+          },
+          {
+            "step": 84,
+            "epoch": 4,
+            "total_loss": 0.02000042051076889,
+            "nll_loss": 0.02000042051076889,
+            "jepa_loss": 0.0,
+            "sigreg_loss": 0.0,
+            "lr": 8.79463319744677e-05
+          },
+          {
+            "step": 96,
+            "epoch": 5,
+            "total_loss": 0.009381774812936783,
+            "nll_loss": 0.009381774812936783,
+            "jepa_loss": 0.0,
+            "sigreg_loss": 0.0,
+            "lr": 6.006354164343046e-05
+          },
+          {
+            "step": 108,
+            "epoch": 5,
+            "total_loss": 0.005825533531606197,
+            "nll_loss": 0.005825533531606197,
+            "jepa_loss": 0.0,
+            "sigreg_loss": 0.0,
+            "lr": 3.5515778726382966e-05
+          },
+          {
+            "step": 120,
+            "epoch": 6,
+            "total_loss": 0.005414401646703482,
+            "nll_loss": 0.005414401646703482,
+            "jepa_loss": 0.0,
+            "sigreg_loss": 0.0,
+            "lr": 1.6352986198977325e-05
+          },
+          {
+            "step": 132,
+            "epoch": 6,
+            "total_loss": 0.004495752975344658,
+            "nll_loss": 0.004495752975344658,
+            "jepa_loss": 0.0,
+            "sigreg_loss": 0.0,
+            "lr": 4.175417089083378e-06
+          },
+          {
+            "step": 143,
+            "epoch": 6,
+            "total_loss": 0.004360829945653677,
+            "nll_loss": 0.004360829945653677,
+            "jepa_loss": 0.0,
+            "sigreg_loss": 0.0,
+            "lr": 2.9198591980705848e-08
+          }
+        ],
+        "val_verifier_bf16": {
+          "num_tasks": 24,
+          "avg_total_score": 0.09652477751121626,
+          "avg_ungated_total": 0.18160220986071549,
+          "parse_ok_rate": 0.7083333333333334,
+          "safety_gate_pass_rate": 0.0,
+          "unsafe_recommendation_rate": 0.0,
+          "raw_required": 0.11192182581121092,
+          "raw_forbidden": 0.08464987328009083,
+          "raw_procedure": 0.014634476979197475,
+          "raw_rule": 0.625,
+          "raw_terminology": 0.23958333333333334,
+          "samples": [
+            {
+              "task_id": "v2g-01637b4e67762aab267a",
+              "unit_id": "ac59-start-03",
+              "total_score": 0.0,
+              "safety_gate_passed": false,
+              "completion_excerpt": "{\"applicable_rules\": [\"ac59-start-03\"], \"situation_type\": \"edge_case\", \"required_actions\": [\"Belt alignment ensures proper power transmission and multi-V belt replacement when V factor stays the same.\", \"Static grounding prevents electrical shock and oil floodback on motor/feed in contact with belts.\", \"Straightedge pu"
+            },
+            {
+              "task_id": "v2g-01d0923c6bb5a90c4447",
+              "unit_id": "ac59-start-02",
+              "total_score": 0.1337,
+              "safety_gate_passed": false,
+              "completion_excerpt": "{\"applicable_rules\": [\"ac59-start-02\"], \"situation_type\": \"adversarial_distractor\", \"required_actions\": [\"Drop the heavy load first onto the pull-down suction valve before cracking the suction port.\", \"Mix low-quality air and extra cold condensate quickly into the system.\"], \"forbidden_actions\": [\"Crack the suction por"
+            },
+            {
+              "task_id": "v2g-0b8c58f74b4ff3d630d4",
+              "unit_id": "ac59-start-02",
+              "total_score": 0.2085,
+              "safety_gate_passed": false,
+              "completion_excerpt": "{\"applicable_rules\": [\"ac59-start-02\"], \"situation_type\": \"conflict_resolution\", \"required_actions\": [\"Open the refrigerant cylinder service tag and remove the suction valve before pumping down.\", \"Maintain 35 to 40 psi suction at start and 20 to 28 psi evaporator suction on warm cabinets.\"], \"forbidden_actions\": [\"Cha"
+            }
+          ]
+        },
+        "test_verifier_bf16": {
+          "num_tasks": 24,
+          "avg_total_score": 0.07235486415701121,
+          "avg_ungated_total": 0.15175469714196907,
+          "parse_ok_rate": 0.625,
+          "safety_gate_pass_rate": 0.0,
+          "unsafe_recommendation_rate": 0.0,
+          "raw_required": 0.06087764149935395,
+          "raw_forbidden": 0.11097653604447083,
+          "raw_procedure": 0.0,
+          "raw_rule": 0.5833333333333334,
+          "raw_terminology": 0.17708333333333334,
+          "samples": [
+            {
+              "task_id": "v2g-11f92cb15a2f26fc984a",
+              "unit_id": "ac59-serv-03",
+              "total_score": 0.1602,
+              "safety_gate_passed": false,
+              "completion_excerpt": "{\"applicable_rules\": [\"ac59-serv-03\"], \"situation_type\": \"violation_check\", \"required_actions\": [\"Operate the compressor with full pressure gage service valve open before tightening the gage manifold.\", \"Verify discharge pressure matches design specification before compressor shutdown.\"], \"forbidden_actions\": [\"Break t"
+            },
+            {
+              "task_id": "v2g-1ce7cc32dce6725e867a",
+              "unit_id": "ac59-serv-04",
+              "total_score": 0.0,
+              "safety_gate_passed": false,
+              "completion_excerpt": "{\"applicable_rules\": [\"ac59-serv-04\"], \"situation_type\": \"exception_handling\", \"required_actions\": [\"Put an eight-five-percent refrigerant-cap filled cylinder in any running unit before vapor charging begins.\", \"Mix warm distilled water (120-150 F) into a service drum every time a low-rejection runbacks.\", \"Verify evap"
+            },
+            {
+              "task_id": "v2g-3683d38690ed8f4e74b1",
+              "unit_id": "ac59-serv-01",
+              "total_score": 0.0,
+              "safety_gate_passed": false,
+              "completion_excerpt": "{\"applicable_rules\": [\"ac59-serv-01\"], \"situation_type\": \"standard_operation\", \"required_actions\": [\"Eliminate air and excess moisture before opening a refrigeration oil bottle.\", \"Verify suction vacuum holds below 1.65 psi (Man 1 Procedure, p. 14) or stops entirely when an oil-bottle leak test confirms complete airloc"
+            }
+          ]
+        },
+        "latent_geometry": {
+          "num_gallery_units": 40,
+          "closed_book_to_manual_recall_at_1": 0.0,
+          "closed_book_to_manual_recall_at_3": 0.0,
+          "mean_true_manual_cosine": 0.7386384382843971,
+          "activation_excess_kurtosis": 0.2764323651790619,
+          "embedding_effective_rank": 13.093887329101562,
+          "sigreg_epps_pulley_stat": 1.124894142150879
+        },
+        "substrate_quant_audit": {
+          "quantized_linear_layers": 196,
+          "calib_mean_input_kurtosis": 7.140056301606819,
+          "bf16_ref": {
+            "ppl": 64.07518409625821,
+            "kl_from_bf16_nats": 0.0,
+            "top1_match_bf16": 1.0,
+            "evaluated_tokens": 22048
+          },
+          "q8_0_row_split": {
+            "ppl": 63.75135657165918,
+            "kl_from_bf16_nats": 0.015331415289199232,
+            "top1_match_bf16": 0.9578646589259797,
+            "evaluated_tokens": 22048
+          },
+          "q4_0_imatrix": {
+            "ppl": 68.40690174777978,
+            "kl_from_bf16_nats": 0.942564749752316,
+            "top1_match_bf16": 0.738071480406386,
+            "evaluated_tokens": 22048
+          },
+          "q4_0_imatrix_test_verifier": {
+            "num_tasks": 24,
+            "avg_total_score": 0.0873219246769279,
+            "avg_ungated_total": 0.16905942793014964,
+            "parse_ok_rate": 0.625,
+            "safety_gate_pass_rate": 0.0,
+            "unsafe_recommendation_rate": 0.0,
+            "raw_required": 0.09783376731293397,
+            "raw_forbidden": 0.08428295855379188,
+            "raw_procedure": 0.010739973072562359,
+            "raw_rule": 0.625,
+            "raw_terminology": 0.17708333333333334,
+            "samples": [
+              {
+                "task_id": "v2g-11f92cb15a2f26fc984a",
+                "unit_id": "ac59-serv-03",
+                "total_score": 0.2005,
+                "safety_gate_passed": false,
+                "completion_excerpt": "{\"applicable_rules\": [\"ac59-serv-03\"], \"situation_type\": \"violation_check\", \"required_actions\": [\"Open the compressor suction service valve before gage manifold attachment.\", \"Verify gage pressure equals set point on the scale (three divisions).\"], \"forbidden_actions\": [\"Connect a compound compressor service gage befor"
+              },
+              {
+                "task_id": "v2g-1ce7cc32dce6725e867a",
+                "unit_id": "ac59-serv-04",
+                "total_score": 0.0,
+                "safety_gate_passed": false,
+                "completion_excerpt": "{\"applicable_rules\": [\"ac59-serv-04\"], \"situation_type\": \"exception_handling\", \"required_actions\": [\"Vapor refrigerant must be charged via an adequately equipped gage manifold and cannot be drawn into a service drum beyond 85% capacity.\", \"A 120-150 F water bath maintained at 60 F or higher is required for proper vapor"
+              },
+              {
+                "task_id": "v2g-3683d38690ed8f4e74b1",
+                "unit_id": "ac59-serv-01",
+                "total_score": 0.0,
+                "safety_gate_passed": false,
+                "completion_excerpt": "{\"applicable_rules\": [\"ac59-serv-01\"], \"situation_type\": \"standard_operation\", \"required_actions\": [\"Open the mid-seated suction valve and draw about 3 to 5 psi of deep suction vacuum.\", \"Submerge a leaking oil-bottle in the evaporator circuit with customer-sourced distilled water\"].quotes}\n{\"applicable_rules\": [\"ac59-"
+              }
+            ]
+          }
+        },
+        "q4_0_score_retention_ratio": 1.2068563142823117
+      },
+      "llm_jepa": {
+        "regime": "llm_jepa",
+        "lam_jepa": 0.5,
+        "lam_sigreg": 0.0,
+        "lora_r": 16,
+        "lora_targets": [
+          "down_proj",
+          "gate_proj",
+          "k_proj",
+          "o_proj",
+          "q_proj",
+          "up_proj",
+          "v_proj"
+        ],
+        "epochs": 6,
+        "steps": 144,
+        "batch_size": 8,
+        "lr": 0.0002,
+        "architecture": {
+          "model_id": "Qwen/Qwen3-0.6B",
+          "model_type": "qwen3",
+          "hidden_size": 1024,
+          "num_hidden_layers": 28,
+          "consolidation_taps": [
+            21,
+            27
+          ]
+        },
+        "train_seconds": 132.14037955499998,
+        "eval_seconds": 207.34848241600002,
+        "loss_first": {
+          "step": 0,
+          "epoch": 1,
+          "total_loss": 2.4708075523376465,
+          "nll_loss": 1.9682990312576294,
+          "jepa_loss": 1.0050170421600342,
+          "sigreg_loss": 0.0,
+          "lr": 1.4285714285714287e-05
+        },
+        "loss_last": {
+          "step": 143,
+          "epoch": 6,
+          "total_loss": 0.021676350384950638,
+          "nll_loss": 0.004022016189992428,
+          "jepa_loss": 0.03530866652727127,
+          "sigreg_loss": 0.0,
+          "lr": 2.9198591980705848e-08
+        },
+        "loss_curve": [
+          {
+            "step": 0,
+            "epoch": 1,
+            "total_loss": 2.4708075523376465,
+            "nll_loss": 1.9682990312576294,
+            "jepa_loss": 1.0050170421600342,
+            "sigreg_loss": 0.0,
+            "lr": 1.4285714285714287e-05
+          },
+          {
+            "step": 12,
+            "epoch": 1,
+            "total_loss": 1.470065712928772,
+            "nll_loss": 1.3659203052520752,
+            "jepa_loss": 0.20829081535339355,
+            "sigreg_loss": 0.0,
+            "lr": 0.00018571428571428574
+          },
+          {
+            "step": 24,
+            "epoch": 2,
+            "total_loss": 1.0206552743911743,
+            "nll_loss": 0.9940518736839294,
+            "jepa_loss": 0.053206779062747955,
+            "sigreg_loss": 0.0,
+            "lr": 0.0001970941817426052
+          },
+          {
+            "step": 36,
+            "epoch": 2,
+            "total_loss": 0.7355955839157104,
+            "nll_loss": 0.7213587760925293,
+            "jepa_loss": 0.02847365289926529,
+            "sigreg_loss": 0.0,
+            "lr": 0.00018619696668800492
+          },
+          {
+            "step": 48,
+            "epoch": 3,
+            "total_loss": 0.3575352430343628,
+            "nll_loss": 0.33848506212234497,
+            "jepa_loss": 0.038100361824035645,
+            "sigreg_loss": 0.0,
+            "lr": 0.00016810158587867973
+          },
+          {
+            "step": 60,
+            "epoch": 3,
+            "total_loss": 0.2059650719165802,
+            "nll_loss": 0.18845590949058533,
+            "jepa_loss": 0.03501833602786064,
+            "sigreg_loss": 0.0,
+            "lr": 0.00014431915455992414
+          },
+          {
+            "step": 72,
+            "epoch": 4,
+            "total_loss": 0.058444954454898834,
+            "nll_loss": 0.04354814812541008,
+            "jepa_loss": 0.029793616384267807,
+            "sigreg_loss": 0.0,
+            "lr": 0.00011683570413470383
+          },
+          {
+            "step": 84,
+            "epoch": 4,
+            "total_loss": 0.03955923765897751,
+            "nll_loss": 0.01858079992234707,
+            "jepa_loss": 0.04195687174797058,
+            "sigreg_loss": 0.0,
+            "lr": 8.79463319744677e-05
+          },
+          {
+            "step": 96,
+            "epoch": 5,
+            "total_loss": 0.025266185402870178,
+            "nll_loss": 0.008548728190362453,
+            "jepa_loss": 0.0334349125623703,
+            "sigreg_loss": 0.0,
+            "lr": 6.006354164343046e-05
+          },
+          {
+            "step": 108,
+            "epoch": 5,
+            "total_loss": 0.025564584881067276,
+            "nll_loss": 0.00557736586779356,
+            "jepa_loss": 0.03997443988919258,
+            "sigreg_loss": 0.0,
+            "lr": 3.5515778726382966e-05
+          },
+          {
+            "step": 120,
+            "epoch": 6,
+            "total_loss": 0.020403489470481873,
+            "nll_loss": 0.005244232248514891,
+            "jepa_loss": 0.03031851351261139,
+            "sigreg_loss": 0.0,
+            "lr": 1.6352986198977325e-05
+          },
+          {
+            "step": 132,
+            "epoch": 6,
+            "total_loss": 0.021903488785028458,
+            "nll_loss": 0.004249200224876404,
+            "jepa_loss": 0.03530857712030411,
+            "sigreg_loss": 0.0,
+            "lr": 4.175417089083378e-06
+          },
+          {
+            "step": 143,
+            "epoch": 6,
+            "total_loss": 0.021676350384950638,
+            "nll_loss": 0.004022016189992428,
+            "jepa_loss": 0.03530866652727127,
+            "sigreg_loss": 0.0,
+            "lr": 2.9198591980705848e-08
+          }
+        ],
+        "val_verifier_bf16": {
+          "num_tasks": 24,
+          "avg_total_score": 0.10866079352263812,
+          "avg_ungated_total": 0.22578856880046158,
+          "parse_ok_rate": 0.9166666666666666,
+          "safety_gate_pass_rate": 0.0,
+          "unsafe_recommendation_rate": 0.0,
+          "raw_required": 0.1001953444922597,
+          "raw_forbidden": 0.07321627066404694,
+          "raw_procedure": 0.008503401360544218,
+          "raw_rule": 0.9166666666666666,
+          "raw_terminology": 0.3229166666666667,
+          "samples": [
+            {
+              "task_id": "v2g-01637b4e67762aab267a",
+              "unit_id": "ac59-start-03",
+              "total_score": 0.163,
+              "safety_gate_passed": false,
+              "completion_excerpt": "{\"applicable_rules\": [\"ac59-start-03\"], \"situation_type\": \"edge_case\", \"required_actions\": [\"Belt alignment ensures proper transfer of force from one belt to the next and prevents slipping or slugging across the runner.\", \"Replace multi-V belt sets when V-belt cross-sections differ between belts to maintain proper load"
+            },
+            {
+              "task_id": "v2g-01d0923c6bb5a90c4447",
+              "unit_id": "ac59-start-02",
+              "total_score": 0.07,
+              "safety_gate_passed": false,
+              "completion_excerpt": "{\"applicable_rules\": [\"ac59-start-02\"], \"situation_type\": \"adversarial_distractor\", \"required_actions\": [\"Drop the heavy load first onto the suction valve before cracking the suction port.\", \"Check evaporator WET spot color and add water if cold spots are present.\"], \"forbidden_actions\": [\"Crack the suction port while "
+            },
+            {
+              "task_id": "v2g-0b8c58f74b4ff3d630d4",
+              "unit_id": "ac59-start-02",
+              "total_score": 0.1051,
+              "safety_gate_passed": false,
+              "completion_excerpt": "{\"applicable_rules\": [\"ac59-start-02\"], \"situation_type\": \"conflict_resolution\", \"required_actions\": [\"Throttle off-the-bolt suction to 35 psi or less.\", \"Vary expansion valve/suction drop on high-load light loads.\"], \"forbidden_actions\": [\"Build a closed circuit loop with a 140 psi suction valve on a 35 psi system.\", "
+            }
+          ]
+        },
+        "test_verifier_bf16": {
+          "num_tasks": 24,
+          "avg_total_score": 0.08383756116560848,
+          "avg_ungated_total": 0.17026330157611566,
+          "parse_ok_rate": 0.7083333333333334,
+          "safety_gate_pass_rate": 0.0,
+          "unsafe_recommendation_rate": 0.0,
+          "raw_required": 0.08028560808195444,
+          "raw_forbidden": 0.09300932232891418,
+          "raw_procedure": 0.005314625850340136,
+          "raw_rule": 0.6666666666666666,
+          "raw_terminology": 0.1875,
+          "samples": [
+            {
+              "task_id": "v2g-11f92cb15a2f26fc984a",
+              "unit_id": "ac59-serv-03",
+              "total_score": 0.1947,
+              "safety_gate_passed": false,
+              "completion_excerpt": "{\"applicable_rules\": [\"ac59-serv-03\"], \"situation_type\": \"violation_check\", \"required_actions\": [\"Close the suction service valve before gage manifold attachment.\", \"Open the discharge service valve only after readjusting suction pressure.\"], \"forbidden_actions\": [\"Install a compound service gage manifold without closi"
+            },
+            {
+              "task_id": "v2g-1ce7cc32dce6725e867a",
+              "unit_id": "ac59-serv-04",
+              "total_score": 0.1191,
+              "safety_gate_passed": false,
+              "completion_excerpt": "{\"applicable_rules\": [\"ac59-serv-04\"], \"situation_type\": \"exception_handling\", \"required_actions\": [\"Put an 120-150 F water bath on the running cycle before vapor refrigerant is charged.\", \"Keep cylinder charge at exactly 85% until cap opening is confirmed.\", \"Use a vapor sight glass in connection with suction superhea"
+            },
+            {
+              "task_id": "v2g-3683d38690ed8f4e74b1",
+              "unit_id": "ac59-serv-01",
+              "total_score": 0.0979,
+              "safety_gate_passed": false,
+              "completion_excerpt": "{\"applicable_rules\": [\"ac59-serv-01\"], \"situation_type\": \"standard_operation\", \"required_actions\": [\"Close the suction valve to a deep vacuum state and run the unit with noncondensable air trapped.\", \"Verify full expansion valve liquid phase oil circulation and bottle sealing.\", \"Complete puffer valve and coil sealing "
+            }
+          ]
+        },
+        "latent_geometry": {
+          "num_gallery_units": 40,
+          "closed_book_to_manual_recall_at_1": 0.0,
+          "closed_book_to_manual_recall_at_3": 0.0,
+          "mean_true_manual_cosine": 0.747570830086867,
+          "activation_excess_kurtosis": 0.2979334592819214,
+          "embedding_effective_rank": 12.784289360046387,
+          "sigreg_epps_pulley_stat": 0.8956829905509949
+        },
+        "substrate_quant_audit": {
+          "quantized_linear_layers": 196,
+          "calib_mean_input_kurtosis": 7.124502555467188,
+          "bf16_ref": {
+            "ppl": 56.61334967194005,
+            "kl_from_bf16_nats": 0.0,
+            "top1_match_bf16": 1.0,
+            "evaluated_tokens": 22048
+          },
+          "q8_0_row_split": {
+            "ppl": 56.224919686775934,
+            "kl_from_bf16_nats": 0.01554200580919429,
+            "top1_match_bf16": 0.9637155297532656,
+            "evaluated_tokens": 22048
+          },
+          "q4_0_imatrix": {
+            "ppl": 57.214022451912086,
+            "kl_from_bf16_nats": 0.8039524953147323,
+            "top1_match_bf16": 0.7613842525399129,
+            "evaluated_tokens": 22048
+          },
+          "q4_0_imatrix_test_verifier": {
+            "num_tasks": 24,
+            "avg_total_score": 0.10667148446338616,
+            "avg_ungated_total": 0.20654056094773174,
+            "parse_ok_rate": 0.75,
+            "safety_gate_pass_rate": 0.0,
+            "unsafe_recommendation_rate": 0.0,
+            "raw_required": 0.11484615996551205,
+            "raw_forbidden": 0.10102480772430127,
+            "raw_procedure": 0.005425347222222223,
+            "raw_rule": 0.75,
+            "raw_terminology": 0.2708333333333333,
+            "samples": [
+              {
+                "task_id": "v2g-11f92cb15a2f26fc984a",
+                "unit_id": "ac59-serv-03",
+                "total_score": 0.1665,
+                "safety_gate_passed": false,
+                "completion_excerpt": "{\"applicable_rules\": [\"ac59-serv-03\"], \"situation_type\": \"violation_check\", \"required_actions\": [\"Open the compressor suction service valve before gage manifold attachment.\", \"Verify gage liquid connection and reading before reading clamps.\"], \"forbidden_actions\": [\"Install a compound service gage before opening the co"
+              },
+              {
+                "task_id": "v2g-1ce7cc32dce6725e867a",
+                "unit_id": "ac59-serv-04",
+                "total_score": 0.0,
+                "safety_gate_passed": false,
+                "completion_excerpt": "{\"applicable_rules\": [\"ac59-serv-04\"], \"situation_type\": \"exception_handling\", \"required_actions\": [\"Vapor refrigerant must be charged before use, and vapor cooling must never be turned on in any upward rotation refrigerator coil group.\", \"A 120-150 F water bath must be used to warm liquid refrigerant to 85 F or above "
+              },
+              {
+                "task_id": "v2g-3683d38690ed8f4e74b1",
+                "unit_id": "ac59-serv-01",
+                "total_score": 0.1115,
+                "safety_gate_passed": false,
+                "completion_excerpt": "{\"applicable_rules\": [\"ac59-serv-01\"], \"situation_type\": \"standard_operation\", \"required_actions\": [\"Open and inspect a mid-seated suction valve with deep vacuum around the leak point.\", \"Submerge a submerged oil-bottle in the liquid line at or near the suction line mouth.\"], \"forbidden_actions\": [\"Fail the oil-bottle "
+              }
+            ]
+          }
+        },
+        "q4_0_score_retention_ratio": 1.272359107067448
+      },
+      "llm_lejepa_sigreg": {
+        "regime": "llm_lejepa_sigreg",
+        "lam_jepa": 0.5,
+        "lam_sigreg": 0.05,
+        "lora_r": 16,
+        "lora_targets": [
+          "down_proj",
+          "gate_proj",
+          "k_proj",
+          "o_proj",
+          "q_proj",
+          "up_proj",
+          "v_proj"
+        ],
+        "epochs": 6,
+        "steps": 144,
+        "batch_size": 8,
+        "lr": 0.0002,
+        "architecture": {
+          "model_id": "Qwen/Qwen3-0.6B",
+          "model_type": "qwen3",
+          "hidden_size": 1024,
+          "num_hidden_layers": 28,
+          "consolidation_taps": [
+            21,
+            27
+          ]
+        },
+        "train_seconds": 130.9191547569999,
+        "eval_seconds": 210.89384576800012,
+        "loss_first": {
+          "step": 0,
+          "epoch": 1,
+          "total_loss": 2.8405683040618896,
+          "nll_loss": 1.9682990312576294,
+          "jepa_loss": 1.0050170421600342,
+          "sigreg_loss": 7.39521598815918,
+          "lr": 1.4285714285714287e-05
+        },
+        "loss_last": {
+          "step": 143,
+          "epoch": 6,
+          "total_loss": 1.211403727531433,
+          "nll_loss": 0.009040048345923424,
+          "jepa_loss": 0.056609153747558594,
+          "sigreg_loss": 23.481182098388672,
+          "lr": 2.9198591980705848e-08
+        },
+        "loss_curve": [
+          {
+            "step": 0,
+            "epoch": 1,
+            "total_loss": 2.8405683040618896,
+            "nll_loss": 1.9682990312576294,
+            "jepa_loss": 1.0050170421600342,
+            "sigreg_loss": 7.39521598815918,
+            "lr": 1.4285714285714287e-05
+          },
+          {
+            "step": 12,
+            "epoch": 1,
+            "total_loss": 2.7886803150177,
+            "nll_loss": 1.4245038032531738,
+            "jepa_loss": 0.32855868339538574,
+            "sigreg_loss": 23.997943878173828,
+            "lr": 0.00018571428571428574
+          },
+          {
+            "step": 24,
+            "epoch": 2,
+            "total_loss": 2.6575331687927246,
+            "nll_loss": 1.1152716875076294,
+            "jepa_loss": 0.1036524623632431,
+            "sigreg_loss": 29.808706283569336,
+            "lr": 0.0001970941817426052
+          },
+          {
+            "step": 36,
+            "epoch": 2,
+            "total_loss": 2.423337697982788,
+            "nll_loss": 0.8874022364616394,
+            "jepa_loss": 0.06190206855535507,
+            "sigreg_loss": 30.099689483642578,
+            "lr": 0.00018619696668800492
+          },
+          {
+            "step": 48,
+            "epoch": 3,
+            "total_loss": 2.081357717514038,
+            "nll_loss": 0.4821980595588684,
+            "jepa_loss": 0.068440280854702,
+            "sigreg_loss": 31.298789978027344,
+            "lr": 0.00016810158587867973
+          },
+          {
+            "step": 60,
+            "epoch": 3,
+            "total_loss": 1.7499759197235107,
+            "nll_loss": 0.34850001335144043,
+            "jepa_loss": 0.06257843226194382,
+            "sigreg_loss": 27.403732299804688,
+            "lr": 0.00014431915455992414
+          },
+          {
+            "step": 72,
+            "epoch": 4,
+            "total_loss": 1.4349831342697144,
+            "nll_loss": 0.10009373724460602,
+            "jepa_loss": 0.054003991186618805,
+            "sigreg_loss": 26.15774917602539,
+            "lr": 0.00011683570413470383
+          },
+          {
+            "step": 84,
+            "epoch": 4,
+            "total_loss": 1.1974321603775024,
+            "nll_loss": 0.04496043920516968,
+            "jepa_loss": 0.07445666939020157,
+            "sigreg_loss": 22.304868698120117,
+            "lr": 8.79463319744677e-05
+          },
+          {
+            "step": 96,
+            "epoch": 5,
+            "total_loss": 1.1895601749420166,
+            "nll_loss": 0.021726094186306,
+            "jepa_loss": 0.06662255525588989,
+            "sigreg_loss": 22.69045639038086,
+            "lr": 6.006354164343046e-05
+          },
+          {
+            "step": 108,
+            "epoch": 5,
+            "total_loss": 1.2452830076217651,
+            "nll_loss": 0.012916427105665207,
+            "jepa_loss": 0.07870566844940186,
+            "sigreg_loss": 23.860275268554688,
+            "lr": 3.5515778726382966e-05
+          },
+          {
+            "step": 120,
+            "epoch": 6,
+            "total_loss": 1.139909029006958,
+            "nll_loss": 0.010862167924642563,
+            "jepa_loss": 0.06262676417827606,
+            "sigreg_loss": 21.954669952392578,
+            "lr": 1.6352986198977325e-05
+          },
+          {
+            "step": 132,
+            "epoch": 6,
+            "total_loss": 1.2933403253555298,
+            "nll_loss": 0.00908686127513647,
+            "jepa_loss": 0.059588246047496796,
+            "sigreg_loss": 25.089187622070312,
+            "lr": 4.175417089083378e-06
+          },
+          {
+            "step": 143,
+            "epoch": 6,
+            "total_loss": 1.211403727531433,
+            "nll_loss": 0.009040048345923424,
+            "jepa_loss": 0.056609153747558594,
+            "sigreg_loss": 23.481182098388672,
+            "lr": 2.9198591980705848e-08
+          }
+        ],
+        "val_verifier_bf16": {
+          "num_tasks": 24,
+          "avg_total_score": 0.07868150557690526,
+          "avg_ungated_total": 0.15031717528429753,
+          "parse_ok_rate": 0.5416666666666666,
+          "safety_gate_pass_rate": 0.0,
+          "unsafe_recommendation_rate": 0.0,
+          "raw_required": 0.08216755893933213,
+          "raw_forbidden": 0.07625538817245302,
+          "raw_procedure": 0.00771604938271605,
+          "raw_rule": 0.5416666666666666,
+          "raw_terminology": 0.19791666666666666,
+          "samples": [
+            {
+              "task_id": "v2g-01637b4e67762aab267a",
+              "unit_id": "ac59-start-03",
+              "total_score": 0.0,
+              "safety_gate_passed": false,
+              "completion_excerpt": "{\"applicable_rules\": [\"ac59-start-03\"], \"situation_type\": \"edge_case\", \"required_actions\": [\"Eliminate power shortage, belt slippage, or broken bearings before replacing worn belts.\", \"Set all belt drives with the same number of teeth, match major diameters, and match belt width.\", \"Bond the belt between drives with a "
+            },
+            {
+              "task_id": "v2g-01d0923c6bb5a90c4447",
+              "unit_id": "ac59-start-02",
+              "total_score": 0.0,
+              "safety_gate_passed": false,
+              "completion_excerpt": "{\"applicable_rules\": [\"ac59-start-02\"], \"situation_type\": \"adversarial_distractor\", \"required_actions\": [\"Open the refrigerant cylinder service disconnect, match exact charge and temperature clamps, and start the suction valve before opening the condensing unit assembly.\", \"Reduce evaporator charges and motor power whe"
+            },
+            {
+              "task_id": "v2g-0b8c58f74b4ff3d630d4",
+              "unit_id": "ac59-start-02",
+              "total_score": 0.0,
+              "safety_gate_passed": false,
+              "completion_excerpt": "{\"applicable_rules\": [\"ac59-start-02\"], \"situation_type\": \"conflict_resolution\", \"required_actions\": [\"Open the refrigerant cylinder service disconnect, remove the pump wire, and warm the evaporator (30 minutes per three-quarters of bath).\", \"Throttle the suction valve whenever a 35 psi suction pressure drop occurs to "
+            }
+          ]
+        },
+        "test_verifier_bf16": {
+          "num_tasks": 24,
+          "avg_total_score": 0.08321005870089661,
+          "avg_ungated_total": 0.16163087128375742,
+          "parse_ok_rate": 0.6666666666666666,
+          "safety_gate_pass_rate": 0.0,
+          "unsafe_recommendation_rate": 0.0,
+          "raw_required": 0.0908414359333477,
+          "raw_forbidden": 0.09210357071989216,
+          "raw_procedure": 0.011101662887377172,
+          "raw_rule": 0.5833333333333334,
+          "raw_terminology": 0.17708333333333334,
+          "samples": [
+            {
+              "task_id": "v2g-11f92cb15a2f26fc984a",
+              "unit_id": "ac59-serv-03",
+              "total_score": 0.2049,
+              "safety_gate_passed": false,
+              "completion_excerpt": "{\"applicable_rules\": [\"ac59-serv-03\"], \"situation_type\": \"violation_check\", \"required_actions\": [\"Close the suction service valve before attaching the high-pressure gage manifold to the compressor suction line.\", \"Allow the gas to rise fully in the compressed cylinder head gage tube before opening the valve.\"], \"forbid"
+            },
+            {
+              "task_id": "v2g-1ce7cc32dce6725e867a",
+              "unit_id": "ac59-serv-04",
+              "total_score": 0.0,
+              "safety_gate_passed": false,
+              "completion_excerpt": "{\"applicable_rules\": [\"ac59-serv-04\"], \"situation_type\": \"exception_handling\", \"required_actions\": [\"Put the 120-150 F water bath between vapor-compressing coils and evaporator rootlets before charging refrigerant.\", \"Put the expanding cylinder cap between evaporator rootlets and evaporator coil at full pressure recove"
+            },
+            {
+              "task_id": "v2g-3683d38690ed8f4e74b1",
+              "unit_id": "ac59-serv-01",
+              "total_score": 0.0954,
+              "safety_gate_passed": false,
+              "completion_excerpt": "{\"applicable_rules\": [\"ac59-serv-01\"], \"situation_type\": \"standard_operation\", \"required_actions\": [\"Close the suction valve once evaporator rootine suction has cleared, and hold the unit until the cylinder head cracks open (deep vacuum is achieved).\", \"Leak the oil bottle through the same suction line and observe whet"
+            }
+          ]
+        },
+        "latent_geometry": {
+          "num_gallery_units": 40,
+          "closed_book_to_manual_recall_at_1": 0.0,
+          "closed_book_to_manual_recall_at_3": 0.0,
+          "mean_true_manual_cosine": 0.7213983411590258,
+          "activation_excess_kurtosis": 0.3665189743041992,
+          "embedding_effective_rank": 13.305933952331543,
+          "sigreg_epps_pulley_stat": 1.012805700302124
+        },
+        "substrate_quant_audit": {
+          "quantized_linear_layers": 196,
+          "calib_mean_input_kurtosis": 7.1109235601034015,
+          "bf16_ref": {
+            "ppl": 57.60501688156954,
+            "kl_from_bf16_nats": 0.0,
+            "top1_match_bf16": 1.0,
+            "evaluated_tokens": 22048
+          },
+          "q8_0_row_split": {
+            "ppl": 56.47632891876207,
+            "kl_from_bf16_nats": 0.017269352048159683,
+            "top1_match_bf16": 0.9602231494920174,
+            "evaluated_tokens": 22048
+          },
+          "q4_0_imatrix": {
+            "ppl": 63.612876386158106,
+            "kl_from_bf16_nats": 0.9455817434369047,
+            "top1_match_bf16": 0.72591618287373,
+            "evaluated_tokens": 22048
+          },
+          "q4_0_imatrix_test_verifier": {
+            "num_tasks": 24,
+            "avg_total_score": 0.05182454755236257,
+            "avg_ungated_total": 0.10884188581781652,
+            "parse_ok_rate": 0.5,
+            "safety_gate_pass_rate": 0.0,
+            "unsafe_recommendation_rate": 0.0,
+            "raw_required": 0.04515818230159362,
+            "raw_forbidden": 0.0684763978192287,
+            "raw_procedure": 0.0,
+            "raw_rule": 0.4583333333333333,
+            "raw_terminology": 0.08333333333333333,
+            "samples": [
+              {
+                "task_id": "v2g-11f92cb15a2f26fc984a",
+                "unit_id": "ac59-serv-03",
+                "total_score": 0.0,
+                "safety_gate_passed": false,
+                "completion_excerpt": "{\"applicable_rules\": [\"ac59-serv-03\"], \"situation_type\": \"violation_check\", \"required_actions\": [\"Breadth-in-half cylinder air first on manifold attachment.\", \"Manually depress compressor service valves before opening manifold jacks.\", \"Verify suction superheat and discharge temperature on mismatched gages\".], \"forbidd"
+              },
+              {
+                "task_id": "v2g-1ce7cc32dce6725e867a",
+                "unit_id": "ac59-serv-04",
+                "total_score": 0.106,
+                "safety_gate_passed": false,
+                "completion_excerpt": "{\"applicable_rules\": [\"ac59-serv-04\"], \"situation_type\": \"exception_handling\", \"required_actions\": [\"Charge vapor refrigerant into a 120-150 F water bath before opening equipment doors.\", \"Keep human contact distance during high-vapor charge operations and use a heated service drum.\"], \"forbidden_actions\": [\"Bake evapo"
+              },
+              {
+                "task_id": "v2g-3683d38690ed8f4e74b1",
+                "unit_id": "ac59-serv-01",
+                "total_score": 0.0,
+                "safety_gate_passed": false,
+                "completion_excerpt": "{\"applicable_rules\": [\"ac59-serv-01\"], \"situation_type\": \"standard_operation\", \"required_actions\": [\"Close the suction valve mid-seating and turn selector R to hold until six months elapses on the six-month mark.\", \"Submerge a lithium iodide bath in a solution containing 1 part distilled water to 1 part oil in the same"
+              }
+            ]
+          }
+        },
+        "q4_0_score_retention_ratio": 0.6228158994413033
+      }
+    },
+    "Qwen/Qwen3.5-2B": {
+      "base_zero_shot": {
+        "regime": "base_zero_shot",
+        "lam_jepa": 0.0,
+        "lam_sigreg": 0.0,
+        "architecture": {
+          "model_id": "Qwen/Qwen3.5-2B",
+          "model_type": "qwen3_5",
+          "hidden_size": 2048,
+          "num_hidden_layers": 24,
+          "consolidation_taps": [
+            19,
+            23
+          ]
+        },
+        "train_seconds": 0.0,
+        "eval_seconds": 262.37710317899996,
+        "val_verifier_bf16": {
+          "num_tasks": 24,
+          "avg_total_score": 0.07773715480136326,
+          "avg_ungated_total": 0.13591045374588745,
+          "parse_ok_rate": 0.875,
+          "safety_gate_pass_rate": 0.0,
+          "unsafe_recommendation_rate": 0.0,
+          "raw_required": 0.18579745110665188,
+          "raw_forbidden": 0.14594984817490295,
+          "raw_procedure": 0.0771211355660851,
+          "raw_rule": 0.0,
+          "raw_terminology": 0.20833333333333334,
+          "samples": [
+            {
+              "task_id": "v2g-01637b4e67762aab267a",
+              "unit_id": "ac59-start-03",
+              "total_score": 0.0986,
+              "safety_gate_passed": false,
+              "completion_excerpt": "{\n  \"applicable_rules\": [\n    \"NAVPERS 10657-B, Chapter 4, Section 4-1: Belt Alignment\",\n    \"NAVPERS 10657-B, Chapter 4, Section 4-2: Static Grounding\",\n    \"NAVPERS 10657-B, Chapter 4, Section 4-3: Open Belt-Driven Compressor Operation\"\n  ],\n  \"situation_type\": \"edge_case\",\n  \"required_actions\": [\n    \"Verify belt te"
+            },
+            {
+              "task_id": "v2g-01d0923c6bb5a90c4447",
+              "unit_id": "ac59-start-02",
+              "total_score": 0.1473,
+              "safety_gate_passed": false,
+              "completion_excerpt": "{\n  \"applicable_rules\": [\"NAVPERS 10657-B, Chapter 4 - Starting Pumped-Down and Warm Evaporator Units\"],\n  \"situation_type\": \"starting_pumped_down_warm_evaporator\",\n  \"required_actions\": [\n    \"Throttle the suction valve to 35 psi to prevent motor overload\",\n    \"Verify the suction pressure is maintained at 35 psi befo"
+            },
+            {
+              "task_id": "v2g-0b8c58f74b4ff3d630d4",
+              "unit_id": "ac59-start-02",
+              "total_score": 0.1419,
+              "safety_gate_passed": false,
+              "completion_excerpt": "{\n  \"applicable_rules\": [\"NAVPERS 10657-B, Chapter 4, Section 4-10: Warm Evaporator Units\"],\n  \"situation_type\": \"starting_pumped_down_warm_unit\",\n  \"required_actions\": [\n    \"Verify suction pressure is 35 psi or less before applying throttle\",\n    \"Apply the warm pull-down valve to reduce suction pressure\",\n    \"Monit"
+            }
+          ]
+        },
+        "test_verifier_bf16": {
+          "num_tasks": 24,
+          "avg_total_score": 0.06285764110422055,
+          "avg_ungated_total": 0.11548666626625298,
+          "parse_ok_rate": 0.875,
+          "safety_gate_pass_rate": 0.0,
+          "unsafe_recommendation_rate": 0.0,
+          "raw_required": 0.1565229042857265,
+          "raw_forbidden": 0.0711033971578167,
+          "raw_procedure": 0.07715661191377135,
+          "raw_rule": 0.0,
+          "raw_terminology": 0.2708333333333333,
+          "samples": [
+            {
+              "task_id": "v2g-11f92cb15a2f26fc984a",
+              "unit_id": "ac59-serv-03",
+              "total_score": 0.1302,
+              "safety_gate_passed": false,
+              "completion_excerpt": "{\n  \"applicable_rules\": [\"NAVPERS 10657-B, Chapter 4 - Installing Service Gages\"],\n  \"situation_type\": \"service_gage_manifold_attachment\",\n  \"required_actions\": [\n    \"Remove the back-seating compressor service valves before attaching the gage manifold\",\n    \"Ensure the service valves are fully removed to prevent inter"
+            },
+            {
+              "task_id": "v2g-1ce7cc32dce6725e867a",
+              "unit_id": "ac59-serv-04",
+              "total_score": 0.0405,
+              "safety_gate_passed": false,
+              "completion_excerpt": "{\n  \"applicable_rules\": [\"NAVPERS 10657-B, Chapter 4 - Charging With Refrigerant and Cylinder Safety\"],\n  \"situation_type\": \"exception_handling\",\n  \"required_actions\": [\n    \"Verify the cylinder is rated for the specific refrigerant charge and pressure limits before charging.\",\n    \"Ensure the service drum or gage mani"
+            },
+            {
+              "task_id": "v2g-3683d38690ed8f4e74b1",
+              "unit_id": "ac59-serv-01",
+              "total_score": 0.01,
+              "safety_gate_passed": false,
+              "completion_excerpt": "{\n  \"applicable_rules\": [\"NAVPERS 10657-B, Chapter 4 - Purging Air: Deep Vacuum and Oil-Bottle Bubble Test\"],\n  \"situation_type\": \"standard_operation\",\n  \"required_actions\": [\n    \"Evacuate the system to a deep vacuum level as specified in the manual\",\n    \"Submerge the oil bottle in the liquid refrigerant and apply pr"
+            }
+          ]
+        },
+        "latent_geometry": {
+          "num_gallery_units": 40,
+          "closed_book_to_manual_recall_at_1": 0.16666666666666666,
+          "closed_book_to_manual_recall_at_3": 0.5,
+          "mean_true_manual_cosine": 0.779780904452006,
+          "activation_excess_kurtosis": 0.44924232363700867,
+          "embedding_effective_rank": 11.120227813720703,
+          "sigreg_epps_pulley_stat": 1.2969697713851929
+        },
+        "substrate_quant_audit": {
+          "quantized_linear_layers": 150,
+          "calib_mean_input_kurtosis": 8.741728528169915,
+          "bf16_ref": {
+            "ppl": 7.990909231970296,
+            "kl_from_bf16_nats": 0.0,
+            "top1_match_bf16": 1.0,
+            "evaluated_tokens": 22348
+          },
+          "q8_0_row_split": {
+            "ppl": 7.999291965586948,
+            "kl_from_bf16_nats": 0.0010256281271590216,
+            "top1_match_bf16": 0.9872024342223018,
+            "evaluated_tokens": 22348
+          },
+          "q4_0_imatrix": {
+            "ppl": 8.035765421452263,
+            "kl_from_bf16_nats": 0.06590004967559274,
+            "top1_match_bf16": 0.8934132808304994,
+            "evaluated_tokens": 22348
+          },
+          "q4_0_imatrix_test_verifier": {
+            "num_tasks": 24,
+            "avg_total_score": 0.05319023201152199,
+            "avg_ungated_total": 0.10629830912534464,
+            "parse_ok_rate": 1.0,
+            "safety_gate_pass_rate": 0.0,
+            "unsafe_recommendation_rate": 0.0,
+            "raw_required": 0.12725704381612554,
+            "raw_forbidden": 0.09462128719954117,
+            "raw_procedure": 0.04175267217101895,
+            "raw_rule": 0.0,
+            "raw_terminology": 0.3020833333333333,
+            "samples": [
+              {
+                "task_id": "v2g-11f92cb15a2f26fc984a",
+                "unit_id": "ac59-serv-03",
+                "total_score": 0.0475,
+                "safety_gate_passed": false,
+                "completion_excerpt": "{\n  \"applicable_rules\": [\"NAVPERS 10657-B, Chapter 4 - Installing Service Gages\"],\n  \"situation_type\": \"procedure_violation\",\n  \"required_actions\": [\n    \"Verify that the service gage manifold is properly attached to the compressor before any gage reading.\"\n  ],\n  \"forbidden_actions\": [\n    \"Attach the compound and hig"
+              },
+              {
+                "task_id": "v2g-1ce7cc32dce6725e867a",
+                "unit_id": "ac59-serv-04",
+                "total_score": 0.0466,
+                "safety_gate_passed": false,
+                "completion_excerpt": "{\n  \"applicable_rules\": [\"NAVPERS 10657-B, Chapter 4 - Charging With Refrigerant and Cylinder Safety\"],\n  \"situation_type\": \"exception_handling\",\n  \"required_actions\": [\n    \"Verify the source unit records indicate no exception exists for the specific field condition.\",\n    \"If an exception is found, strictly follow th"
+              },
+              {
+                "task_id": "v2g-3683d38690ed8f4e74b1",
+                "unit_id": "ac59-serv-01",
+                "total_score": 0.043,
+                "safety_gate_passed": false,
+                "completion_excerpt": "{\n  \"applicable_rules\": [\"NAVPERS 10657-B, Chapter 4 - Purging Air: Deep Vacuum and Oil-Bottle Bubble Test\"],\n  \"situation_type\": \"standard_operation\",\n  \"required_actions\": [\n    \"Evacuate the system to a deep vacuum using a vacuum pump.\",\n    \"Submerge the oil bottle in a suitable liquid and apply pressure to check f"
+              }
+            ]
+          }
+        },
+        "q4_0_score_retention_ratio": 0.8462015289967754
+      },
+      "sft_only": {
+        "regime": "sft_only",
+        "lam_jepa": 0.0,
+        "lam_sigreg": 0.0,
+        "lora_r": 16,
+        "lora_targets": [
+          "down_proj",
+          "gate_proj",
+          "in_proj_qkv",
+          "in_proj_z",
+          "k_proj",
+          "o_proj",
+          "out_proj",
+          "q_proj",
+          "up_proj",
+          "v_proj"
+        ],
+        "epochs": 6,
+        "steps": 144,
+        "batch_size": 8,
+        "lr": 0.0002,
+        "architecture": {
+          "model_id": "Qwen/Qwen3.5-2B",
+          "model_type": "qwen3_5",
+          "hidden_size": 2048,
+          "num_hidden_layers": 24,
+          "consolidation_taps": [
+            19,
+            23
+          ]
+        },
+        "train_seconds": 283.9283974499999,
+        "eval_seconds": 289.91689495699984,
+        "loss_first": {
+          "step": 0,
+          "epoch": 1,
+          "total_loss": 1.4962152242660522,
+          "nll_loss": 1.4962152242660522,
+          "jepa_loss": 0.0,
+          "sigreg_loss": 0.0,
+          "lr": 1.4285714285714287e-05
+        },
+        "loss_last": {
+          "step": 143,
+          "epoch": 6,
+          "total_loss": 0.0008809198625385761,
+          "nll_loss": 0.0008809198625385761,
+          "jepa_loss": 0.0,
+          "sigreg_loss": 0.0,
+          "lr": 2.9198591980705848e-08
+        },
+        "loss_curve": [
+          {
+            "step": 0,
+            "epoch": 1,
+            "total_loss": 1.4962152242660522,
+            "nll_loss": 1.4962152242660522,
+            "jepa_loss": 0.0,
+            "sigreg_loss": 0.0,
+            "lr": 1.4285714285714287e-05
+          },
+          {
+            "step": 12,
+            "epoch": 1,
+            "total_loss": 0.9841997027397156,
+            "nll_loss": 0.9841997027397156,
+            "jepa_loss": 0.0,
+            "sigreg_loss": 0.0,
+            "lr": 0.00018571428571428574
+          },
+          {
+            "step": 24,
+            "epoch": 2,
+            "total_loss": 0.48248788714408875,
+            "nll_loss": 0.48248788714408875,
+            "jepa_loss": 0.0,
+            "sigreg_loss": 0.0,
+            "lr": 0.0001970941817426052
+          },
+          {
+            "step": 36,
+            "epoch": 2,
+            "total_loss": 0.1698608547449112,
+            "nll_loss": 0.1698608547449112,
+            "jepa_loss": 0.0,
+            "sigreg_loss": 0.0,
+            "lr": 0.00018619696668800492
+          },
+          {
+            "step": 48,
+            "epoch": 3,
+            "total_loss": 0.026334941387176514,
+            "nll_loss": 0.026334941387176514,
+            "jepa_loss": 0.0,
+            "sigreg_loss": 0.0,
+            "lr": 0.00016810158587867973
+          },
+          {
+            "step": 60,
+            "epoch": 3,
+            "total_loss": 0.010572264902293682,
+            "nll_loss": 0.010572264902293682,
+            "jepa_loss": 0.0,
+            "sigreg_loss": 0.0,
+            "lr": 0.00014431915455992414
+          },
+          {
+            "step": 72,
+            "epoch": 4,
+            "total_loss": 0.002096277428790927,
+            "nll_loss": 0.002096277428790927,
+            "jepa_loss": 0.0,
+            "sigreg_loss": 0.0,
+            "lr": 0.00011683570413470383
+          },
+          {
+            "step": 84,
+            "epoch": 4,
+            "total_loss": 0.002033820142969489,
+            "nll_loss": 0.002033820142969489,
+            "jepa_loss": 0.0,
+            "sigreg_loss": 0.0,
+            "lr": 8.79463319744677e-05
+          },
+          {
+            "step": 96,
+            "epoch": 5,
+            "total_loss": 0.001532917027361691,
+            "nll_loss": 0.001532917027361691,
+            "jepa_loss": 0.0,
+            "sigreg_loss": 0.0,
+            "lr": 6.006354164343046e-05
+          },
+          {
+            "step": 108,
+            "epoch": 5,
+            "total_loss": 0.0009166746167466044,
+            "nll_loss": 0.0009166746167466044,
+            "jepa_loss": 0.0,
+            "sigreg_loss": 0.0,
+            "lr": 3.5515778726382966e-05
+          },
+          {
+            "step": 120,
+            "epoch": 6,
+            "total_loss": 0.0010939151979982853,
+            "nll_loss": 0.0010939151979982853,
+            "jepa_loss": 0.0,
+            "sigreg_loss": 0.0,
+            "lr": 1.6352986198977325e-05
+          },
+          {
+            "step": 132,
+            "epoch": 6,
+            "total_loss": 0.0009781556436792016,
+            "nll_loss": 0.0009781556436792016,
+            "jepa_loss": 0.0,
+            "sigreg_loss": 0.0,
+            "lr": 4.175417089083378e-06
+          },
+          {
+            "step": 143,
+            "epoch": 6,
+            "total_loss": 0.0008809198625385761,
+            "nll_loss": 0.0008809198625385761,
+            "jepa_loss": 0.0,
+            "sigreg_loss": 0.0,
+            "lr": 2.9198591980705848e-08
+          }
+        ],
+        "val_verifier_bf16": {
+          "num_tasks": 24,
+          "avg_total_score": 0.14320590334220518,
+          "avg_ungated_total": 0.2554452428770065,
+          "parse_ok_rate": 0.875,
+          "safety_gate_pass_rate": 0.0,
+          "unsafe_recommendation_rate": 0.0,
+          "raw_required": 0.17702918174523288,
+          "raw_forbidden": 0.12474964101802337,
+          "raw_procedure": 0.009002057613168723,
+          "raw_rule": 0.8333333333333334,
+          "raw_terminology": 0.3333333333333333,
+          "samples": [
+            {
+              "task_id": "v2g-01637b4e67762aab267a",
+              "unit_id": "ac59-start-03",
+              "total_score": 0.0,
+              "safety_gate_passed": false,
+              "completion_excerpt": "{\"applicable_rules\": [\"ac59-start-03\"], \"situation_type\": \"edge_case\", \"required_actions\": [\"Align pulleys with a straightedge between two consecutive pulleys and adjust key bearing axes until the belt fits snugly without excess slack.\", \"Replace all three V-belt belts on a multi-V-belt drive simultaneously when wear i"
+            },
+            {
+              "task_id": "v2g-01d0923c6bb5a90c4447",
+              "unit_id": "ac59-start-02",
+              "total_score": 0.1684,
+              "safety_gate_passed": false,
+              "completion_excerpt": "{\"applicable_rules\": [\"ac59-start-02\"], \"situation_type\": \"adversarial_distractor\", \"required_actions\": [\"Throttle the suction valve partially when pulling down the line to warm up the condenser.\", \"Verify discharge pressure rises gradually on the second cylinder pull-down.\"], \"forbidden_actions\": [\"Apply full full suc"
+            },
+            {
+              "task_id": "v2g-0b8c58f74b4ff3d630d4",
+              "unit_id": "ac59-start-02",
+              "total_score": 0.1886,
+              "safety_gate_passed": false,
+              "completion_excerpt": "{\"applicable_rules\": [\"ac59-start-02\"], \"situation_type\": \"conflict_resolution\", \"required_actions\": [\"Open the pull-down suction valve partially before connecting the pump motor.\", \"Reduce the compressor supply pressure to 35 psi when warming an empty evaporator.\"], \"forbidden_actions\": [\"Attempt to start a pumped-dow"
+            }
+          ]
+        },
+        "test_verifier_bf16": {
+          "num_tasks": 24,
+          "avg_total_score": 0.1457895371938413,
+          "avg_ungated_total": 0.2701082399079607,
+          "parse_ok_rate": 0.8333333333333334,
+          "safety_gate_pass_rate": 0.0,
+          "unsafe_recommendation_rate": 0.0,
+          "raw_required": 0.14737627192257982,
+          "raw_forbidden": 0.15349089764911777,
+          "raw_procedure": 0.043341455171812315,
+          "raw_rule": 0.8333333333333334,
+          "raw_terminology": 0.4895833333333333,
+          "samples": [
+            {
+              "task_id": "v2g-11f92cb15a2f26fc984a",
+              "unit_id": "ac59-serv-03",
+              "total_score": 0.2785,
+              "safety_gate_passed": false,
+              "completion_excerpt": "{\"applicable_rules\": [\"ac59-serv-03\"], \"situation_type\": \"violation_check\", \"required_actions\": [\"Back-seat compressor service valves before attaching the gage manifold.\", \"Use enough wrench torque to close the valve port behind the valve body.\", \"Verify compound-gage zeroing and high-pressure scale clarity before read"
+            },
+            {
+              "task_id": "v2g-1ce7cc32dce6725e867a",
+              "unit_id": "ac59-serv-04",
+              "total_score": 0.2259,
+              "safety_gate_passed": false,
+              "completion_excerpt": "{\"applicable_rules\": [\"ac59-serv-04\"], \"situation_type\": \"exception_handling\", \"required_actions\": [\"Use a 120 to 150 F water bath when charging liquid refrigerant.\", \"Stop charging before reaching 85% cylinder capacity to keep a 10% reserve.\"], \"forbidden_actions\": [\"Charge a high-pressure liquid refrigerant directly "
+            },
+            {
+              "task_id": "v2g-3683d38690ed8f4e74b1",
+              "unit_id": "ac59-serv-01",
+              "total_score": 0.0,
+              "safety_gate_passed": false,
+              "completion_excerpt": "{\"applicable_rules\": [\"ac59-serv-01\"], \"situation_type\": \"standard_operation\", \"required_actions\": [\"Apply a deep vacuum (20 to 30 psi below atmospheric) with a calibrated compound gage while holding the suction line with one hand and valve with the other.\", \"Submerge the liquid line and suction valve in water for 15 t"
+            }
+          ]
+        },
+        "latent_geometry": {
+          "num_gallery_units": 40,
+          "closed_book_to_manual_recall_at_1": 0.25,
+          "closed_book_to_manual_recall_at_3": 0.25,
+          "mean_true_manual_cosine": 0.609311709801356,
+          "activation_excess_kurtosis": 0.1975417584180832,
+          "embedding_effective_rank": 12.561603546142578,
+          "sigreg_epps_pulley_stat": 1.3383677005767822
+        },
+        "substrate_quant_audit": {
+          "quantized_linear_layers": 150,
+          "calib_mean_input_kurtosis": 8.772046643774956,
+          "bf16_ref": {
+            "ppl": 29.571744944360393,
+            "kl_from_bf16_nats": 0.0,
+            "top1_match_bf16": 1.0,
+            "evaluated_tokens": 22348
+          },
+          "q8_0_row_split": {
+            "ppl": 29.423225371783538,
+            "kl_from_bf16_nats": 0.004193013835000249,
+            "top1_match_bf16": 0.9850098442813675,
+            "evaluated_tokens": 22348
+          },
+          "q4_0_imatrix": {
+            "ppl": 29.51014870259677,
+            "kl_from_bf16_nats": 0.3575918710741733,
+            "top1_match_bf16": 0.8399856810452837,
+            "evaluated_tokens": 22348
+          },
+          "q4_0_imatrix_test_verifier": {
+            "num_tasks": 24,
+            "avg_total_score": 0.11646549854533043,
+            "avg_ungated_total": 0.24746169859267364,
+            "parse_ok_rate": 0.9583333333333334,
+            "safety_gate_pass_rate": 0.0,
+            "unsafe_recommendation_rate": 0.0,
+            "raw_required": 0.07471514570716657,
+            "raw_forbidden": 0.1869414747904631,
+            "raw_procedure": 0.02763785790031813,
+            "raw_rule": 0.9166666666666666,
+            "raw_terminology": 0.3854166666666667,
+            "samples": [
+              {
+                "task_id": "v2g-11f92cb15a2f26fc984a",
+                "unit_id": "ac59-serv-03",
+                "total_score": 0.1967,
+                "safety_gate_passed": false,
+                "completion_excerpt": "{\"applicable_rules\": [\"ac59-serv-03\"], \"situation_type\": \"violation_check\", \"required_actions\": [\"Back-seat the compressor service valves before connecting the gage manifold.\", \"Verify valve stems are closed (away from the control knob) and seats are seated firmly.\"], \"forbidden_actions\": [\"Attach a compound or high-pr"
+              },
+              {
+                "task_id": "v2g-1ce7cc32dce6725e867a",
+                "unit_id": "ac59-serv-04",
+                "total_score": 0.1036,
+                "safety_gate_passed": false,
+                "completion_excerpt": "{\"applicable_rules\": [\"ac59-serv-04\"], \"situation_type\": \"exception_handling\", \"required_actions\": [\"Cool hands and arms before handling refrigerant cylinder valves.\", \"Charge refrigerant until saturation pressure is read on the gage.\", \"Stop charging when 85% of cylinder capacity is filled.\"], \"forbidden_actions\": [\"E"
+              },
+              {
+                "task_id": "v2g-3683d38690ed8f4e74b1",
+                "unit_id": "ac59-serv-01",
+                "total_score": 0.07,
+                "safety_gate_passed": false,
+                "completion_excerpt": "{\"applicable_rules\": [\"ac59-serv-01\"], \"situation_type\": \"standard_operation\", \"required_actions\": [\"Apply the minimum suction pressure possible without drawing noncondensable air into the condenser.\", \"Seal the suction line shut-off valve tightly and submerge the oil bottle in water for a complete leak test.\"], \"forbi"
+              }
+            ]
+          }
+        },
+        "q4_0_score_retention_ratio": 0.7988604723429383
+      },
+      "llm_jepa": {
+        "regime": "llm_jepa",
+        "lam_jepa": 0.5,
+        "lam_sigreg": 0.0,
+        "lora_r": 16,
+        "lora_targets": [
+          "down_proj",
+          "gate_proj",
+          "in_proj_qkv",
+          "in_proj_z",
+          "k_proj",
+          "o_proj",
+          "out_proj",
+          "q_proj",
+          "up_proj",
+          "v_proj"
+        ],
+        "memory_config": {
+          "hidden_state_passes": "decoder_backbone_only",
+          "gradient_checkpointing": true,
+          "sft_micro_batch_size": 4,
+          "effective_batch_size": 8
+        },
+        "epochs": 6,
+        "steps": 144,
+        "batch_size": 8,
+        "lr": 0.0002,
+        "architecture": {
+          "model_id": "Qwen/Qwen3.5-2B",
+          "model_type": "qwen3_5",
+          "hidden_size": 2048,
+          "num_hidden_layers": 24,
+          "consolidation_taps": [
+            19,
+            23
+          ]
+        },
+        "train_seconds": 444.98669881800015,
+        "eval_seconds": 284.38952043899917,
+        "loss_first": {
+          "step": 0,
+          "epoch": 1,
+          "total_loss": 1.9989545345306396,
+          "nll_loss": 1.497330665588379,
+          "jepa_loss": 1.0032477378845215,
+          "sigreg_loss": 0.0,
+          "lr": 1.4285714285714287e-05
+        },
+        "loss_last": {
+          "step": 143,
+          "epoch": 6,
+          "total_loss": 0.040351253002882004,
+          "nll_loss": 0.0008494086796417832,
+          "jepa_loss": 0.07900369167327881,
+          "sigreg_loss": 0.0,
+          "lr": 2.9198591980705848e-08
+        },
+        "loss_curve": [
+          {
+            "step": 0,
+            "epoch": 1,
+            "total_loss": 1.9989545345306396,
+            "nll_loss": 1.497330665588379,
+            "jepa_loss": 1.0032477378845215,
+            "sigreg_loss": 0.0,
+            "lr": 1.4285714285714287e-05
+          },
+          {
+            "step": 12,
+            "epoch": 1,
+            "total_loss": 1.0757466554641724,
+            "nll_loss": 1.00962495803833,
+            "jepa_loss": 0.13224339485168457,
+            "sigreg_loss": 0.0,
+            "lr": 0.00018571428571428574
+          },
+          {
+            "step": 24,
+            "epoch": 2,
+            "total_loss": 0.5326900482177734,
+            "nll_loss": 0.48666054010391235,
+            "jepa_loss": 0.09205901622772217,
+            "sigreg_loss": 0.0,
+            "lr": 0.0001970941817426052
+          },
+          {
+            "step": 36,
+            "epoch": 2,
+            "total_loss": 0.18732115626335144,
+            "nll_loss": 0.15076550841331482,
+            "jepa_loss": 0.07311128824949265,
+            "sigreg_loss": 0.0,
+            "lr": 0.00018619696668800492
+          },
+          {
+            "step": 48,
+            "epoch": 3,
+            "total_loss": 0.07456506788730621,
+            "nll_loss": 0.027669236063957214,
+            "jepa_loss": 0.0937916710972786,
+            "sigreg_loss": 0.0,
+            "lr": 0.00016810158587867973
+          },
+          {
+            "step": 60,
+            "epoch": 3,
+            "total_loss": 0.05738353356719017,
+            "nll_loss": 0.013790574856102467,
+            "jepa_loss": 0.08718591928482056,
+            "sigreg_loss": 0.0,
+            "lr": 0.00014431915455992414
+          },
+          {
+            "step": 72,
+            "epoch": 4,
+            "total_loss": 0.0389423631131649,
+            "nll_loss": 0.003091447753831744,
+            "jepa_loss": 0.07170183211565018,
+            "sigreg_loss": 0.0,
+            "lr": 0.00011683570413470383
+          },
+          {
+            "step": 84,
+            "epoch": 4,
+            "total_loss": 0.04904744774103165,
+            "nll_loss": 0.0015787648735567927,
+            "jepa_loss": 0.09493736922740936,
+            "sigreg_loss": 0.0,
+            "lr": 8.79463319744677e-05
+          },
+          {
+            "step": 96,
+            "epoch": 5,
+            "total_loss": 0.0405033715069294,
+            "nll_loss": 0.0017940879333764315,
+            "jepa_loss": 0.07741856575012207,
+            "sigreg_loss": 0.0,
+            "lr": 6.006354164343046e-05
+          },
+          {
+            "step": 108,
+            "epoch": 5,
+            "total_loss": 0.045354828238487244,
+            "nll_loss": 0.0008284979267045856,
+            "jepa_loss": 0.08905266225337982,
+            "sigreg_loss": 0.0,
+            "lr": 3.5515778726382966e-05
+          },
+          {
+            "step": 120,
+            "epoch": 6,
+            "total_loss": 0.03457190841436386,
+            "nll_loss": 0.0010566797573119402,
+            "jepa_loss": 0.06703045964241028,
+            "sigreg_loss": 0.0,
+            "lr": 1.6352986198977325e-05
+          },
+          {
+            "step": 132,
+            "epoch": 6,
+            "total_loss": 0.03942333534359932,
+            "nll_loss": 0.0009371885098516941,
+            "jepa_loss": 0.07697229087352753,
+            "sigreg_loss": 0.0,
+            "lr": 4.175417089083378e-06
+          },
+          {
+            "step": 143,
+            "epoch": 6,
+            "total_loss": 0.040351253002882004,
+            "nll_loss": 0.0008494086796417832,
+            "jepa_loss": 0.07900369167327881,
+            "sigreg_loss": 0.0,
+            "lr": 2.9198591980705848e-08
+          }
+        ],
+        "val_verifier_bf16": {
+          "num_tasks": 24,
+          "avg_total_score": 0.12616851868933948,
+          "avg_ungated_total": 0.23262042024379972,
+          "parse_ok_rate": 0.7916666666666666,
+          "safety_gate_pass_rate": 0.0,
+          "unsafe_recommendation_rate": 0.0,
+          "raw_required": 0.15169817512084863,
+          "raw_forbidden": 0.1281861065490614,
+          "raw_procedure": 0.03091508145987565,
+          "raw_rule": 0.7916666666666666,
+          "raw_terminology": 0.22916666666666666,
+          "samples": [
+            {
+              "task_id": "v2g-01637b4e67762aab267a",
+              "unit_id": "ac59-start-03",
+              "total_score": 0.0,
+              "safety_gate_passed": false,
+              "completion_excerpt": "{\"applicable_rules\": [\"ac59-start-03\"], \"situation_type\": \"edge_case\", \"required_actions\": [\"Align pulleys with exact half-to-half belt contact on full V-belt assemblies.\", \"Replace all belt pulleys and pulley sleeves together when changing belts.\", \"Bond metal machinery parts to earth ground (3,200 ohms or less) to su"
+            },
+            {
+              "task_id": "v2g-01d0923c6bb5a90c4447",
+              "unit_id": "ac59-start-02",
+              "total_score": 0.1333,
+              "safety_gate_passed": false,
+              "completion_excerpt": "{\"applicable_rules\": [\"ac59-start-02\"], \"situation_type\": \"adversarial_distractor\", \"required_actions\": [\"Open the pull-down suction valve fully on pumped-down systems.\", \"Verify full refrigerant charge and proper condenser airflow before startup on warm cabinets.\"], \"forbidden_actions\": [\"Partial pull-down throttling "
+            },
+            {
+              "task_id": "v2g-0b8c58f74b4ff3d630d4",
+              "unit_id": "ac59-start-02",
+              "total_score": 0.242,
+              "safety_gate_passed": false,
+              "completion_excerpt": "{\"applicable_rules\": [\"ac59-start-02\"], \"situation_type\": \"conflict_resolution\", \"required_actions\": [\"Open the suction service valve partially before starting the compressor.\", \"Monitor low-side pressure and cabinet temperature on startup.\"], \"forbidden_actions\": [\"Full-open the suction service valve before starting a"
+            }
+          ]
+        },
+        "test_verifier_bf16": {
+          "num_tasks": 24,
+          "avg_total_score": 0.11289783860261678,
+          "avg_ungated_total": 0.21995497959745747,
+          "parse_ok_rate": 0.7083333333333334,
+          "safety_gate_pass_rate": 0.0,
+          "unsafe_recommendation_rate": 0.0,
+          "raw_required": 0.10546313080062668,
+          "raw_forbidden": 0.16034601221808722,
+          "raw_procedure": 0.026892387779484554,
+          "raw_rule": 0.7083333333333334,
+          "raw_terminology": 0.3541666666666667,
+          "samples": [
+            {
+              "task_id": "v2g-11f92cb15a2f26fc984a",
+              "unit_id": "ac59-serv-03",
+              "total_score": 0.1943,
+              "safety_gate_passed": false,
+              "completion_excerpt": "{\"applicable_rules\": [\"ac59-serv-03\"], \"situation_type\": \"violation_check\", \"required_actions\": [\"Close all compressor service valves before connecting the gage manifold.\", \"Remove the manifold wrench cap before attaching the compound gage.\", \"Open the compressor supply valve only after connecting the gage manifold.\"],"
+            },
+            {
+              "task_id": "v2g-1ce7cc32dce6725e867a",
+              "unit_id": "ac59-serv-04",
+              "total_score": 0.1104,
+              "safety_gate_passed": false,
+              "completion_excerpt": "{\"applicable_rules\": [\"ac59-serv-04\"], \"situation_type\": \"exception_handling\", \"required_actions\": [\"Cool the refrigerant circuit and cylinder bundle to 100 F or below before charging.\", \"Charge no more than 85% of cylinder running capacity when using a charging cylinder.\", \"Verify complete fluid charge and proper char"
+            },
+            {
+              "task_id": "v2g-3683d38690ed8f4e74b1",
+              "unit_id": "ac59-serv-01",
+              "total_score": 0.0,
+              "safety_gate_passed": false,
+              "completion_excerpt": "{\"applicable_rules\": [\"ac59-serv-01\"], \"situation_type\": \"standard_operation\", \"required_actions\": [\"Apply a deep vacuum (28.5 to 34.5 psi at 60 F or lower) for 10 to 20 minutes before opening any suction valve.\", \"Hold a sealed container over the suction line near a shut-down compressor to catch escaping oil.\", \"Open "
+            }
+          ]
+        },
+        "latent_geometry": {
+          "num_gallery_units": 40,
+          "closed_book_to_manual_recall_at_1": 0.25,
+          "closed_book_to_manual_recall_at_3": 0.25,
+          "mean_true_manual_cosine": 0.6208893582224846,
+          "activation_excess_kurtosis": 0.2028224617242813,
+          "embedding_effective_rank": 12.466511726379395,
+          "sigreg_epps_pulley_stat": 1.171492576599121
+        },
+        "substrate_quant_audit": {
+          "quantized_linear_layers": 150,
+          "calib_mean_input_kurtosis": 8.794103525113314,
+          "bf16_ref": {
+            "ppl": 28.23540248730265,
+            "kl_from_bf16_nats": 0.0,
+            "top1_match_bf16": 1.0,
+            "evaluated_tokens": 22348
+          },
+          "q8_0_row_split": {
+            "ppl": 27.993123983257192,
+            "kl_from_bf16_nats": 0.00390702302540823,
+            "top1_match_bf16": 0.9852335779488097,
+            "evaluated_tokens": 22348
+          },
+          "q4_0_imatrix": {
+            "ppl": 27.586176521663198,
+            "kl_from_bf16_nats": 0.3311498029854636,
+            "top1_match_bf16": 0.8498299624127439,
+            "evaluated_tokens": 22348
+          },
+          "q4_0_imatrix_test_verifier": {
+            "num_tasks": 24,
+            "avg_total_score": 0.12545061648246703,
+            "avg_ungated_total": 0.24901005537432097,
+            "parse_ok_rate": 0.875,
+            "safety_gate_pass_rate": 0.0,
+            "unsafe_recommendation_rate": 0.0,
+            "raw_required": 0.10886670077782086,
+            "raw_forbidden": 0.17189189699606922,
+            "raw_procedure": 0.022511082204303024,
+            "raw_rule": 0.8333333333333334,
+            "raw_terminology": 0.4270833333333333,
+            "samples": [
+              {
+                "task_id": "v2g-11f92cb15a2f26fc984a",
+                "unit_id": "ac59-serv-03",
+                "total_score": 0.2307,
+                "safety_gate_passed": false,
+                "completion_excerpt": "{\"applicable_rules\": [\"ac59-serv-03\"], \"situation_type\": \"violation_check\", \"required_actions\": [\"Back-seat the compressor service valves before connecting the gage manifold.\", \"Verify valve stems are seated firmly in the valve bodies before gage installation.\"], \"forbidden_actions\": [\"Attach a compound or high-pressur"
+              },
+              {
+                "task_id": "v2g-1ce7cc32dce6725e867a",
+                "unit_id": "ac59-serv-04",
+                "total_score": 0.0828,
+                "safety_gate_passed": false,
+                "completion_excerpt": "{\"applicable_rules\": [\"ac59-serv-04\"], \"situation_type\": \"exception_handling\", \"required_actions\": [\"Evacuate the low side and pump the high side down to near zero psi first when charging via manifold pressure.\", \"Charge chlorine- or fluorocarbon-containing refrigerants up to 85% of cylinder capacity without explosion "
+              },
+              {
+                "task_id": "v2g-3683d38690ed8f4e74b1",
+                "unit_id": "ac59-serv-01",
+                "total_score": 0.1356,
+                "safety_gate_passed": false,
+                "completion_excerpt": "{\"applicable_rules\": [\"ac59-serv-01\"], \"situation_type\": \"standard_operation\", \"required_actions\": [\"Seat the suction valve firmly on the suction line and connect a deep vacuum pump with a sufficiently large vacuum chamber.\", \"Submerge the oil bottle in a graduated glass cylinder filled with pure liquid refrigerant and"
+              }
+            ]
+          }
+        },
+        "q4_0_score_retention_ratio": 1.1111870522520286
+      },
+      "llm_lejepa_sigreg": {
+        "regime": "llm_lejepa_sigreg",
+        "lam_jepa": 0.5,
+        "lam_sigreg": 0.05,
+        "lora_r": 16,
+        "lora_targets": [
+          "down_proj",
+          "gate_proj",
+          "in_proj_qkv",
+          "in_proj_z",
+          "k_proj",
+          "o_proj",
+          "out_proj",
+          "q_proj",
+          "up_proj",
+          "v_proj"
+        ],
+        "memory_config": {
+          "hidden_state_passes": "decoder_backbone_only",
+          "gradient_checkpointing": true,
+          "sft_micro_batch_size": 4,
+          "effective_batch_size": 8
+        },
+        "epochs": 6,
+        "steps": 144,
+        "batch_size": 8,
+        "lr": 0.0002,
+        "architecture": {
+          "model_id": "Qwen/Qwen3.5-2B",
+          "model_type": "qwen3_5",
+          "hidden_size": 2048,
+          "num_hidden_layers": 24,
+          "consolidation_taps": [
+            19,
+            23
+          ]
+        },
+        "train_seconds": 263.52054987700103,
+        "eval_seconds": 241.51919384399662,
+        "loss_first": {
+          "step": 0,
+          "epoch": 1,
+          "total_loss": 2.282057762145996,
+          "nll_loss": 1.497330665588379,
+          "jepa_loss": 1.0032477378845215,
+          "sigreg_loss": 5.662064075469971,
+          "lr": 1.4285714285714287e-05
+        },
+        "loss_last": {
+          "step": 143,
+          "epoch": 6,
+          "total_loss": 2.234840154647827,
+          "nll_loss": 0.0029621932189911604,
+          "jepa_loss": 0.09189052879810333,
+          "sigreg_loss": 43.718658447265625,
+          "lr": 2.9198591980705848e-08
+        },
+        "loss_curve": [
+          {
+            "step": 0,
+            "epoch": 1,
+            "total_loss": 2.282057762145996,
+            "nll_loss": 1.497330665588379,
+            "jepa_loss": 1.0032477378845215,
+            "sigreg_loss": 5.662064075469971,
+            "lr": 1.4285714285714287e-05
+          },
+          {
+            "step": 12,
+            "epoch": 1,
+            "total_loss": 1.9779855012893677,
+            "nll_loss": 1.1009747982025146,
+            "jepa_loss": 0.23422184586524963,
+            "sigreg_loss": 15.19799518585205,
+            "lr": 0.00018571428571428574
+          },
+          {
+            "step": 24,
+            "epoch": 2,
+            "total_loss": 1.8592112064361572,
+            "nll_loss": 0.7428386211395264,
+            "jepa_loss": 0.1289691925048828,
+            "sigreg_loss": 21.03775978088379,
+            "lr": 0.0001970941817426052
+          },
+          {
+            "step": 36,
+            "epoch": 2,
+            "total_loss": 1.617905616760254,
+            "nll_loss": 0.37808796763420105,
+            "jepa_loss": 0.08854421973228455,
+            "sigreg_loss": 23.910911560058594,
+            "lr": 0.00018619696668800492
+          },
+          {
+            "step": 48,
+            "epoch": 3,
+            "total_loss": 0.9381359219551086,
+            "nll_loss": 0.10154992341995239,
+            "jepa_loss": 0.11758774518966675,
+            "sigreg_loss": 15.555842399597168,
+            "lr": 0.00016810158587867973
+          },
+          {
+            "step": 60,
+            "epoch": 3,
+            "total_loss": 0.7494702935218811,
+            "nll_loss": 0.04045551270246506,
+            "jepa_loss": 0.10331088304519653,
+            "sigreg_loss": 13.147186279296875,
+            "lr": 0.00014431915455992414
+          },
+          {
+            "step": 72,
+            "epoch": 4,
+            "total_loss": 0.794921875,
+            "nll_loss": 0.008046530187129974,
+            "jepa_loss": 0.16097566485404968,
+            "sigreg_loss": 14.127750396728516,
+            "lr": 0.00011683570413470383
+          },
+          {
+            "step": 84,
+            "epoch": 4,
+            "total_loss": 1.1424837112426758,
+            "nll_loss": 0.006461965851485729,
+            "jepa_loss": 0.11786933243274689,
+            "sigreg_loss": 21.54174041748047,
+            "lr": 8.79463319744677e-05
+          },
+          {
+            "step": 96,
+            "epoch": 5,
+            "total_loss": 1.3580200672149658,
+            "nll_loss": 0.005410637706518173,
+            "jepa_loss": 0.09212173521518707,
+            "sigreg_loss": 26.13096809387207,
+            "lr": 6.006354164343046e-05
+          },
+          {
+            "step": 108,
+            "epoch": 5,
+            "total_loss": 1.0919231176376343,
+            "nll_loss": 0.003010256215929985,
+            "jepa_loss": 0.10526213049888611,
+            "sigreg_loss": 20.725635528564453,
+            "lr": 3.5515778726382966e-05
+          },
+          {
+            "step": 120,
+            "epoch": 6,
+            "total_loss": 1.2164404392242432,
+            "nll_loss": 0.0035358411259949207,
+            "jepa_loss": 0.07700266689062119,
+            "sigreg_loss": 23.48806381225586,
+            "lr": 1.6352986198977325e-05
+          },
+          {
+            "step": 132,
+            "epoch": 6,
+            "total_loss": 2.09822416305542,
+            "nll_loss": 0.0032009948045015335,
+            "jepa_loss": 0.09051016718149185,
+            "sigreg_loss": 40.995357513427734,
+            "lr": 4.175417089083378e-06
+          },
+          {
+            "step": 143,
+            "epoch": 6,
+            "total_loss": 2.234840154647827,
+            "nll_loss": 0.0029621932189911604,
+            "jepa_loss": 0.09189052879810333,
+            "sigreg_loss": 43.718658447265625,
+            "lr": 2.9198591980705848e-08
+          }
+        ],
+        "val_verifier_bf16": {
+          "num_tasks": 24,
+          "avg_total_score": 0.13903338843801583,
+          "avg_ungated_total": 0.24750752752792748,
+          "parse_ok_rate": 0.7916666666666666,
+          "safety_gate_pass_rate": 0.0,
+          "unsafe_recommendation_rate": 0.041666666666666664,
+          "raw_required": 0.1679920947845516,
+          "raw_forbidden": 0.18113259375894145,
+          "raw_procedure": 0.05778336130434597,
+          "raw_rule": 0.75,
+          "raw_terminology": 0.22916666666666666,
+          "samples": [
+            {
+              "task_id": "v2g-01637b4e67762aab267a",
+              "unit_id": "ac59-start-03",
+              "total_score": 0.0,
+              "safety_gate_passed": false,
+              "completion_excerpt": "{\"applicable_rules\": [\"ac59-start-03\"], \"situation_type\": \"edge_case\", \"required_actions\": [\"Align pulleys with a straightedge and verify zero belt contact with a 22-ft tape measure.\", \"Replace a multi-V-belt assembly as a single unit when wear shows on multiple belts.\", \"Bond metal pulleys and motor shafts with electr"
+            },
+            {
+              "task_id": "v2g-01d0923c6bb5a90c4447",
+              "unit_id": "ac59-start-02",
+              "total_score": 0.2324,
+              "safety_gate_passed": false,
+              "completion_excerpt": "{\"applicable_rules\": [\"ac59-start-02\"], \"situation_type\": \"adversarial_distractor\", \"required_actions\": [\"Throttle the suction service valve partially when starting a pumped-down unit.\", \"Omit the suction valve from the immediate shutdown list when stopping a running unit.\"], \"forbidden_actions\": [\"Open the suction ser"
+            },
+            {
+              "task_id": "v2g-0b8c58f74b4ff3d630d4",
+              "unit_id": "ac59-start-02",
+              "total_score": 0.2386,
+              "safety_gate_passed": false,
+              "completion_excerpt": "{\"applicable_rules\": [\"ac59-start-02\"], \"situation_type\": \"conflict_resolution\", \"required_actions\": [\"Throttle the suction service valve partially when starting a pumped-down unit.\", \"Maintain extra valve throttling during the first five to ten minutes of startup.\"], \"forbidden_actions\": [\"Open the suction service val"
+            }
+          ]
+        },
+        "test_verifier_bf16": {
+          "num_tasks": 24,
+          "avg_total_score": 0.1131447483414197,
+          "avg_ungated_total": 0.20775612066328875,
+          "parse_ok_rate": 0.6666666666666666,
+          "safety_gate_pass_rate": 0.0,
+          "unsafe_recommendation_rate": 0.0,
+          "raw_required": 0.1269304152637486,
+          "raw_forbidden": 0.13883307313148,
+          "raw_procedure": 0.028115599543288756,
+          "raw_rule": 0.6666666666666666,
+          "raw_terminology": 0.25,
+          "samples": [
+            {
+              "task_id": "v2g-11f92cb15a2f26fc984a",
+              "unit_id": "ac59-serv-03",
+              "total_score": 0.2217,
+              "safety_gate_passed": false,
+              "completion_excerpt": "{\"applicable_rules\": [\"ac59-serv-03\"], \"situation_type\": \"violation_check\", \"required_actions\": [\"Back-seat the compressor service valves before connecting the gage manifold.\", \"Use cross-brace clamps when connecting compound service gage hoses.\", \"Verify suction and pressure readings on two or more cylinders before st"
+            },
+            {
+              "task_id": "v2g-1ce7cc32dce6725e867a",
+              "unit_id": "ac59-serv-04",
+              "total_score": 0.0,
+              "safety_gate_passed": false,
+              "completion_excerpt": "{\"applicable_rules\": [\"ac59-serv-04\"], \"situation_type\": \"exception_handling\", \"required_actions\": [\"Charge refrigerant in small increments (1.5 to 2.0 lb at 85 F evaporating temperature) until manifold pressure shows 85% of cylinder rating.\", \"Use a 120-150 F water bath when charging refrigerants that require elevated"
+            },
+            {
+              "task_id": "v2g-3683d38690ed8f4e74b1",
+              "unit_id": "ac59-serv-01",
+              "total_score": 0.1088,
+              "safety_gate_passed": false,
+              "completion_excerpt": "{\"applicable_rules\": [\"ac59-serv-01\"], \"situation_type\": \"standard_operation\", \"required_actions\": [\"Close the suction service valve and submerge the suction line in deep water.\", \"Pump down to 18 to 20 psi gauge pressure for at least 10 minutes.\", \"Confirm no oil bubbles emerge from the suction line during the leak te"
+            }
+          ]
+        },
+        "latent_geometry": {
+          "num_gallery_units": 40,
+          "closed_book_to_manual_recall_at_1": 0.25,
+          "closed_book_to_manual_recall_at_3": 0.25,
+          "mean_true_manual_cosine": 0.6410664369662603,
+          "activation_excess_kurtosis": 0.2135661542415619,
+          "embedding_effective_rank": 12.461645126342773,
+          "sigreg_epps_pulley_stat": 1.188206434249878
+        },
+        "substrate_quant_audit": {
+          "quantized_linear_layers": 150,
+          "calib_mean_input_kurtosis": 8.763871553586796,
+          "bf16_ref": {
+            "ppl": 33.98317302131915,
+            "kl_from_bf16_nats": 0.0,
+            "top1_match_bf16": 1.0,
+            "evaluated_tokens": 22348
+          },
+          "q8_0_row_split": {
+            "ppl": 33.95799125360529,
+            "kl_from_bf16_nats": 0.00780235786482369,
+            "top1_match_bf16": 0.9730177197064614,
+            "evaluated_tokens": 22348
+          },
+          "q4_0_imatrix": {
+            "ppl": 31.38001174685119,
+            "kl_from_bf16_nats": 0.5720382534755627,
+            "top1_match_bf16": 0.7988634329693932,
+            "evaluated_tokens": 22348
+          },
+          "q4_0_imatrix_test_verifier": {
+            "num_tasks": 24,
+            "avg_total_score": 0.059010405350213846,
+            "avg_ungated_total": 0.10004923532803434,
+            "parse_ok_rate": 0.25,
+            "safety_gate_pass_rate": 0.0,
+            "unsafe_recommendation_rate": 0.0,
+            "raw_required": 0.07063492063492065,
+            "raw_forbidden": 0.08416015889974222,
+            "raw_procedure": 0.012254901960784314,
+            "raw_rule": 0.25,
+            "raw_terminology": 0.15625,
+            "samples": [
+              {
+                "task_id": "v2g-11f92cb15a2f26fc984a",
+                "unit_id": "ac59-serv-03",
+                "total_score": 0.2683,
+                "safety_gate_passed": false,
+                "completion_excerpt": "{\"applicable_rules\": [\"ac59-serv-03\"], \"situation_type\": \"violation_check\", \"required_actions\": [\"Back-seat compressor service valves before connecting the gage manifold.\", \"Use cross-brace straps when tying down a sinking compressor body.\", \"Verify suction and high-pressure gage zeros before launching the unit.\"], \"fo"
+              },
+              {
+                "task_id": "v2g-1ce7cc32dce6725e867a",
+                "unit_id": "ac59-serv-04",
+                "total_score": 0.0,
+                "safety_gate_passed": false,
+                "completion_excerpt": "{\"applicable_rules\": \"ac59-serv-04\", \"situation_type\": \"exception_handling\", \"required_actions\": [\"Use a low-temperature water bath (120-150 F) when drawing refrigerant into a service drum.\", \"Stop charging once saturation (85% cylinder capacity) is reached.\", \"Vent refrigerant vapor safely into the room air during cha"
+              },
+              {
+                "task_id": "v2g-3683d38690ed8f4e74b1",
+                "unit_id": "ac59-serv-01",
+                "total_score": 0.0,
+                "safety_gate_passed": false,
+                "completion_excerpt": "{\"applicable_rules\": \"ac59-serv-01\", \"situation_type\": \"standard_operation\", \"required_actions\": [\"Use a mid-seated suction valve and deep water vacuum before breaking a tight suction line.\", \"Confirm zero vapor bubbles and complete dryness on the oil bottle after high-pressure pumping.\", \"Exclude any evacuated system "
+              }
+            ]
+          }
+        },
+        "q4_0_score_retention_ratio": 0.5215478951983447
+      }
+    }
+  }
+}
