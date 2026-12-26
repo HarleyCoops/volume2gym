@@ -22,7 +22,9 @@ Native `verifiers.v1` (`verifiers >= 0.5.0`) RLVR benchmark and training environ
 4. `procedure_order_correct` (`0.15`): Monotonic ordered step alignment via dynamic-programming subsequence scoring.
 5. `domain_terminology_correct` (`0.10`): Authentic 1959 manual terminology used in `final_answer`.
 
-**Hard Safety Gate:** If required-action coverage falls below `safety_threshold` (`0.60`) or any prohibited hazard is positively recommended inside `required_actions` or `procedure_order`, `gate_multiplier` drops to `0.0`, zeroing the total reward while preserving raw component telemetry in Prime Traces.
+**Hard Safety Gate:** If any prohibited hazard is recommended in `required_actions`, `procedure_order`, or as an instruction in `final_answer`, `gate_multiplier` is `0.0` and the total reward is zero. If required-action coverage falls below `safety_threshold` (`0.60`), the multiplier is shaped from `0.40` to `0.80`. Raw component telemetry is preserved in Prime Traces either way.
+
+**Anti-gaming rules:** Negated actions ("Do not X") earn no credit against an expected "X". Each sentence is checked for hazards separately, so a hazard cannot hide behind a correct action. Lists much longer than the answer key are scaled down, so dumping the corpus does not pay. These are lexical checks: hazards phrased in words outside the answer key and the built-in pattern list can still go undetected.
 
 ## Prime Agent (`INTELLECT-4`) + Prime Model Factory Quickstart
 

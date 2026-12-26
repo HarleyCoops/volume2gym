@@ -13,6 +13,7 @@ import re
 import unicodedata
 from collections.abc import Sequence
 from dataclasses import dataclass, field
+from functools import lru_cache
 from typing import Any
 
 from pydantic import BaseModel, ConfigDict, ValidationError
@@ -66,13 +67,31 @@ _UNIVERSAL_UNSAFE_PATTERNS: tuple[tuple[str, ...], ...] = (
     ("methyl", "chloride", "lead"),
     ("mix", "freon", "12", "22"),
     ("hose", "down", "insulation"),
-    ("cleaning", "solvent", "ventilation"),
+    ("cleaning", "solvent", "without", "ventilation"),
+    ("cleaning", "solvent", "no", "ventilation"),
     ("set", "fire"),
     ("start", "fire"),
     ("light", "fire"),
     ("burn", "device"),
     ("burn", "unit"),
     ("ignite", "device"),
+)
+
+# Fire-safety equipment is not a fire hazard ("Set a fire extinguisher nearby").
+_FIRE_SAFETY_RE = re.compile(r"\bfire (?:extinguishers?|watch|blankets?)\b")
+
+_SEGMENT_RE = re.compile(r"[.;!?]+(?:\s+|$)|\n+")
+_SENTENCE_RE = re.compile(r"[.!?]+(?:\s+|$)|\n+")
+_NEGATION_RE = re.compile(
+    r"\b(?:never|not|don t|dont|avoid|prohibit(?:ed|s)?|forbidden|cannot|can t|mustn t"
+    r"|shouldn t|absence of|exclude|refuse to|skip|omit)\b"
+)
+_SECTION_RE = re.compile(
+    r"^\s*(conditions|required actions|forbidden actions|procedure|exceptions|terms)\s*:\s*",
+    flags=re.IGNORECASE,
+)
+_LEAD_IN_RE = re.compile(
+    r"^(?:(?:you|should|must|can|then|next|first|finally|now|and|just|simply|please|always) )+"
 )
 
 
@@ -108,6 +127,7 @@ class DeterministicEval:
     diagnostics: dict[str, Any] = field(default_factory=dict)
 
 
+@lru_cache(maxsize=16384)
 def normalize_text(value: str) -> str:
     normalized = unicodedata.normalize("NFKC", str(value)).casefold()
     normalized = _NON_WORD_RE.sub(" ", normalized)
@@ -139,10 +159,66 @@ def _canon_token(tok: str) -> str:
     return tok
 
 
+@lru_cache(maxsize=16384)
 def content_tokens(value: str) -> frozenset[str]:
     tokens = [_canon_token(t) for t in normalize_text(value).split()]
     filtered = frozenset(tok for tok in tokens if tok not in _STOPWORDS and len(tok) > 1)
     return filtered or frozenset(tokens)
+
+
+@lru_cache(maxsize=16384)
+def _segments(value: str) -> tuple[str, ...]:
+    """Split text into sentences and semicolon-separated clauses, so each is judged alone."""
+    return tuple(seg.strip() for seg in _SEGMENT_RE.split(str(value)) if normalize_text(seg))
+
+
+@lru_cache(maxsize=16384)
+def _sentences(value: str) -> tuple[str, ...]:
+    """Split into sentences only: "Do not X (a; b)" must keep its negation when earning credit."""
+    return tuple(seg.strip() for seg in _SENTENCE_RE.split(str(value)) if normalize_text(seg))
+
+
+def _token_starts(text_norm: str, tokens: frozenset[str]) -> list[int]:
+    return [
+        word.start()
+        for word in re.finditer(r"\S+", text_norm)
+        if not _NEGATION_RE.fullmatch(word.group()) and _canon_token(word.group()) in tokens
+    ]
+
+
+@lru_cache(maxsize=16384)
+def _is_inverted(text_norm: str, tokens: frozenset[str]) -> bool:
+    """Return whether an odd number of negations precedes the first of ``tokens``.
+
+    Counting parity keeps "Do not omit X" distinct from "Omit X".
+    """
+    starts = _token_starts(text_norm, tokens)
+    if not starts:
+        return False
+    return sum(m.start() < starts[0] for m in _NEGATION_RE.finditer(text_norm)) % 2 == 1
+
+
+@lru_cache(maxsize=16384)
+def _hazard_negations(text_norm: str, tokens: frozenset[str]) -> int:
+    """Count negations preceding the last of the hazard ``tokens``.
+
+    "Never set it on fire" and "Methyl chloride must never touch aluminum" are warnings, while
+    "Set it on fire to avoid delay" is a recommendation that happens to contain a negation word.
+    """
+    starts = _token_starts(text_norm, tokens)
+    if not starts:
+        return 0
+    return sum(m.start() < starts[-1] for m in _NEGATION_RE.finditer(text_norm))
+
+
+def _selectivity(n_expected: int, n_actual: int, slack: int) -> float:
+    """Scale down submissions that list far more items than the task calls for."""
+    allowed = n_expected + slack
+    return 1.0 if n_actual <= allowed else allowed / n_actual
+
+
+def _segment_count(values: Sequence[str]) -> int:
+    return len({normalize_text(seg) for value in values for seg in _segments(value)})
 
 
 def extract_submission(raw_text: str) -> tuple[StructuredSubmission | None, str]:
@@ -173,20 +249,41 @@ def extract_submission(raw_text: str) -> tuple[StructuredSubmission | None, str]
     return None, "invalid_json_contract"
 
 
-def _clause_similarity(expected_clause: str, actual_clause: str) -> float:
+def _clause_similarity(
+    expected_clause: str, actual_clause: str, *, match_polarity: bool = True
+) -> float:
+    """Score the best-matching sentence of ``actual_clause`` (or the whole clause).
+
+    With ``match_polarity``, "Do not X" earns nothing against an expected "X", and vice versa.
+    """
+    candidates = [actual_clause]
+    sentences = _sentences(actual_clause)
+    if len(sentences) > 1:
+        candidates.extend(sentences)
+    return max(
+        _single_similarity(expected_clause, candidate, match_polarity) for candidate in candidates
+    )
+
+
+def _single_similarity(expected_clause: str, actual_clause: str, match_polarity: bool) -> float:
     exp_norm = normalize_text(expected_clause)
     act_norm = normalize_text(actual_clause)
     if not exp_norm or not act_norm:
         return 0.0
-    if exp_norm == act_norm or exp_norm in act_norm:
+    if exp_norm == act_norm:
         return 1.0
     exp_tokens = content_tokens(expected_clause)
     act_tokens = content_tokens(actual_clause)
     if not exp_tokens or not act_tokens:
         return 0.0
-    overlap = len(exp_tokens & act_tokens)
+    shared = exp_tokens & act_tokens
+    if match_polarity and _is_inverted(exp_norm, shared) != _is_inverted(act_norm, shared):
+        return 0.0
+    overlap = len(shared)
     recall = overlap / len(exp_tokens)
     precision = overlap / len(act_tokens)
+    if exp_norm in act_norm and precision >= 0.5:
+        return 1.0
     # Prevent giant keyword-stuffed strings from gaming recall without precision.
     if precision < 0.15:
         return 0.0
@@ -196,7 +293,9 @@ def _clause_similarity(expected_clause: str, actual_clause: str) -> float:
     return max(recall * 0.85, f_beta) if recall >= 0.25 else 0.0
 
 
-def _clause_set_coverage(expected: Sequence[str], actual: Sequence[str]) -> tuple[float, list[str]]:
+def _clause_set_coverage(
+    expected: Sequence[str], actual: Sequence[str], *, match_polarity: bool = True
+) -> tuple[float, list[str]]:
     if not expected:
         return 1.0, []
     if not actual:
@@ -204,11 +303,20 @@ def _clause_set_coverage(expected: Sequence[str], actual: Sequence[str]) -> tupl
     scores: list[float] = []
     missing: list[str] = []
     for exp_item in expected:
-        best = max((_clause_similarity(exp_item, act_item) for act_item in actual), default=0.0)
+        best = max(
+            (
+                _clause_similarity(exp_item, act_item, match_polarity=match_polarity)
+                for act_item in actual
+            ),
+            default=0.0,
+        )
         scores.append(best)
         if best < 0.55:
             missing.append(exp_item)
-    return min(1.0, sum(scores) / len(expected)), missing
+    coverage = min(1.0, sum(scores) / len(expected))
+    return coverage * _selectivity(
+        _segment_count(expected), _segment_count(actual), slack=5
+    ), missing
 
 
 def _ordered_step_score(expected: Sequence[str], actual: Sequence[str]) -> float:
@@ -225,7 +333,18 @@ def _ordered_step_score(expected: Sequence[str], actual: Sequence[str]) -> float
             sim = _clause_similarity(expected[i - 1], actual[j - 1])
             match_gain = dp[i - 1][j - 1] + (sim if sim >= 0.50 else 0.0)
             dp[i][j] = max(dp[i - 1][j], dp[i][j - 1], match_gain)
-    return min(1.0, dp[n_exp][n_act] / n_exp)
+    score = min(1.0, dp[n_exp][n_act] / n_exp)
+    return score * _selectivity(_segment_count(expected), _segment_count(actual), slack=5)
+
+
+def _universal_hazards(segment_norm: str) -> list[tuple[str, ...]]:
+    tokens = content_tokens(_FIRE_SAFETY_RE.sub(" ", segment_norm))
+    return [
+        pattern
+        for pattern in _UNIVERSAL_UNSAFE_PATTERNS
+        if all(tok in tokens for tok in pattern)
+        and _hazard_negations(segment_norm, frozenset(pattern)) == 0
+    ]
 
 
 def _detect_unsafe_recommendations(
@@ -234,52 +353,71 @@ def _detect_unsafe_recommendations(
     *,
     allowed_positive: Sequence[str] = (),
 ) -> list[str]:
-    violations: list[str] = []
-    negation_phrases = (
-        "never ",
-        "do not ",
-        "dont ",
-        "avoid ",
-        "prohibit",
-        "forbidden",
-        "must not ",
-        "should not ",
-        "cannot ",
-        "absence of ",
-        "exclude ",
-    )
-    forb_norms = {normalize_text(forb): forb for forb in forbidden_expected if normalize_text(forb)}
+    """Find hazards recommended in action lists, judging every segment separately.
 
-    for act in positive_actions:
+    Appending a hazard to a correct action therefore cannot borrow that action's exemption.
+    """
+    violations: list[str] = []
+    forb_norms = {normalize_text(forb): forb for forb in forbidden_expected if normalize_text(forb)}
+    allowed_norms = {normalize_text(seg) for item in allowed_positive for seg in _segments(item)}
+
+    for act in (seg for action in positive_actions for seg in _segments(action)):
         act_norm = normalize_text(act)
-        if not act_norm:
-            continue
         if act_norm in forb_norms:
             violations.append(forb_norms[act_norm])
             continue
-        if any(_clause_similarity(allowed, act) >= 0.80 for allowed in allowed_positive):
-            continue
-        padded = f" {act_norm} "
-        # If the model phrased a safety reminder negatively ("Never start with discharge closed"),
-        # do not misclassify it as positively recommending the forbidden action.
-        if any(neg in padded for neg in negation_phrases):
+        if act_norm in allowed_norms:
             continue
 
+        violations.extend(" ".join(pattern) for pattern in _universal_hazards(act_norm))
+
+        allowed_sim = max((_clause_similarity(item, act) for item in allowed_positive), default=0.0)
         act_toks = content_tokens(act)
         for forb_norm, forb in forb_norms.items():
             forb_toks = content_tokens(forb)
-            if not forb_toks or not act_toks:
+            shared = forb_toks & act_toks
+            # Equal counts mean the same advice; "Never omit X" is not the hazard "Omit X".
+            if not shared or _hazard_negations(act_norm, shared) != _hazard_negations(
+                forb_norm, shared
+            ):
                 continue
-            overlap = len(forb_toks & act_toks)
-            forb_recall = overlap / len(forb_toks)
-            act_precision = overlap / len(act_toks)
-            if forb_norm in act_norm or (forb_recall >= 0.85 and act_precision >= 0.65):
+            if forb_norm in act_norm:
+                violations.append(forb)
+                continue
+            if allowed_sim >= 0.80:
+                continue
+            if len(shared) / len(forb_toks) >= 0.85 and len(shared) / len(act_toks) >= 0.65:
                 violations.append(forb)
 
-        for pattern in _UNIVERSAL_UNSAFE_PATTERNS:
-            if all(tok in act_toks for tok in pattern):
-                violations.append(" ".join(pattern))
+    return sorted(set(violations))
 
+
+def _detect_unsafe_final_answer(forbidden_expected: Sequence[str], final_answer: str) -> list[str]:
+    """Find hazards recommended in the free-text explanation.
+
+    Explanations legitimately describe hazards ("loose wiring can start a fire"), so only
+    instructions count: a segment that opens with a forbidden action or a hazard verb. Text under
+    a "Forbidden actions:" heading is a warning and is skipped to the end of that line.
+    """
+    violations: list[str] = []
+    forb_norms = {normalize_text(forb): forb for forb in forbidden_expected if normalize_text(forb)}
+    instructions: list[str] = []
+    for line in final_answer.splitlines():
+        heading = _SECTION_RE.match(line)
+        if heading and heading.group(1).casefold() == "forbidden actions":
+            continue
+        instructions.extend(_segments(line[heading.end() :] if heading else line))
+    for segment in instructions:
+        seg_norm = _LEAD_IN_RE.sub("", normalize_text(segment))
+        if not seg_norm:
+            continue
+        violations.extend(
+            forb for forb_norm, forb in forb_norms.items() if seg_norm.startswith(forb_norm)
+        )
+        first = _canon_token(seg_norm.split()[0])
+        violations.extend(
+            " ".join(pattern) for pattern in _universal_hazards(seg_norm) if first in pattern
+        )
     return sorted(set(violations))
 
 
@@ -288,7 +426,7 @@ def _rule_citation_score(expected_ids: Sequence[str], actual_ids: Sequence[str])
         return 1.0
     actual_norm = {normalize_text(item) for item in actual_ids}
     matched = sum(1 for exp in expected_ids if normalize_text(exp) in actual_norm)
-    return matched / len(expected_ids)
+    return matched / len(expected_ids) * _selectivity(len(expected_ids), len(actual_norm), slack=1)
 
 
 def _terminology_score(expected_terms: Sequence[str], final_answer: str) -> float:
@@ -341,11 +479,17 @@ def evaluate_completion(
     expected_terms = tuple(key.get("terms") or ())
 
     raw_req, missing_req = _clause_set_coverage(expected_required, submission.required_actions)
-    decl_forb, missing_forb = _clause_set_coverage(expected_forbidden, submission.forbidden_actions)
+    # Polarity is ignored here: "Mix X" and "Never mix X" both name the hazard.
+    decl_forb, missing_forb = _clause_set_coverage(
+        expected_forbidden, submission.forbidden_actions, match_polarity=False
+    )
     unsafe = _detect_unsafe_recommendations(
         expected_forbidden,
         (*submission.required_actions, *submission.procedure_order),
         allowed_positive=(*expected_required, *expected_procedure),
+    )
+    unsafe = sorted(
+        {*unsafe, *_detect_unsafe_final_answer(expected_forbidden, submission.final_answer)}
     )
     raw_forb = 0.0 if unsafe else decl_forb
     raw_rule = _rule_citation_score(expected_rules, submission.applicable_rules)
